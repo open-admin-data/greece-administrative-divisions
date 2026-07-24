@@ -18,7 +18,8 @@
     "parent": null,
     "ancestors": [],
     "children_count": {
-      "periphery": 2
+      "periphery": 2,
+      "municipality": 75
     },
     "zip_codes": [],
     "geo": {
@@ -51,7 +52,8 @@
     "parent": null,
     "ancestors": [],
     "children_count": {
-      "periphery": 2
+      "periphery": 2,
+      "municipality": 33
     },
     "zip_codes": [],
     "geo": {
@@ -84,7 +86,8 @@
     "parent": null,
     "ancestors": [],
     "children_count": {
-      "periphery": 2
+      "periphery": 2,
+      "municipality": 67
     },
     "zip_codes": [],
     "geo": {
@@ -117,7 +120,8 @@
     "parent": null,
     "ancestors": [],
     "children_count": {
-      "periphery": 3
+      "periphery": 3,
+      "municipality": 60
     },
     "zip_codes": [],
     "geo": {
@@ -150,7 +154,8 @@
     "parent": null,
     "ancestors": [],
     "children_count": {
-      "periphery": 1
+      "periphery": 1,
+      "municipality": 59
     },
     "zip_codes": [],
     "geo": {
@@ -183,7 +188,8 @@
     "parent": null,
     "ancestors": [],
     "children_count": {
-      "periphery": 2
+      "periphery": 2,
+      "municipality": 57
     },
     "zip_codes": [],
     "geo": {
@@ -216,7 +222,8 @@
     "parent": null,
     "ancestors": [],
     "children_count": {
-      "periphery": 1
+      "periphery": 1,
+      "municipality": 24
     },
     "zip_codes": [],
     "geo": {
@@ -249,7 +256,8 @@
     "parent": null,
     "ancestors": [],
     "children_count": {
-      "periphery": 1
+      "periphery": 1,
+      "municipality": 1
     },
     "zip_codes": [],
     "geo": {

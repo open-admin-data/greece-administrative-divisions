@@ -9,15 +9,16 @@
 | Item | Details |
 |------|---------|
 | Peripherys | 2 |
+| Municipalitys | 67 |
 | Code | GR03 |
 | Coordinates | 39.06, 22.395 |
 
 ## Peripherys
 
-| # | Periphery | Coordinates | Link |
-|---|----|-------------|------|
-| 1 | Στερεάς Ελλάδας (Stereas Elladas) | 38.666, 22.523 | [Browse](stereas-elladas-gr0308/) |
-| 2 | Θεσσαλίας (Thessalias) | 39.455, 22.268 | [Browse](thessalias-gr0305/) |
+| # | Periphery | Municipalitys | Coordinates | Link |
+|---|----|----|-------------|------|
+| 1 | Στερεάς Ελλάδας (Stereas Elladas) | 31 | 38.666, 22.523 | [Browse](stereas-elladas-gr0308/) |
+| 2 | Θεσσαλίας (Thessalias) | 36 | 39.455, 22.268 | [Browse](thessalias-gr0305/) |
 
 ## Data Files
 

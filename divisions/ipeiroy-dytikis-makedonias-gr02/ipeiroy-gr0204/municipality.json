@@ -1,0 +1,974 @@
+[
+  {
+    "id": "GR0204M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Central Tzoumerka",
+      "en": "Central Tzoumerka",
+      "slug": "central-tzoumerka-gr0204m002"
+    },
+    "code": {
+      "id": "GR0204M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.382",
+      "lon": "21.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dodoni",
+      "en": "Dodoni",
+      "slug": "dodoni-gr0204m010"
+    },
+    "code": {
+      "id": "GR0204M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.472",
+      "lon": "20.772"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Filiates",
+      "en": "Filiates",
+      "slug": "filiates-gr0204m003"
+    },
+    "code": {
+      "id": "GR0204M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.657",
+      "lon": "20.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Filiates",
+      "en": "Filiates",
+      "slug": "filiates-gr0204m004"
+    },
+    "code": {
+      "id": "GR0204M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.601",
+      "lon": "20.312"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Georgios Karaiskakis",
+      "en": "Georgios Karaiskakis",
+      "slug": "georgios-karaiskakis-gr0204m001"
+    },
+    "code": {
+      "id": "GR0204M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.226",
+      "lon": "21.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M012",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Igoumenitsa",
+      "en": "Igoumenitsa",
+      "slug": "igoumenitsa-gr0204m012"
+    },
+    "code": {
+      "id": "GR0204M012",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.432",
+      "lon": "20.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Konitsa",
+      "en": "Konitsa",
+      "slug": "konitsa-gr0204m007"
+    },
+    "code": {
+      "id": "GR0204M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.145",
+      "lon": "20.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M014",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Konitsa",
+      "en": "Konitsa",
+      "slug": "konitsa-gr0204m014"
+    },
+    "code": {
+      "id": "GR0204M014",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.049",
+      "lon": "20.757"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M013",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Metsovo",
+      "en": "Metsovo",
+      "slug": "metsovo-gr0204m013"
+    },
+    "code": {
+      "id": "GR0204M013",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.774",
+      "lon": "21.137"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nikolaos Skoufas",
+      "en": "Nikolaos Skoufas",
+      "slug": "nikolaos-skoufas-gr0204m006"
+    },
+    "code": {
+      "id": "GR0204M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.129",
+      "lon": "21.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "North Tzoumerka",
+      "en": "North Tzoumerka",
+      "slug": "north-tzoumerka-gr0204m009"
+    },
+    "code": {
+      "id": "GR0204M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.548",
+      "lon": "21.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M018",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Parga",
+      "en": "Parga",
+      "slug": "parga-gr0204m018"
+    },
+    "code": {
+      "id": "GR0204M018",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.261",
+      "lon": "20.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pogoni",
+      "en": "Pogoni",
+      "slug": "pogoni-gr0204m008"
+    },
+    "code": {
+      "id": "GR0204M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.92",
+      "lon": "20.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M015",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Preveza",
+      "en": "Preveza",
+      "slug": "preveza-gr0204m015"
+    },
+    "code": {
+      "id": "GR0204M015",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.142",
+      "lon": "20.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Souli",
+      "en": "Souli",
+      "slug": "souli-gr0204m005"
+    },
+    "code": {
+      "id": "GR0204M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.446",
+      "lon": "20.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M011",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zagori",
+      "en": "Zagori",
+      "slug": "zagori-gr0204m011"
+    },
+    "code": {
+      "id": "GR0204M011",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.882",
+      "lon": "20.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M017",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ziros",
+      "en": "Ziros",
+      "slug": "ziros-gr0204m017"
+    },
+    "code": {
+      "id": "GR0204M017",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.283",
+      "lon": "20.841"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204M016",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zitsa",
+      "en": "Zitsa",
+      "slug": "zitsa-gr0204m016"
+    },
+    "code": {
+      "id": "GR0204M016",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0204",
+      "level": 2,
+      "name": {
+        "local": "Ηπείρου",
+        "en": "Ipeiroy",
+        "slug": "ipeiroy-gr0204"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      },
+      {
+        "id": "GR0204",
+        "level": 2,
+        "name": {
+          "local": "Ηπείρου",
+          "en": "Ipeiroy",
+          "slug": "ipeiroy-gr0204"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.694",
+      "lon": "20.637"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

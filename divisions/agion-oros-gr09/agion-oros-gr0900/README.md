@@ -8,13 +8,22 @@
 
 | Item | Details |
 |------|---------|
+| Municipalitys | 1 |
 | Code | GR0900 |
 | Coordinates | 40.286, 24.178 |
 | Parent | Agion Oros |
 
+## Municipalitys
+
+| # | Name | Coordinates | Code |
+|---|------|-------------|------|
+| 1 | Agion Oros | 40.238, 24.238 | GR0900M001 |
+
 ## Data Files
 
 - [periphery.json](periphery.json) — Periphery metadata
+- [municipality.json](municipality.json) — All municipalitys (JSON)
+- [municipality.csv](municipality.csv) — CSV format
 
 ---
 

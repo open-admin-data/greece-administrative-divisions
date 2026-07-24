@@ -17,7 +17,8 @@
   "parent": null,
   "ancestors": [],
   "children_count": {
-    "periphery": 2
+    "periphery": 2,
+    "municipality": 57
   },
   "zip_codes": [],
   "geo": {

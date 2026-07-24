@@ -23,7 +23,369 @@
           "code": {
             "id": "GR0101",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0101M001",
+              "name": {
+                "local": "Didymoteicho",
+                "en": "Didymoteicho",
+                "slug": "didymoteicho-gr0101m001"
+              },
+              "code": {
+                "id": "GR0101M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M002",
+              "name": {
+                "local": "Alexandroupoli",
+                "en": "Alexandroupoli",
+                "slug": "alexandroupoli-gr0101m002"
+              },
+              "code": {
+                "id": "GR0101M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M003",
+              "name": {
+                "local": "Arriana",
+                "en": "Arriana",
+                "slug": "arriana-gr0101m003"
+              },
+              "code": {
+                "id": "GR0101M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M004",
+              "name": {
+                "local": "Maroneia-Sapes",
+                "en": "Maroneia-Sapes",
+                "slug": "maroneia-sapes-gr0101m004"
+              },
+              "code": {
+                "id": "GR0101M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M005",
+              "name": {
+                "local": "Abdera",
+                "en": "Abdera",
+                "slug": "abdera-gr0101m005"
+              },
+              "code": {
+                "id": "GR0101M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M006",
+              "name": {
+                "local": "Myki",
+                "en": "Myki",
+                "slug": "myki-gr0101m006"
+              },
+              "code": {
+                "id": "GR0101M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M007",
+              "name": {
+                "local": "Topeiros",
+                "en": "Topeiros",
+                "slug": "topeiros-gr0101m007"
+              },
+              "code": {
+                "id": "GR0101M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M008",
+              "name": {
+                "local": "Nestos",
+                "en": "Nestos",
+                "slug": "nestos-gr0101m008"
+              },
+              "code": {
+                "id": "GR0101M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M009",
+              "name": {
+                "local": "Pangaio",
+                "en": "Pangaio",
+                "slug": "pangaio-gr0101m009"
+              },
+              "code": {
+                "id": "GR0101M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M010",
+              "name": {
+                "local": "Kato Nevrokopi",
+                "en": "Kato Nevrokopi",
+                "slug": "kato-nevrokopi-gr0101m010"
+              },
+              "code": {
+                "id": "GR0101M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M011",
+              "name": {
+                "local": "Paranesti",
+                "en": "Paranesti",
+                "slug": "paranesti-gr0101m011"
+              },
+              "code": {
+                "id": "GR0101M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M012",
+              "name": {
+                "local": "Iasmos",
+                "en": "Iasmos",
+                "slug": "iasmos-gr0101m012"
+              },
+              "code": {
+                "id": "GR0101M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M013",
+              "name": {
+                "local": "Kato Nevrokopi",
+                "en": "Kato Nevrokopi",
+                "slug": "kato-nevrokopi-gr0101m013"
+              },
+              "code": {
+                "id": "GR0101M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M014",
+              "name": {
+                "local": "Orestiada",
+                "en": "Orestiada",
+                "slug": "orestiada-gr0101m014"
+              },
+              "code": {
+                "id": "GR0101M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M015",
+              "name": {
+                "local": "Prosotsani",
+                "en": "Prosotsani",
+                "slug": "prosotsani-gr0101m015"
+              },
+              "code": {
+                "id": "GR0101M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M016",
+              "name": {
+                "local": "Thasos",
+                "en": "Thasos",
+                "slug": "thasos-gr0101m016"
+              },
+              "code": {
+                "id": "GR0101M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M017",
+              "name": {
+                "local": "Samothrace",
+                "en": "Samothrace",
+                "slug": "samothrace-gr0101m017"
+              },
+              "code": {
+                "id": "GR0101M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M018",
+              "name": {
+                "local": "Topeiros",
+                "en": "Topeiros",
+                "slug": "topeiros-gr0101m018"
+              },
+              "code": {
+                "id": "GR0101M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M019",
+              "name": {
+                "local": "Prosotsani",
+                "en": "Prosotsani",
+                "slug": "prosotsani-gr0101m019"
+              },
+              "code": {
+                "id": "GR0101M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M020",
+              "name": {
+                "local": "Iasmos",
+                "en": "Iasmos",
+                "slug": "iasmos-gr0101m020"
+              },
+              "code": {
+                "id": "GR0101M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M021",
+              "name": {
+                "local": "Xanthi",
+                "en": "Xanthi",
+                "slug": "xanthi-gr0101m021"
+              },
+              "code": {
+                "id": "GR0101M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M022",
+              "name": {
+                "local": "Komotini",
+                "en": "Komotini",
+                "slug": "komotini-gr0101m022"
+              },
+              "code": {
+                "id": "GR0101M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M023",
+              "name": {
+                "local": "Soufli",
+                "en": "Soufli",
+                "slug": "soufli-gr0101m023"
+              },
+              "code": {
+                "id": "GR0101M023",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M024",
+              "name": {
+                "local": "Doxato",
+                "en": "Doxato",
+                "slug": "doxato-gr0101m024"
+              },
+              "code": {
+                "id": "GR0101M024",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M025",
+              "name": {
+                "local": "Orestiada",
+                "en": "Orestiada",
+                "slug": "orestiada-gr0101m025"
+              },
+              "code": {
+                "id": "GR0101M025",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M026",
+              "name": {
+                "local": "Samothrace",
+                "en": "Samothrace",
+                "slug": "samothrace-gr0101m026"
+              },
+              "code": {
+                "id": "GR0101M026",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M027",
+              "name": {
+                "local": "Drama",
+                "en": "Drama",
+                "slug": "drama-gr0101m027"
+              },
+              "code": {
+                "id": "GR0101M027",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M028",
+              "name": {
+                "local": "Thasos",
+                "en": "Thasos",
+                "slug": "thasos-gr0101m028"
+              },
+              "code": {
+                "id": "GR0101M028",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M029",
+              "name": {
+                "local": "Didymoteicho",
+                "en": "Didymoteicho",
+                "slug": "didymoteicho-gr0101m029"
+              },
+              "code": {
+                "id": "GR0101M029",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0101M030",
+              "name": {
+                "local": "Kavala",
+                "en": "Kavala",
+                "slug": "kavala-gr0101m030"
+              },
+              "code": {
+                "id": "GR0101M030",
+                "iso": null
+              }
+            }
+          ]
         },
         {
           "id": "GR0102",
@@ -35,7 +397,549 @@
           "code": {
             "id": "GR0102",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0102M001",
+              "name": {
+                "local": "Pavlos Melas",
+                "en": "Pavlos Melas",
+                "slug": "pavlos-melas-gr0102m001"
+              },
+              "code": {
+                "id": "GR0102M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M002",
+              "name": {
+                "local": "Kalamaria",
+                "en": "Kalamaria",
+                "slug": "kalamaria-gr0102m002"
+              },
+              "code": {
+                "id": "GR0102M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M003",
+              "name": {
+                "local": "Polygyros",
+                "en": "Polygyros",
+                "slug": "polygyros-gr0102m003"
+              },
+              "code": {
+                "id": "GR0102M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M004",
+              "name": {
+                "local": "Pylaia-Chortiatis",
+                "en": "Pylaia-Chortiatis",
+                "slug": "pylaia-chortiatis-gr0102m004"
+              },
+              "code": {
+                "id": "GR0102M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M005",
+              "name": {
+                "local": "Chalkidona",
+                "en": "Chalkidona",
+                "slug": "chalkidona-gr0102m005"
+              },
+              "code": {
+                "id": "GR0102M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M006",
+              "name": {
+                "local": "Pydna-Kolindros",
+                "en": "Pydna-Kolindros",
+                "slug": "pydna-kolindros-gr0102m006"
+              },
+              "code": {
+                "id": "GR0102M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M007",
+              "name": {
+                "local": "Amfipoli",
+                "en": "Amfipoli",
+                "slug": "amfipoli-gr0102m007"
+              },
+              "code": {
+                "id": "GR0102M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M008",
+              "name": {
+                "local": "Dio-Olympos",
+                "en": "Dio-Olympos",
+                "slug": "dio-olympos-gr0102m008"
+              },
+              "code": {
+                "id": "GR0102M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M009",
+              "name": {
+                "local": "Nea Zichni",
+                "en": "Nea Zichni",
+                "slug": "nea-zichni-gr0102m009"
+              },
+              "code": {
+                "id": "GR0102M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M010",
+              "name": {
+                "local": "Sintiki",
+                "en": "Sintiki",
+                "slug": "sintiki-gr0102m010"
+              },
+              "code": {
+                "id": "GR0102M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M011",
+              "name": {
+                "local": "Aristotelis",
+                "en": "Aristotelis",
+                "slug": "aristotelis-gr0102m011"
+              },
+              "code": {
+                "id": "GR0102M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M012",
+              "name": {
+                "local": "Nea Propontida",
+                "en": "Nea Propontida",
+                "slug": "nea-propontida-gr0102m012"
+              },
+              "code": {
+                "id": "GR0102M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M013",
+              "name": {
+                "local": "Paionia",
+                "en": "Paionia",
+                "slug": "paionia-gr0102m013"
+              },
+              "code": {
+                "id": "GR0102M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M014",
+              "name": {
+                "local": "Nea Zichni",
+                "en": "Nea Zichni",
+                "slug": "nea-zichni-gr0102m014"
+              },
+              "code": {
+                "id": "GR0102M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M015",
+              "name": {
+                "local": "Delta",
+                "en": "Delta",
+                "slug": "delta-gr0102m015"
+              },
+              "code": {
+                "id": "GR0102M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M016",
+              "name": {
+                "local": "Ampelokipoi-Menemeni",
+                "en": "Ampelokipoi-Menemeni",
+                "slug": "ampelokipoi-menemeni-gr0102m016"
+              },
+              "code": {
+                "id": "GR0102M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M017",
+              "name": {
+                "local": "Naousa",
+                "en": "Naousa",
+                "slug": "naousa-gr0102m017"
+              },
+              "code": {
+                "id": "GR0102M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M018",
+              "name": {
+                "local": "Almopia",
+                "en": "Almopia",
+                "slug": "almopia-gr0102m018"
+              },
+              "code": {
+                "id": "GR0102M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M019",
+              "name": {
+                "local": "Thermi",
+                "en": "Thermi",
+                "slug": "thermi-gr0102m019"
+              },
+              "code": {
+                "id": "GR0102M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M020",
+              "name": {
+                "local": "Skydra",
+                "en": "Skydra",
+                "slug": "skydra-gr0102m020"
+              },
+              "code": {
+                "id": "GR0102M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M021",
+              "name": {
+                "local": "Oraiokastro",
+                "en": "Oraiokastro",
+                "slug": "oraiokastro-gr0102m021"
+              },
+              "code": {
+                "id": "GR0102M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M022",
+              "name": {
+                "local": "Naousa",
+                "en": "Naousa",
+                "slug": "naousa-gr0102m022"
+              },
+              "code": {
+                "id": "GR0102M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M023",
+              "name": {
+                "local": "Irakleia",
+                "en": "Irakleia",
+                "slug": "irakleia-gr0102m023"
+              },
+              "code": {
+                "id": "GR0102M023",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M024",
+              "name": {
+                "local": "Edessa",
+                "en": "Edessa",
+                "slug": "edessa-gr0102m024"
+              },
+              "code": {
+                "id": "GR0102M024",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M025",
+              "name": {
+                "local": "Thermaikos",
+                "en": "Thermaikos",
+                "slug": "thermaikos-gr0102m025"
+              },
+              "code": {
+                "id": "GR0102M025",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M026",
+              "name": {
+                "local": "Kalamaria",
+                "en": "Kalamaria",
+                "slug": "kalamaria-gr0102m026"
+              },
+              "code": {
+                "id": "GR0102M026",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M027",
+              "name": {
+                "local": "Neapoli-Sykies",
+                "en": "Neapoli-Sykies",
+                "slug": "neapoli-sykies-gr0102m027"
+              },
+              "code": {
+                "id": "GR0102M027",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M028",
+              "name": {
+                "local": "Thermi",
+                "en": "Thermi",
+                "slug": "thermi-gr0102m028"
+              },
+              "code": {
+                "id": "GR0102M028",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M029",
+              "name": {
+                "local": "Irakleia",
+                "en": "Irakleia",
+                "slug": "irakleia-gr0102m029"
+              },
+              "code": {
+                "id": "GR0102M029",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M030",
+              "name": {
+                "local": "Oraiokastro",
+                "en": "Oraiokastro",
+                "slug": "oraiokastro-gr0102m030"
+              },
+              "code": {
+                "id": "GR0102M030",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M031",
+              "name": {
+                "local": "Thessaloniki",
+                "en": "Thessaloniki",
+                "slug": "thessaloniki-gr0102m031"
+              },
+              "code": {
+                "id": "GR0102M031",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M032",
+              "name": {
+                "local": "Katerini",
+                "en": "Katerini",
+                "slug": "katerini-gr0102m032"
+              },
+              "code": {
+                "id": "GR0102M032",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M033",
+              "name": {
+                "local": "Pella",
+                "en": "Pella",
+                "slug": "pella-gr0102m033"
+              },
+              "code": {
+                "id": "GR0102M033",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M034",
+              "name": {
+                "local": "Emmanouil Pappas",
+                "en": "Emmanouil Pappas",
+                "slug": "emmanouil-pappas-gr0102m034"
+              },
+              "code": {
+                "id": "GR0102M034",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M035",
+              "name": {
+                "local": "Kassandra",
+                "en": "Kassandra",
+                "slug": "kassandra-gr0102m035"
+              },
+              "code": {
+                "id": "GR0102M035",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M036",
+              "name": {
+                "local": "Skydra",
+                "en": "Skydra",
+                "slug": "skydra-gr0102m036"
+              },
+              "code": {
+                "id": "GR0102M036",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M037",
+              "name": {
+                "local": "Alexandreia",
+                "en": "Alexandreia",
+                "slug": "alexandreia-gr0102m037"
+              },
+              "code": {
+                "id": "GR0102M037",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M038",
+              "name": {
+                "local": "Veroia",
+                "en": "Veroia",
+                "slug": "veroia-gr0102m038"
+              },
+              "code": {
+                "id": "GR0102M038",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M039",
+              "name": {
+                "local": "Serres",
+                "en": "Serres",
+                "slug": "serres-gr0102m039"
+              },
+              "code": {
+                "id": "GR0102M039",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M040",
+              "name": {
+                "local": "Sithonia",
+                "en": "Sithonia",
+                "slug": "sithonia-gr0102m040"
+              },
+              "code": {
+                "id": "GR0102M040",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M041",
+              "name": {
+                "local": "Lagkadas",
+                "en": "Lagkadas",
+                "slug": "lagkadas-gr0102m041"
+              },
+              "code": {
+                "id": "GR0102M041",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M042",
+              "name": {
+                "local": "Kilkis",
+                "en": "Kilkis",
+                "slug": "kilkis-gr0102m042"
+              },
+              "code": {
+                "id": "GR0102M042",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M043",
+              "name": {
+                "local": "Visaltia",
+                "en": "Visaltia",
+                "slug": "visaltia-gr0102m043"
+              },
+              "code": {
+                "id": "GR0102M043",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M044",
+              "name": {
+                "local": "Kordelio-Evosmos",
+                "en": "Kordelio-Evosmos",
+                "slug": "kordelio-evosmos-gr0102m044"
+              },
+              "code": {
+                "id": "GR0102M044",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0102M045",
+              "name": {
+                "local": "Volvi",
+                "en": "Volvi",
+                "slug": "volvi-gr0102m045"
+              },
+              "code": {
+                "id": "GR0102M045",
+                "iso": null
+              }
+            }
+          ]
         }
       ]
     },
@@ -61,7 +965,189 @@
           "code": {
             "id": "GR0203",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0203M001",
+              "name": {
+                "local": "Eordaia",
+                "en": "Eordaia",
+                "slug": "eordaia-gr0203m001"
+              },
+              "code": {
+                "id": "GR0203M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M002",
+              "name": {
+                "local": "Servia-Velventos",
+                "en": "Servia-Velventos",
+                "slug": "servia-velventos-gr0203m002"
+              },
+              "code": {
+                "id": "GR0203M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M003",
+              "name": {
+                "local": "Prespes",
+                "en": "Prespes",
+                "slug": "prespes-gr0203m003"
+              },
+              "code": {
+                "id": "GR0203M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M004",
+              "name": {
+                "local": "Florina",
+                "en": "Florina",
+                "slug": "florina-gr0203m004"
+              },
+              "code": {
+                "id": "GR0203M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M005",
+              "name": {
+                "local": "Nestorio",
+                "en": "Nestorio",
+                "slug": "nestorio-gr0203m005"
+              },
+              "code": {
+                "id": "GR0203M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M006",
+              "name": {
+                "local": "Voio",
+                "en": "Voio",
+                "slug": "voio-gr0203m006"
+              },
+              "code": {
+                "id": "GR0203M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M007",
+              "name": {
+                "local": "Nestorio",
+                "en": "Nestorio",
+                "slug": "nestorio-gr0203m007"
+              },
+              "code": {
+                "id": "GR0203M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M008",
+              "name": {
+                "local": "Deskati",
+                "en": "Deskati",
+                "slug": "deskati-gr0203m008"
+              },
+              "code": {
+                "id": "GR0203M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M009",
+              "name": {
+                "local": "Orestida",
+                "en": "Orestida",
+                "slug": "orestida-gr0203m009"
+              },
+              "code": {
+                "id": "GR0203M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M010",
+              "name": {
+                "local": "Deskati",
+                "en": "Deskati",
+                "slug": "deskati-gr0203m010"
+              },
+              "code": {
+                "id": "GR0203M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M011",
+              "name": {
+                "local": "Amyntaio",
+                "en": "Amyntaio",
+                "slug": "amyntaio-gr0203m011"
+              },
+              "code": {
+                "id": "GR0203M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M012",
+              "name": {
+                "local": "Amyntaio",
+                "en": "Amyntaio",
+                "slug": "amyntaio-gr0203m012"
+              },
+              "code": {
+                "id": "GR0203M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M013",
+              "name": {
+                "local": "Kastoria",
+                "en": "Kastoria",
+                "slug": "kastoria-gr0203m013"
+              },
+              "code": {
+                "id": "GR0203M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M014",
+              "name": {
+                "local": "Grevena",
+                "en": "Grevena",
+                "slug": "grevena-gr0203m014"
+              },
+              "code": {
+                "id": "GR0203M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0203M015",
+              "name": {
+                "local": "Kozani",
+                "en": "Kozani",
+                "slug": "kozani-gr0203m015"
+              },
+              "code": {
+                "id": "GR0203M015",
+                "iso": null
+              }
+            }
+          ]
         },
         {
           "id": "GR0204",
@@ -73,7 +1159,225 @@
           "code": {
             "id": "GR0204",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0204M001",
+              "name": {
+                "local": "Georgios Karaiskakis",
+                "en": "Georgios Karaiskakis",
+                "slug": "georgios-karaiskakis-gr0204m001"
+              },
+              "code": {
+                "id": "GR0204M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M002",
+              "name": {
+                "local": "Central Tzoumerka",
+                "en": "Central Tzoumerka",
+                "slug": "central-tzoumerka-gr0204m002"
+              },
+              "code": {
+                "id": "GR0204M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M003",
+              "name": {
+                "local": "Filiates",
+                "en": "Filiates",
+                "slug": "filiates-gr0204m003"
+              },
+              "code": {
+                "id": "GR0204M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M004",
+              "name": {
+                "local": "Filiates",
+                "en": "Filiates",
+                "slug": "filiates-gr0204m004"
+              },
+              "code": {
+                "id": "GR0204M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M005",
+              "name": {
+                "local": "Souli",
+                "en": "Souli",
+                "slug": "souli-gr0204m005"
+              },
+              "code": {
+                "id": "GR0204M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M006",
+              "name": {
+                "local": "Nikolaos Skoufas",
+                "en": "Nikolaos Skoufas",
+                "slug": "nikolaos-skoufas-gr0204m006"
+              },
+              "code": {
+                "id": "GR0204M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M007",
+              "name": {
+                "local": "Konitsa",
+                "en": "Konitsa",
+                "slug": "konitsa-gr0204m007"
+              },
+              "code": {
+                "id": "GR0204M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M008",
+              "name": {
+                "local": "Pogoni",
+                "en": "Pogoni",
+                "slug": "pogoni-gr0204m008"
+              },
+              "code": {
+                "id": "GR0204M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M009",
+              "name": {
+                "local": "North Tzoumerka",
+                "en": "North Tzoumerka",
+                "slug": "north-tzoumerka-gr0204m009"
+              },
+              "code": {
+                "id": "GR0204M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M010",
+              "name": {
+                "local": "Dodoni",
+                "en": "Dodoni",
+                "slug": "dodoni-gr0204m010"
+              },
+              "code": {
+                "id": "GR0204M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M011",
+              "name": {
+                "local": "Zagori",
+                "en": "Zagori",
+                "slug": "zagori-gr0204m011"
+              },
+              "code": {
+                "id": "GR0204M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M012",
+              "name": {
+                "local": "Igoumenitsa",
+                "en": "Igoumenitsa",
+                "slug": "igoumenitsa-gr0204m012"
+              },
+              "code": {
+                "id": "GR0204M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M013",
+              "name": {
+                "local": "Metsovo",
+                "en": "Metsovo",
+                "slug": "metsovo-gr0204m013"
+              },
+              "code": {
+                "id": "GR0204M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M014",
+              "name": {
+                "local": "Konitsa",
+                "en": "Konitsa",
+                "slug": "konitsa-gr0204m014"
+              },
+              "code": {
+                "id": "GR0204M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M015",
+              "name": {
+                "local": "Preveza",
+                "en": "Preveza",
+                "slug": "preveza-gr0204m015"
+              },
+              "code": {
+                "id": "GR0204M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M016",
+              "name": {
+                "local": "Zitsa",
+                "en": "Zitsa",
+                "slug": "zitsa-gr0204m016"
+              },
+              "code": {
+                "id": "GR0204M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M017",
+              "name": {
+                "local": "Ziros",
+                "en": "Ziros",
+                "slug": "ziros-gr0204m017"
+              },
+              "code": {
+                "id": "GR0204M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0204M018",
+              "name": {
+                "local": "Parga",
+                "en": "Parga",
+                "slug": "parga-gr0204m018"
+              },
+              "code": {
+                "id": "GR0204M018",
+                "iso": null
+              }
+            }
+          ]
         }
       ]
     },
@@ -99,7 +1403,441 @@
           "code": {
             "id": "GR0305",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0305M001",
+              "name": {
+                "local": "Elassona",
+                "en": "Elassona",
+                "slug": "elassona-gr0305m001"
+              },
+              "code": {
+                "id": "GR0305M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M002",
+              "name": {
+                "local": "Pyli",
+                "en": "Pyli",
+                "slug": "pyli-gr0305m002"
+              },
+              "code": {
+                "id": "GR0305M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M003",
+              "name": {
+                "local": "Zagora-Mouresi",
+                "en": "Zagora-Mouresi",
+                "slug": "zagora-mouresi-gr0305m003"
+              },
+              "code": {
+                "id": "GR0305M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M004",
+              "name": {
+                "local": "South Pelion",
+                "en": "South Pelion",
+                "slug": "south-pelion-gr0305m004"
+              },
+              "code": {
+                "id": "GR0305M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M005",
+              "name": {
+                "local": "Rigas Feraios",
+                "en": "Rigas Feraios",
+                "slug": "rigas-feraios-gr0305m005"
+              },
+              "code": {
+                "id": "GR0305M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M006",
+              "name": {
+                "local": "Farkadona",
+                "en": "Farkadona",
+                "slug": "farkadona-gr0305m006"
+              },
+              "code": {
+                "id": "GR0305M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M007",
+              "name": {
+                "local": "Kileler",
+                "en": "Kileler",
+                "slug": "kileler-gr0305m007"
+              },
+              "code": {
+                "id": "GR0305M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M008",
+              "name": {
+                "local": "Kalampaka",
+                "en": "Kalampaka",
+                "slug": "kalampaka-gr0305m008"
+              },
+              "code": {
+                "id": "GR0305M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M009",
+              "name": {
+                "local": "Sofades",
+                "en": "Sofades",
+                "slug": "sofades-gr0305m009"
+              },
+              "code": {
+                "id": "GR0305M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M010",
+              "name": {
+                "local": "Tyrnavos",
+                "en": "Tyrnavos",
+                "slug": "tyrnavos-gr0305m010"
+              },
+              "code": {
+                "id": "GR0305M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M011",
+              "name": {
+                "local": "Kalampaka",
+                "en": "Kalampaka",
+                "slug": "kalampaka-gr0305m011"
+              },
+              "code": {
+                "id": "GR0305M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M012",
+              "name": {
+                "local": "Skiathos",
+                "en": "Skiathos",
+                "slug": "skiathos-gr0305m012"
+              },
+              "code": {
+                "id": "GR0305M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M013",
+              "name": {
+                "local": "Alonnisos",
+                "en": "Alonnisos",
+                "slug": "alonnisos-gr0305m013"
+              },
+              "code": {
+                "id": "GR0305M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M014",
+              "name": {
+                "local": "Alonissos",
+                "en": "Alonissos",
+                "slug": "alonissos-gr0305m014"
+              },
+              "code": {
+                "id": "GR0305M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M015",
+              "name": {
+                "local": "Agia",
+                "en": "Agia",
+                "slug": "agia-gr0305m015"
+              },
+              "code": {
+                "id": "GR0305M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M016",
+              "name": {
+                "local": "Lake Plastiras",
+                "en": "Lake Plastiras",
+                "slug": "lake-plastiras-gr0305m016"
+              },
+              "code": {
+                "id": "GR0305M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M017",
+              "name": {
+                "local": "Tyrnavos",
+                "en": "Tyrnavos",
+                "slug": "tyrnavos-gr0305m017"
+              },
+              "code": {
+                "id": "GR0305M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M018",
+              "name": {
+                "local": "Agia",
+                "en": "Agia",
+                "slug": "agia-gr0305m018"
+              },
+              "code": {
+                "id": "GR0305M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M019",
+              "name": {
+                "local": "Tempi",
+                "en": "Tempi",
+                "slug": "tempi-gr0305m019"
+              },
+              "code": {
+                "id": "GR0305M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M020",
+              "name": {
+                "local": "Mouzaki",
+                "en": "Mouzaki",
+                "slug": "mouzaki-gr0305m020"
+              },
+              "code": {
+                "id": "GR0305M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M021",
+              "name": {
+                "local": "Farsala",
+                "en": "Farsala",
+                "slug": "farsala-gr0305m021"
+              },
+              "code": {
+                "id": "GR0305M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M022",
+              "name": {
+                "local": "Mouzaki",
+                "en": "Mouzaki",
+                "slug": "mouzaki-gr0305m022"
+              },
+              "code": {
+                "id": "GR0305M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M023",
+              "name": {
+                "local": "Sofades",
+                "en": "Sofades",
+                "slug": "sofades-gr0305m023"
+              },
+              "code": {
+                "id": "GR0305M023",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M024",
+              "name": {
+                "local": "Farsala",
+                "en": "Farsala",
+                "slug": "farsala-gr0305m024"
+              },
+              "code": {
+                "id": "GR0305M024",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M025",
+              "name": {
+                "local": "Almyros",
+                "en": "Almyros",
+                "slug": "almyros-gr0305m025"
+              },
+              "code": {
+                "id": "GR0305M025",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M026",
+              "name": {
+                "local": "Almyros",
+                "en": "Almyros",
+                "slug": "almyros-gr0305m026"
+              },
+              "code": {
+                "id": "GR0305M026",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M027",
+              "name": {
+                "local": "Farkadona",
+                "en": "Farkadona",
+                "slug": "farkadona-gr0305m027"
+              },
+              "code": {
+                "id": "GR0305M027",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M028",
+              "name": {
+                "local": "Trikala",
+                "en": "Trikala",
+                "slug": "trikala-gr0305m028"
+              },
+              "code": {
+                "id": "GR0305M028",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M029",
+              "name": {
+                "local": "Skiathos",
+                "en": "Skiathos",
+                "slug": "skiathos-gr0305m029"
+              },
+              "code": {
+                "id": "GR0305M029",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M030",
+              "name": {
+                "local": "Larissa",
+                "en": "Larissa",
+                "slug": "larissa-gr0305m030"
+              },
+              "code": {
+                "id": "GR0305M030",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M031",
+              "name": {
+                "local": "Palamas",
+                "en": "Palamas",
+                "slug": "palamas-gr0305m031"
+              },
+              "code": {
+                "id": "GR0305M031",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M032",
+              "name": {
+                "local": "Skopelos",
+                "en": "Skopelos",
+                "slug": "skopelos-gr0305m032"
+              },
+              "code": {
+                "id": "GR0305M032",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M033",
+              "name": {
+                "local": "Argithea",
+                "en": "Argithea",
+                "slug": "argithea-gr0305m033"
+              },
+              "code": {
+                "id": "GR0305M033",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M034",
+              "name": {
+                "local": "Karditsa",
+                "en": "Karditsa",
+                "slug": "karditsa-gr0305m034"
+              },
+              "code": {
+                "id": "GR0305M034",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M035",
+              "name": {
+                "local": "Volos",
+                "en": "Volos",
+                "slug": "volos-gr0305m035"
+              },
+              "code": {
+                "id": "GR0305M035",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0305M036",
+              "name": {
+                "local": "Skopelos",
+                "en": "Skopelos",
+                "slug": "skopelos-gr0305m036"
+              },
+              "code": {
+                "id": "GR0305M036",
+                "iso": null
+              }
+            }
+          ]
         },
         {
           "id": "GR0308",
@@ -111,7 +1849,381 @@
           "code": {
             "id": "GR0308",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0308M001",
+              "name": {
+                "local": "Aliartos",
+                "en": "Aliartos",
+                "slug": "aliartos-gr0308m001"
+              },
+              "code": {
+                "id": "GR0308M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M002",
+              "name": {
+                "local": "Dirfys-Messapia",
+                "en": "Dirfys-Messapia",
+                "slug": "dirfys-messapia-gr0308m002"
+              },
+              "code": {
+                "id": "GR0308M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M003",
+              "name": {
+                "local": "Istiaia-Aidipsos",
+                "en": "Istiaia-Aidipsos",
+                "slug": "istiaia-aidipsos-gr0308m003"
+              },
+              "code": {
+                "id": "GR0308M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M004",
+              "name": {
+                "local": "Kymi-Aliveri",
+                "en": "Kymi-Aliveri",
+                "slug": "kymi-aliveri-gr0308m004"
+              },
+              "code": {
+                "id": "GR0308M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M005",
+              "name": {
+                "local": "Mantoudi-Limni-Agia Anna",
+                "en": "Mantoudi-Limni-Agia Anna",
+                "slug": "mantoudi-limni-agia-anna-gr0308m005"
+              },
+              "code": {
+                "id": "GR0308M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M006",
+              "name": {
+                "local": "Distomo-Arachova-Antikyra",
+                "en": "Distomo-Arachova-Antikyra",
+                "slug": "distomo-arachova-antikyra-gr0308m006"
+              },
+              "code": {
+                "id": "GR0308M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M007",
+              "name": {
+                "local": "Karpenisi",
+                "en": "Karpenisi",
+                "slug": "karpenisi-gr0308m007"
+              },
+              "code": {
+                "id": "GR0308M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M008",
+              "name": {
+                "local": "Aliartos",
+                "en": "Aliartos",
+                "slug": "aliartos-gr0308m008"
+              },
+              "code": {
+                "id": "GR0308M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M009",
+              "name": {
+                "local": "Stylida",
+                "en": "Stylida",
+                "slug": "stylida-gr0308m009"
+              },
+              "code": {
+                "id": "GR0308M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M010",
+              "name": {
+                "local": "Chalcis",
+                "en": "Chalcis",
+                "slug": "chalcis-gr0308m010"
+              },
+              "code": {
+                "id": "GR0308M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M011",
+              "name": {
+                "local": "Agrafa",
+                "en": "Agrafa",
+                "slug": "agrafa-gr0308m011"
+              },
+              "code": {
+                "id": "GR0308M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M012",
+              "name": {
+                "local": "Amfikleia-Elateia",
+                "en": "Amfikleia-Elateia",
+                "slug": "amfikleia-elateia-gr0308m012"
+              },
+              "code": {
+                "id": "GR0308M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M013",
+              "name": {
+                "local": "Stylida",
+                "en": "Stylida",
+                "slug": "stylida-gr0308m013"
+              },
+              "code": {
+                "id": "GR0308M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M014",
+              "name": {
+                "local": "Eretria",
+                "en": "Eretria",
+                "slug": "eretria-gr0308m014"
+              },
+              "code": {
+                "id": "GR0308M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M015",
+              "name": {
+                "local": "Livadeia",
+                "en": "Livadeia",
+                "slug": "livadeia-gr0308m015"
+              },
+              "code": {
+                "id": "GR0308M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M016",
+              "name": {
+                "local": "Karystos",
+                "en": "Karystos",
+                "slug": "karystos-gr0308m016"
+              },
+              "code": {
+                "id": "GR0308M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M017",
+              "name": {
+                "local": "Domokos",
+                "en": "Domokos",
+                "slug": "domokos-gr0308m017"
+              },
+              "code": {
+                "id": "GR0308M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M018",
+              "name": {
+                "local": "Karystos",
+                "en": "Karystos",
+                "slug": "karystos-gr0308m018"
+              },
+              "code": {
+                "id": "GR0308M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M019",
+              "name": {
+                "local": "Thebes",
+                "en": "Thebes",
+                "slug": "thebes-gr0308m019"
+              },
+              "code": {
+                "id": "GR0308M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M020",
+              "name": {
+                "local": "Eretria",
+                "en": "Eretria",
+                "slug": "eretria-gr0308m020"
+              },
+              "code": {
+                "id": "GR0308M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M021",
+              "name": {
+                "local": "Skyros",
+                "en": "Skyros",
+                "slug": "skyros-gr0308m021"
+              },
+              "code": {
+                "id": "GR0308M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M022",
+              "name": {
+                "local": "Skyros",
+                "en": "Skyros",
+                "slug": "skyros-gr0308m022"
+              },
+              "code": {
+                "id": "GR0308M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M023",
+              "name": {
+                "local": "Delphi",
+                "en": "Delphi",
+                "slug": "delphi-gr0308m023"
+              },
+              "code": {
+                "id": "GR0308M023",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M024",
+              "name": {
+                "local": "Lamia",
+                "en": "Lamia",
+                "slug": "lamia-gr0308m024"
+              },
+              "code": {
+                "id": "GR0308M024",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M025",
+              "name": {
+                "local": "Domokos",
+                "en": "Domokos",
+                "slug": "domokos-gr0308m025"
+              },
+              "code": {
+                "id": "GR0308M025",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M026",
+              "name": {
+                "local": "Lokroi",
+                "en": "Lokroi",
+                "slug": "lokroi-gr0308m026"
+              },
+              "code": {
+                "id": "GR0308M026",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M027",
+              "name": {
+                "local": "Makrakomi",
+                "en": "Makrakomi",
+                "slug": "makrakomi-gr0308m027"
+              },
+              "code": {
+                "id": "GR0308M027",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M028",
+              "name": {
+                "local": "Dorida",
+                "en": "Dorida",
+                "slug": "dorida-gr0308m028"
+              },
+              "code": {
+                "id": "GR0308M028",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M029",
+              "name": {
+                "local": "Molos-Agios Konstantinos",
+                "en": "Molos-Agios Konstantinos",
+                "slug": "molos-agios-konstantinos-gr0308m029"
+              },
+              "code": {
+                "id": "GR0308M029",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M030",
+              "name": {
+                "local": "Orchomenos",
+                "en": "Orchomenos",
+                "slug": "orchomenos-gr0308m030"
+              },
+              "code": {
+                "id": "GR0308M030",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0308M031",
+              "name": {
+                "local": "Tanagra",
+                "en": "Tanagra",
+                "slug": "tanagra-gr0308m031"
+              },
+              "code": {
+                "id": "GR0308M031",
+                "iso": null
+              }
+            }
+          ]
         }
       ]
     },
@@ -137,7 +2249,105 @@
           "code": {
             "id": "GR0406",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0406M001",
+              "name": {
+                "local": "Meganisi",
+                "en": "Meganisi",
+                "slug": "meganisi-gr0406m001"
+              },
+              "code": {
+                "id": "GR0406M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0406M002",
+              "name": {
+                "local": "Meganisi",
+                "en": "Meganisi",
+                "slug": "meganisi-gr0406m002"
+              },
+              "code": {
+                "id": "GR0406M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0406M003",
+              "name": {
+                "local": "Lefkada",
+                "en": "Lefkada",
+                "slug": "lefkada-gr0406m003"
+              },
+              "code": {
+                "id": "GR0406M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0406M004",
+              "name": {
+                "local": "Paxoi",
+                "en": "Paxoi",
+                "slug": "paxoi-gr0406m004"
+              },
+              "code": {
+                "id": "GR0406M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0406M005",
+              "name": {
+                "local": "Corfu",
+                "en": "Corfu",
+                "slug": "corfu-gr0406m005"
+              },
+              "code": {
+                "id": "GR0406M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0406M006",
+              "name": {
+                "local": "Kefalonia",
+                "en": "Kefalonia",
+                "slug": "kefalonia-gr0406m006"
+              },
+              "code": {
+                "id": "GR0406M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0406M007",
+              "name": {
+                "local": "Zakynthos",
+                "en": "Zakynthos",
+                "slug": "zakynthos-gr0406m007"
+              },
+              "code": {
+                "id": "GR0406M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0406M008",
+              "name": {
+                "local": "Paxoi",
+                "en": "Paxoi",
+                "slug": "paxoi-gr0406m008"
+              },
+              "code": {
+                "id": "GR0406M008",
+                "iso": null
+              }
+            }
+          ]
         },
         {
           "id": "GR0407",
@@ -149,7 +2359,285 @@
           "code": {
             "id": "GR0407",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0407M001",
+              "name": {
+                "local": "Aigialeia",
+                "en": "Aigialeia",
+                "slug": "aigialeia-gr0407m001"
+              },
+              "code": {
+                "id": "GR0407M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M002",
+              "name": {
+                "local": "Andritsaina-Krestena",
+                "en": "Andritsaina-Krestena",
+                "slug": "andritsaina-krestena-gr0407m002"
+              },
+              "code": {
+                "id": "GR0407M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M003",
+              "name": {
+                "local": "Agrinio",
+                "en": "Agrinio",
+                "slug": "agrinio-gr0407m003"
+              },
+              "code": {
+                "id": "GR0407M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M004",
+              "name": {
+                "local": "Zacharo",
+                "en": "Zacharo",
+                "slug": "zacharo-gr0407m004"
+              },
+              "code": {
+                "id": "GR0407M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M005",
+              "name": {
+                "local": "Zacharo",
+                "en": "Zacharo",
+                "slug": "zacharo-gr0407m005"
+              },
+              "code": {
+                "id": "GR0407M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M006",
+              "name": {
+                "local": "Thermo",
+                "en": "Thermo",
+                "slug": "thermo-gr0407m006"
+              },
+              "code": {
+                "id": "GR0407M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M007",
+              "name": {
+                "local": "Kalavryta",
+                "en": "Kalavryta",
+                "slug": "kalavryta-gr0407m007"
+              },
+              "code": {
+                "id": "GR0407M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M008",
+              "name": {
+                "local": "West Achaea",
+                "en": "West Achaea",
+                "slug": "west-achaea-gr0407m008"
+              },
+              "code": {
+                "id": "GR0407M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M009",
+              "name": {
+                "local": "Erymanthos",
+                "en": "Erymanthos",
+                "slug": "erymanthos-gr0407m009"
+              },
+              "code": {
+                "id": "GR0407M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M010",
+              "name": {
+                "local": "Amfilochia",
+                "en": "Amfilochia",
+                "slug": "amfilochia-gr0407m010"
+              },
+              "code": {
+                "id": "GR0407M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M011",
+              "name": {
+                "local": "Pineios",
+                "en": "Pineios",
+                "slug": "pineios-gr0407m011"
+              },
+              "code": {
+                "id": "GR0407M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M012",
+              "name": {
+                "local": "Patras",
+                "en": "Patras",
+                "slug": "patras-gr0407m012"
+              },
+              "code": {
+                "id": "GR0407M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M013",
+              "name": {
+                "local": "Andravida-Kyllini",
+                "en": "Andravida-Kyllini",
+                "slug": "andravida-kyllini-gr0407m013"
+              },
+              "code": {
+                "id": "GR0407M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M014",
+              "name": {
+                "local": "Olympia",
+                "en": "Olympia",
+                "slug": "olympia-gr0407m014"
+              },
+              "code": {
+                "id": "GR0407M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M015",
+              "name": {
+                "local": "Aktio-Vonitsa",
+                "en": "Aktio-Vonitsa",
+                "slug": "aktio-vonitsa-gr0407m015"
+              },
+              "code": {
+                "id": "GR0407M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M016",
+              "name": {
+                "local": "Thermo",
+                "en": "Thermo",
+                "slug": "thermo-gr0407m016"
+              },
+              "code": {
+                "id": "GR0407M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M017",
+              "name": {
+                "local": "Amfilochia",
+                "en": "Amfilochia",
+                "slug": "amfilochia-gr0407m017"
+              },
+              "code": {
+                "id": "GR0407M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M018",
+              "name": {
+                "local": "Agrinio",
+                "en": "Agrinio",
+                "slug": "agrinio-gr0407m018"
+              },
+              "code": {
+                "id": "GR0407M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M019",
+              "name": {
+                "local": "Pyrgos",
+                "en": "Pyrgos",
+                "slug": "pyrgos-gr0407m019"
+              },
+              "code": {
+                "id": "GR0407M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M020",
+              "name": {
+                "local": "Ilida (Dimos Ilidas)",
+                "en": "Ilida (Dimos Ilidas)",
+                "slug": "ilida-dimos-ilidas-gr0407m020"
+              },
+              "code": {
+                "id": "GR0407M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M021",
+              "name": {
+                "local": "Missolonghi",
+                "en": "Missolonghi",
+                "slug": "missolonghi-gr0407m021"
+              },
+              "code": {
+                "id": "GR0407M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M022",
+              "name": {
+                "local": "Nafpaktia",
+                "en": "Nafpaktia",
+                "slug": "nafpaktia-gr0407m022"
+              },
+              "code": {
+                "id": "GR0407M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0407M023",
+              "name": {
+                "local": "Xiromero",
+                "en": "Xiromero",
+                "slug": "xiromero-gr0407m023"
+              },
+              "code": {
+                "id": "GR0407M023",
+                "iso": null
+              }
+            }
+          ]
         },
         {
           "id": "GR0410",
@@ -161,7 +2649,357 @@
           "code": {
             "id": "GR0410",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0410M001",
+              "name": {
+                "local": "East Mani",
+                "en": "East Mani",
+                "slug": "east-mani-gr0410m001"
+              },
+              "code": {
+                "id": "GR0410M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M002",
+              "name": {
+                "local": "Nemea",
+                "en": "Nemea",
+                "slug": "nemea-gr0410m002"
+              },
+              "code": {
+                "id": "GR0410M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M003",
+              "name": {
+                "local": "Elafonisos",
+                "en": "Elafonisos",
+                "slug": "elafonisos-gr0410m003"
+              },
+              "code": {
+                "id": "GR0410M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M004",
+              "name": {
+                "local": "Ermionida",
+                "en": "Ermionida",
+                "slug": "ermionida-gr0410m004"
+              },
+              "code": {
+                "id": "GR0410M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M005",
+              "name": {
+                "local": "Sikyona",
+                "en": "Sikyona",
+                "slug": "sikyona-gr0410m005"
+              },
+              "code": {
+                "id": "GR0410M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M006",
+              "name": {
+                "local": "Megalopolis",
+                "en": "Megalopolis",
+                "slug": "megalopolis-gr0410m006"
+              },
+              "code": {
+                "id": "GR0410M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M007",
+              "name": {
+                "local": "Elafonisos",
+                "en": "Elafonisos",
+                "slug": "elafonisos-gr0410m007"
+              },
+              "code": {
+                "id": "GR0410M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M008",
+              "name": {
+                "local": "Loutraki-Agioi Theodoroi",
+                "en": "Loutraki-Agioi Theodoroi",
+                "slug": "loutraki-agioi-theodoroi-gr0410m008"
+              },
+              "code": {
+                "id": "GR0410M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M009",
+              "name": {
+                "local": "Xylokastro-Evrostina",
+                "en": "Xylokastro-Evrostina",
+                "slug": "xylokastro-evrostina-gr0410m009"
+              },
+              "code": {
+                "id": "GR0410M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M010",
+              "name": {
+                "local": "Argos-Mykines",
+                "en": "Argos-Mykines",
+                "slug": "argos-mykines-gr0410m010"
+              },
+              "code": {
+                "id": "GR0410M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M011",
+              "name": {
+                "local": "Messene",
+                "en": "Messene",
+                "slug": "messene-gr0410m011"
+              },
+              "code": {
+                "id": "GR0410M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M012",
+              "name": {
+                "local": "Oichalia",
+                "en": "Oichalia",
+                "slug": "oichalia-gr0410m012"
+              },
+              "code": {
+                "id": "GR0410M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M013",
+              "name": {
+                "local": "Pylos-Nestoras",
+                "en": "Pylos-Nestoras",
+                "slug": "pylos-nestoras-gr0410m013"
+              },
+              "code": {
+                "id": "GR0410M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M014",
+              "name": {
+                "local": "Trifylia",
+                "en": "Trifylia",
+                "slug": "trifylia-gr0410m014"
+              },
+              "code": {
+                "id": "GR0410M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M015",
+              "name": {
+                "local": "Sparti",
+                "en": "Sparti",
+                "slug": "sparti-gr0410m015"
+              },
+              "code": {
+                "id": "GR0410M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M016",
+              "name": {
+                "local": "Megalopoli",
+                "en": "Megalopoli",
+                "slug": "megalopoli-gr0410m016"
+              },
+              "code": {
+                "id": "GR0410M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M017",
+              "name": {
+                "local": "Velo-Vocha",
+                "en": "Velo-Vocha",
+                "slug": "velo-vocha-gr0410m017"
+              },
+              "code": {
+                "id": "GR0410M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M018",
+              "name": {
+                "local": "Gortynia",
+                "en": "Gortynia",
+                "slug": "gortynia-gr0410m018"
+              },
+              "code": {
+                "id": "GR0410M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M019",
+              "name": {
+                "local": "South Kynouria",
+                "en": "South Kynouria",
+                "slug": "south-kynouria-gr0410m019"
+              },
+              "code": {
+                "id": "GR0410M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M020",
+              "name": {
+                "local": "Epidaurus",
+                "en": "Epidaurus",
+                "slug": "epidaurus-gr0410m020"
+              },
+              "code": {
+                "id": "GR0410M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M021",
+              "name": {
+                "local": "Tripoli",
+                "en": "Tripoli",
+                "slug": "tripoli-gr0410m021"
+              },
+              "code": {
+                "id": "GR0410M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M022",
+              "name": {
+                "local": "Monemvasia",
+                "en": "Monemvasia",
+                "slug": "monemvasia-gr0410m022"
+              },
+              "code": {
+                "id": "GR0410M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M023",
+              "name": {
+                "local": "Corinth",
+                "en": "Corinth",
+                "slug": "corinth-gr0410m023"
+              },
+              "code": {
+                "id": "GR0410M023",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M024",
+              "name": {
+                "local": "North Kynouria",
+                "en": "North Kynouria",
+                "slug": "north-kynouria-gr0410m024"
+              },
+              "code": {
+                "id": "GR0410M024",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M025",
+              "name": {
+                "local": "Nafplio",
+                "en": "Nafplio",
+                "slug": "nafplio-gr0410m025"
+              },
+              "code": {
+                "id": "GR0410M025",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M026",
+              "name": {
+                "local": "Kalamata",
+                "en": "Kalamata",
+                "slug": "kalamata-gr0410m026"
+              },
+              "code": {
+                "id": "GR0410M026",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M027",
+              "name": {
+                "local": "Nemea",
+                "en": "Nemea",
+                "slug": "nemea-gr0410m027"
+              },
+              "code": {
+                "id": "GR0410M027",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M028",
+              "name": {
+                "local": "Evrotas",
+                "en": "Evrotas",
+                "slug": "evrotas-gr0410m028"
+              },
+              "code": {
+                "id": "GR0410M028",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M029",
+              "name": {
+                "local": "West Mani",
+                "en": "West Mani",
+                "slug": "west-mani-gr0410m029"
+              },
+              "code": {
+                "id": "GR0410M029",
+                "iso": null
+              }
+            }
+          ]
         }
       ]
     },
@@ -187,7 +3025,717 @@
           "code": {
             "id": "GR0509",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0509M001",
+              "name": {
+                "local": "Hydra / Ydra (Dimos Ydras)",
+                "en": "Hydra / Ydra (Dimos Ydras)",
+                "slug": "hydra-ydra-dimos-ydras-gr0509m001"
+              },
+              "code": {
+                "id": "GR0509M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M002",
+              "name": {
+                "local": "Pallini",
+                "en": "Pallini",
+                "slug": "pallini-gr0509m002"
+              },
+              "code": {
+                "id": "GR0509M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M003",
+              "name": {
+                "local": "Kallithea",
+                "en": "Kallithea",
+                "slug": "kallithea-gr0509m003"
+              },
+              "code": {
+                "id": "GR0509M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M004",
+              "name": {
+                "local": "Metamorfosi",
+                "en": "Metamorfosi",
+                "slug": "metamorfosi-gr0509m004"
+              },
+              "code": {
+                "id": "GR0509M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M005",
+              "name": {
+                "local": "Nea Smyrni",
+                "en": "Nea Smyrni",
+                "slug": "nea-smyrni-gr0509m005"
+              },
+              "code": {
+                "id": "GR0509M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M006",
+              "name": {
+                "local": "Perama",
+                "en": "Perama",
+                "slug": "perama-gr0509m006"
+              },
+              "code": {
+                "id": "GR0509M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M007",
+              "name": {
+                "local": "Oropos",
+                "en": "Oropos",
+                "slug": "oropos-gr0509m007"
+              },
+              "code": {
+                "id": "GR0509M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M008",
+              "name": {
+                "local": "Kythira",
+                "en": "Kythira",
+                "slug": "kythira-gr0509m008"
+              },
+              "code": {
+                "id": "GR0509M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M009",
+              "name": {
+                "local": "Aspropyrgos",
+                "en": "Aspropyrgos",
+                "slug": "aspropyrgos-gr0509m009"
+              },
+              "code": {
+                "id": "GR0509M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M010",
+              "name": {
+                "local": "Nea Ionia",
+                "en": "Nea Ionia",
+                "slug": "nea-ionia-gr0509m010"
+              },
+              "code": {
+                "id": "GR0509M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M011",
+              "name": {
+                "local": "Vrilissia",
+                "en": "Vrilissia",
+                "slug": "vrilissia-gr0509m011"
+              },
+              "code": {
+                "id": "GR0509M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M012",
+              "name": {
+                "local": "Amarousion",
+                "en": "Amarousion",
+                "slug": "amarousion-gr0509m012"
+              },
+              "code": {
+                "id": "GR0509M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M013",
+              "name": {
+                "local": "Piraeus",
+                "en": "Piraeus",
+                "slug": "piraeus-gr0509m013"
+              },
+              "code": {
+                "id": "GR0509M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M014",
+              "name": {
+                "local": "Chalandri",
+                "en": "Chalandri",
+                "slug": "chalandri-gr0509m014"
+              },
+              "code": {
+                "id": "GR0509M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M015",
+              "name": {
+                "local": "Markopoulo Mesogaias",
+                "en": "Markopoulo Mesogaias",
+                "slug": "markopoulo-mesogaias-gr0509m015"
+              },
+              "code": {
+                "id": "GR0509M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M016",
+              "name": {
+                "local": "Agios Dimitrios",
+                "en": "Agios Dimitrios",
+                "slug": "agios-dimitrios-gr0509m016"
+              },
+              "code": {
+                "id": "GR0509M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M017",
+              "name": {
+                "local": "Agkistri",
+                "en": "Agkistri",
+                "slug": "agkistri-gr0509m017"
+              },
+              "code": {
+                "id": "GR0509M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M018",
+              "name": {
+                "local": "Palaio Faliro",
+                "en": "Palaio Faliro",
+                "slug": "palaio-faliro-gr0509m018"
+              },
+              "code": {
+                "id": "GR0509M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M019",
+              "name": {
+                "local": "Agia Paraskevi",
+                "en": "Agia Paraskevi",
+                "slug": "agia-paraskevi-gr0509m019"
+              },
+              "code": {
+                "id": "GR0509M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M020",
+              "name": {
+                "local": "Kropia",
+                "en": "Kropia",
+                "slug": "kropia-gr0509m020"
+              },
+              "code": {
+                "id": "GR0509M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M021",
+              "name": {
+                "local": "Elefsina",
+                "en": "Elefsina",
+                "slug": "elefsina-gr0509m021"
+              },
+              "code": {
+                "id": "GR0509M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M022",
+              "name": {
+                "local": "Hydra",
+                "en": "Hydra",
+                "slug": "hydra-gr0509m022"
+              },
+              "code": {
+                "id": "GR0509M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M023",
+              "name": {
+                "local": "Athens",
+                "en": "Athens",
+                "slug": "athens-gr0509m023"
+              },
+              "code": {
+                "id": "GR0509M023",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M024",
+              "name": {
+                "local": "Dafni-Ymittos",
+                "en": "Dafni-Ymittos",
+                "slug": "dafni-ymittos-gr0509m024"
+              },
+              "code": {
+                "id": "GR0509M024",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M025",
+              "name": {
+                "local": "Filadelfeia-Chalkidona",
+                "en": "Filadelfeia-Chalkidona",
+                "slug": "filadelfeia-chalkidona-gr0509m025"
+              },
+              "code": {
+                "id": "GR0509M025",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M026",
+              "name": {
+                "local": "Keratsini-Drapetsona",
+                "en": "Keratsini-Drapetsona",
+                "slug": "keratsini-drapetsona-gr0509m026"
+              },
+              "code": {
+                "id": "GR0509M026",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M027",
+              "name": {
+                "local": "Nikaia-Agios Ioannis Rentis",
+                "en": "Nikaia-Agios Ioannis Rentis",
+                "slug": "nikaia-agios-ioannis-rentis-gr0509m027"
+              },
+              "code": {
+                "id": "GR0509M027",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M028",
+              "name": {
+                "local": "Lavreotiki",
+                "en": "Lavreotiki",
+                "slug": "lavreotiki-gr0509m028"
+              },
+              "code": {
+                "id": "GR0509M028",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M029",
+              "name": {
+                "local": "Rafina-Pikermi",
+                "en": "Rafina-Pikermi",
+                "slug": "rafina-pikermi-gr0509m029"
+              },
+              "code": {
+                "id": "GR0509M029",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M030",
+              "name": {
+                "local": "Spata-Artemida",
+                "en": "Spata-Artemida",
+                "slug": "spata-artemida-gr0509m030"
+              },
+              "code": {
+                "id": "GR0509M030",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M031",
+              "name": {
+                "local": "Vari-Voula-Vouliagmeni",
+                "en": "Vari-Voula-Vouliagmeni",
+                "slug": "vari-voula-vouliagmeni-gr0509m031"
+              },
+              "code": {
+                "id": "GR0509M031",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M032",
+              "name": {
+                "local": "Marathon",
+                "en": "Marathon",
+                "slug": "marathon-gr0509m032"
+              },
+              "code": {
+                "id": "GR0509M032",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M033",
+              "name": {
+                "local": "Kaisariani",
+                "en": "Kaisariani",
+                "slug": "kaisariani-gr0509m033"
+              },
+              "code": {
+                "id": "GR0509M033",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M034",
+              "name": {
+                "local": "Megara",
+                "en": "Megara",
+                "slug": "megara-gr0509m034"
+              },
+              "code": {
+                "id": "GR0509M034",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M035",
+              "name": {
+                "local": "Ilio",
+                "en": "Ilio",
+                "slug": "ilio-gr0509m035"
+              },
+              "code": {
+                "id": "GR0509M035",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M036",
+              "name": {
+                "local": "Vyronas",
+                "en": "Vyronas",
+                "slug": "vyronas-gr0509m036"
+              },
+              "code": {
+                "id": "GR0509M036",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M037",
+              "name": {
+                "local": "Lykovrysi-Pefki",
+                "en": "Lykovrysi-Pefki",
+                "slug": "lykovrysi-pefki-gr0509m037"
+              },
+              "code": {
+                "id": "GR0509M037",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M038",
+              "name": {
+                "local": "Mandra-Eidyllia",
+                "en": "Mandra-Eidyllia",
+                "slug": "mandra-eidyllia-gr0509m038"
+              },
+              "code": {
+                "id": "GR0509M038",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M039",
+              "name": {
+                "local": "Fyli",
+                "en": "Fyli",
+                "slug": "fyli-gr0509m039"
+              },
+              "code": {
+                "id": "GR0509M039",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M040",
+              "name": {
+                "local": "Korydallos",
+                "en": "Korydallos",
+                "slug": "korydallos-gr0509m040"
+              },
+              "code": {
+                "id": "GR0509M040",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M041",
+              "name": {
+                "local": "Ilioupoli",
+                "en": "Ilioupoli",
+                "slug": "ilioupoli-gr0509m041"
+              },
+              "code": {
+                "id": "GR0509M041",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M042",
+              "name": {
+                "local": "Irakleio",
+                "en": "Irakleio",
+                "slug": "irakleio-gr0509m042"
+              },
+              "code": {
+                "id": "GR0509M042",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M043",
+              "name": {
+                "local": "Kallithea",
+                "en": "Kallithea",
+                "slug": "kallithea-gr0509m043"
+              },
+              "code": {
+                "id": "GR0509M043",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M044",
+              "name": {
+                "local": "Papagou-Cholargos",
+                "en": "Papagou-Cholargos",
+                "slug": "papagou-cholargos-gr0509m044"
+              },
+              "code": {
+                "id": "GR0509M044",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M045",
+              "name": {
+                "local": "Glyfada",
+                "en": "Glyfada",
+                "slug": "glyfada-gr0509m045"
+              },
+              "code": {
+                "id": "GR0509M045",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M046",
+              "name": {
+                "local": "Galatsi",
+                "en": "Galatsi",
+                "slug": "galatsi-gr0509m046"
+              },
+              "code": {
+                "id": "GR0509M046",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M047",
+              "name": {
+                "local": "Saronikos",
+                "en": "Saronikos",
+                "slug": "saronikos-gr0509m047"
+              },
+              "code": {
+                "id": "GR0509M047",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M048",
+              "name": {
+                "local": "ApokentromÃ©ni DioÃ­kisi AttikÃ­s",
+                "en": "ApokentromÃ©ni DioÃ­kisi AttikÃ­s",
+                "slug": "apokentroma-ni-dioa-kisi-attika-s-gr0509m048"
+              },
+              "code": {
+                "id": "GR0509M048",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M049",
+              "name": {
+                "local": "Marousi",
+                "en": "Marousi",
+                "slug": "marousi-gr0509m049"
+              },
+              "code": {
+                "id": "GR0509M049",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M050",
+              "name": {
+                "local": "Zografos",
+                "en": "Zografos",
+                "slug": "zografos-gr0509m050"
+              },
+              "code": {
+                "id": "GR0509M050",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M051",
+              "name": {
+                "local": "Aigaleo",
+                "en": "Aigaleo",
+                "slug": "aigaleo-gr0509m051"
+              },
+              "code": {
+                "id": "GR0509M051",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M052",
+              "name": {
+                "local": "Chaidari",
+                "en": "Chaidari",
+                "slug": "chaidari-gr0509m052"
+              },
+              "code": {
+                "id": "GR0509M052",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M053",
+              "name": {
+                "local": "Zografou",
+                "en": "Zografou",
+                "slug": "zografou-gr0509m053"
+              },
+              "code": {
+                "id": "GR0509M053",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M054",
+              "name": {
+                "local": "Agia Varvara",
+                "en": "Agia Varvara",
+                "slug": "agia-varvara-gr0509m054"
+              },
+              "code": {
+                "id": "GR0509M054",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M055",
+              "name": {
+                "local": "Elliniko-Argyroupoli",
+                "en": "Elliniko-Argyroupoli",
+                "slug": "elliniko-argyroupoli-gr0509m055"
+              },
+              "code": {
+                "id": "GR0509M055",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M056",
+              "name": {
+                "local": "Moschato-Tavros",
+                "en": "Moschato-Tavros",
+                "slug": "moschato-tavros-gr0509m056"
+              },
+              "code": {
+                "id": "GR0509M056",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M057",
+              "name": {
+                "local": "Dionysos",
+                "en": "Dionysos",
+                "slug": "dionysos-gr0509m057"
+              },
+              "code": {
+                "id": "GR0509M057",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M058",
+              "name": {
+                "local": "Filothei-Psychiko",
+                "en": "Filothei-Psychiko",
+                "slug": "filothei-psychiko-gr0509m058"
+              },
+              "code": {
+                "id": "GR0509M058",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M059",
+              "name": {
+                "local": "Agioi Anargyroi-Kamatero",
+                "en": "Agioi Anargyroi-Kamatero",
+                "slug": "agioi-anargyroi-kamatero-gr0509m059"
+              },
+              "code": {
+                "id": "GR0509M059",
+                "iso": null
+              }
+            }
+          ]
         }
       ]
     },
@@ -213,7 +3761,81 @@
           "code": {
             "id": "GR0611",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0611M001",
+              "name": {
+                "local": "Psara",
+                "en": "Psara",
+                "slug": "psara-gr0611m001"
+              },
+              "code": {
+                "id": "GR0611M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M002",
+              "name": {
+                "local": "Chios",
+                "en": "Chios",
+                "slug": "chios-gr0611m002"
+              },
+              "code": {
+                "id": "GR0611M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M003",
+              "name": {
+                "local": "Lemnos",
+                "en": "Lemnos",
+                "slug": "lemnos-gr0611m003"
+              },
+              "code": {
+                "id": "GR0611M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M004",
+              "name": {
+                "local": "Samos",
+                "en": "Samos",
+                "slug": "samos-gr0611m004"
+              },
+              "code": {
+                "id": "GR0611M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M005",
+              "name": {
+                "local": "Agios Efstratios",
+                "en": "Agios Efstratios",
+                "slug": "agios-efstratios-gr0611m005"
+              },
+              "code": {
+                "id": "GR0611M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M006",
+              "name": {
+                "local": "Ikaria",
+                "en": "Ikaria",
+                "slug": "ikaria-gr0611m006"
+              },
+              "code": {
+                "id": "GR0611M006",
+                "iso": null
+              }
+            }
+          ]
         },
         {
           "id": "GR0612",
@@ -225,7 +3847,621 @@
           "code": {
             "id": "GR0612",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0612M001",
+              "name": {
+                "local": "Kastelorizo",
+                "en": "Kastelorizo",
+                "slug": "kastelorizo-gr0612m001"
+              },
+              "code": {
+                "id": "GR0612M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M002",
+              "name": {
+                "local": "Kasos",
+                "en": "Kasos",
+                "slug": "kasos-gr0612m002"
+              },
+              "code": {
+                "id": "GR0612M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M003",
+              "name": {
+                "local": "Leipsoi",
+                "en": "Leipsoi",
+                "slug": "leipsoi-gr0612m003"
+              },
+              "code": {
+                "id": "GR0612M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M004",
+              "name": {
+                "local": "Agathonisi",
+                "en": "Agathonisi",
+                "slug": "agathonisi-gr0612m004"
+              },
+              "code": {
+                "id": "GR0612M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M005",
+              "name": {
+                "local": "Serifos",
+                "en": "Serifos",
+                "slug": "serifos-gr0612m005"
+              },
+              "code": {
+                "id": "GR0612M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M006",
+              "name": {
+                "local": "Anafi",
+                "en": "Anafi",
+                "slug": "anafi-gr0612m006"
+              },
+              "code": {
+                "id": "GR0612M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M007",
+              "name": {
+                "local": "Ios",
+                "en": "Ios",
+                "slug": "ios-gr0612m007"
+              },
+              "code": {
+                "id": "GR0612M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M008",
+              "name": {
+                "local": "Kimolos",
+                "en": "Kimolos",
+                "slug": "kimolos-gr0612m008"
+              },
+              "code": {
+                "id": "GR0612M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M009",
+              "name": {
+                "local": "Antiparos",
+                "en": "Antiparos",
+                "slug": "antiparos-gr0612m009"
+              },
+              "code": {
+                "id": "GR0612M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M010",
+              "name": {
+                "local": "Paros",
+                "en": "Paros",
+                "slug": "paros-gr0612m010"
+              },
+              "code": {
+                "id": "GR0612M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M011",
+              "name": {
+                "local": "Anafi",
+                "en": "Anafi",
+                "slug": "anafi-gr0612m011"
+              },
+              "code": {
+                "id": "GR0612M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M012",
+              "name": {
+                "local": "Milos",
+                "en": "Milos",
+                "slug": "milos-gr0612m012"
+              },
+              "code": {
+                "id": "GR0612M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M013",
+              "name": {
+                "local": "Chalki",
+                "en": "Chalki",
+                "slug": "chalki-gr0612m013"
+              },
+              "code": {
+                "id": "GR0612M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M014",
+              "name": {
+                "local": "Kythnos",
+                "en": "Kythnos",
+                "slug": "kythnos-gr0612m014"
+              },
+              "code": {
+                "id": "GR0612M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M015",
+              "name": {
+                "local": "Kastelorizo",
+                "en": "Kastelorizo",
+                "slug": "kastelorizo-gr0612m015"
+              },
+              "code": {
+                "id": "GR0612M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M016",
+              "name": {
+                "local": "Nisyros",
+                "en": "Nisyros",
+                "slug": "nisyros-gr0612m016"
+              },
+              "code": {
+                "id": "GR0612M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M017",
+              "name": {
+                "local": "Sikinos",
+                "en": "Sikinos",
+                "slug": "sikinos-gr0612m017"
+              },
+              "code": {
+                "id": "GR0612M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M018",
+              "name": {
+                "local": "Nisyros",
+                "en": "Nisyros",
+                "slug": "nisyros-gr0612m018"
+              },
+              "code": {
+                "id": "GR0612M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M019",
+              "name": {
+                "local": "Kea",
+                "en": "Kea",
+                "slug": "kea-gr0612m019"
+              },
+              "code": {
+                "id": "GR0612M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M020",
+              "name": {
+                "local": "Kimolos",
+                "en": "Kimolos",
+                "slug": "kimolos-gr0612m020"
+              },
+              "code": {
+                "id": "GR0612M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M021",
+              "name": {
+                "local": "Leipsoi",
+                "en": "Leipsoi",
+                "slug": "leipsoi-gr0612m021"
+              },
+              "code": {
+                "id": "GR0612M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M022",
+              "name": {
+                "local": "Tinos",
+                "en": "Tinos",
+                "slug": "tinos-gr0612m022"
+              },
+              "code": {
+                "id": "GR0612M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M023",
+              "name": {
+                "local": "Sifnos",
+                "en": "Sifnos",
+                "slug": "sifnos-gr0612m023"
+              },
+              "code": {
+                "id": "GR0612M023",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M024",
+              "name": {
+                "local": "Mykonos",
+                "en": "Mykonos",
+                "slug": "mykonos-gr0612m024"
+              },
+              "code": {
+                "id": "GR0612M024",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M025",
+              "name": {
+                "local": "Tilos",
+                "en": "Tilos",
+                "slug": "tilos-gr0612m025"
+              },
+              "code": {
+                "id": "GR0612M025",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M026",
+              "name": {
+                "local": "Symi",
+                "en": "Symi",
+                "slug": "symi-gr0612m026"
+              },
+              "code": {
+                "id": "GR0612M026",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M027",
+              "name": {
+                "local": "Paros",
+                "en": "Paros",
+                "slug": "paros-gr0612m027"
+              },
+              "code": {
+                "id": "GR0612M027",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M028",
+              "name": {
+                "local": "Astypalaia",
+                "en": "Astypalaia",
+                "slug": "astypalaia-gr0612m028"
+              },
+              "code": {
+                "id": "GR0612M028",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M029",
+              "name": {
+                "local": "Amorgos",
+                "en": "Amorgos",
+                "slug": "amorgos-gr0612m029"
+              },
+              "code": {
+                "id": "GR0612M029",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M030",
+              "name": {
+                "local": "Patmos",
+                "en": "Patmos",
+                "slug": "patmos-gr0612m030"
+              },
+              "code": {
+                "id": "GR0612M030",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M031",
+              "name": {
+                "local": "Naxos and Lesser Cyclades",
+                "en": "Naxos and Lesser Cyclades",
+                "slug": "naxos-and-lesser-cyclades-gr0612m031"
+              },
+              "code": {
+                "id": "GR0612M031",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M032",
+              "name": {
+                "local": "Kos",
+                "en": "Kos",
+                "slug": "kos-gr0612m032"
+              },
+              "code": {
+                "id": "GR0612M032",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M033",
+              "name": {
+                "local": "Tinos",
+                "en": "Tinos",
+                "slug": "tinos-gr0612m033"
+              },
+              "code": {
+                "id": "GR0612M033",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M034",
+              "name": {
+                "local": "Symi",
+                "en": "Symi",
+                "slug": "symi-gr0612m034"
+              },
+              "code": {
+                "id": "GR0612M034",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M035",
+              "name": {
+                "local": "Kea",
+                "en": "Kea",
+                "slug": "kea-gr0612m035"
+              },
+              "code": {
+                "id": "GR0612M035",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M036",
+              "name": {
+                "local": "Kos",
+                "en": "Kos",
+                "slug": "kos-gr0612m036"
+              },
+              "code": {
+                "id": "GR0612M036",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M037",
+              "name": {
+                "local": "Tilos",
+                "en": "Tilos",
+                "slug": "tilos-gr0612m037"
+              },
+              "code": {
+                "id": "GR0612M037",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M038",
+              "name": {
+                "local": "Kythnos",
+                "en": "Kythnos",
+                "slug": "kythnos-gr0612m038"
+              },
+              "code": {
+                "id": "GR0612M038",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M039",
+              "name": {
+                "local": "Kalymnos",
+                "en": "Kalymnos",
+                "slug": "kalymnos-gr0612m039"
+              },
+              "code": {
+                "id": "GR0612M039",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M040",
+              "name": {
+                "local": "Ios",
+                "en": "Ios",
+                "slug": "ios-gr0612m040"
+              },
+              "code": {
+                "id": "GR0612M040",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M041",
+              "name": {
+                "local": "Andros",
+                "en": "Andros",
+                "slug": "andros-gr0612m041"
+              },
+              "code": {
+                "id": "GR0612M041",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M042",
+              "name": {
+                "local": "Syros-Ermoupoli",
+                "en": "Syros-Ermoupoli",
+                "slug": "syros-ermoupoli-gr0612m042"
+              },
+              "code": {
+                "id": "GR0612M042",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M043",
+              "name": {
+                "local": "Amorgos",
+                "en": "Amorgos",
+                "slug": "amorgos-gr0612m043"
+              },
+              "code": {
+                "id": "GR0612M043",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M044",
+              "name": {
+                "local": "Serifos",
+                "en": "Serifos",
+                "slug": "serifos-gr0612m044"
+              },
+              "code": {
+                "id": "GR0612M044",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M045",
+              "name": {
+                "local": "Sifnos",
+                "en": "Sifnos",
+                "slug": "sifnos-gr0612m045"
+              },
+              "code": {
+                "id": "GR0612M045",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M046",
+              "name": {
+                "local": "Sikinos",
+                "en": "Sikinos",
+                "slug": "sikinos-gr0612m046"
+              },
+              "code": {
+                "id": "GR0612M046",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M047",
+              "name": {
+                "local": "Folegandros",
+                "en": "Folegandros",
+                "slug": "folegandros-gr0612m047"
+              },
+              "code": {
+                "id": "GR0612M047",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M048",
+              "name": {
+                "local": "Leros",
+                "en": "Leros",
+                "slug": "leros-gr0612m048"
+              },
+              "code": {
+                "id": "GR0612M048",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M049",
+              "name": {
+                "local": "Rhodes",
+                "en": "Rhodes",
+                "slug": "rhodes-gr0612m049"
+              },
+              "code": {
+                "id": "GR0612M049",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M050",
+              "name": {
+                "local": "Mykonos",
+                "en": "Mykonos",
+                "slug": "mykonos-gr0612m050"
+              },
+              "code": {
+                "id": "GR0612M050",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M051",
+              "name": {
+                "local": "Kasos",
+                "en": "Kasos",
+                "slug": "kasos-gr0612m051"
+              },
+              "code": {
+                "id": "GR0612M051",
+                "iso": null
+              }
+            }
+          ]
         }
       ]
     },
@@ -251,7 +4487,297 @@
           "code": {
             "id": "GR0713",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0713M001",
+              "name": {
+                "local": "ApokentromÃ©ni DioÃ­kisi KrÃ­tis",
+                "en": "ApokentromÃ©ni DioÃ­kisi KrÃ­tis",
+                "slug": "apokentroma-ni-dioa-kisi-kra-tis-gr0713m001"
+              },
+              "code": {
+                "id": "GR0713M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M002",
+              "name": {
+                "local": "Gavdos",
+                "en": "Gavdos",
+                "slug": "gavdos-gr0713m002"
+              },
+              "code": {
+                "id": "GR0713M002",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M003",
+              "name": {
+                "local": "Kissamos",
+                "en": "Kissamos",
+                "slug": "kissamos-gr0713m003"
+              },
+              "code": {
+                "id": "GR0713M003",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M004",
+              "name": {
+                "local": "Malevizi",
+                "en": "Malevizi",
+                "slug": "malevizi-gr0713m004"
+              },
+              "code": {
+                "id": "GR0713M004",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M005",
+              "name": {
+                "local": "Chania",
+                "en": "Chania",
+                "slug": "chania-gr0713m005"
+              },
+              "code": {
+                "id": "GR0713M005",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M006",
+              "name": {
+                "local": "Rethymno",
+                "en": "Rethymno",
+                "slug": "rethymno-gr0713m006"
+              },
+              "code": {
+                "id": "GR0713M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M007",
+              "name": {
+                "local": "Apokoronas",
+                "en": "Apokoronas",
+                "slug": "apokoronas-gr0713m007"
+              },
+              "code": {
+                "id": "GR0713M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M008",
+              "name": {
+                "local": "Archanes-Asterousia",
+                "en": "Archanes-Asterousia",
+                "slug": "archanes-asterousia-gr0713m008"
+              },
+              "code": {
+                "id": "GR0713M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M009",
+              "name": {
+                "local": "Minoa Pediada",
+                "en": "Minoa Pediada",
+                "slug": "minoa-pediada-gr0713m009"
+              },
+              "code": {
+                "id": "GR0713M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M010",
+              "name": {
+                "local": "Amari",
+                "en": "Amari",
+                "slug": "amari-gr0713m010"
+              },
+              "code": {
+                "id": "GR0713M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M011",
+              "name": {
+                "local": "Oropedio Lasithiou",
+                "en": "Oropedio Lasithiou",
+                "slug": "oropedio-lasithiou-gr0713m011"
+              },
+              "code": {
+                "id": "GR0713M011",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M012",
+              "name": {
+                "local": "Mylopotamos",
+                "en": "Mylopotamos",
+                "slug": "mylopotamos-gr0713m012"
+              },
+              "code": {
+                "id": "GR0713M012",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M013",
+              "name": {
+                "local": "Siteia",
+                "en": "Siteia",
+                "slug": "siteia-gr0713m013"
+              },
+              "code": {
+                "id": "GR0713M013",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M014",
+              "name": {
+                "local": "Agios Vasileios",
+                "en": "Agios Vasileios",
+                "slug": "agios-vasileios-gr0713m014"
+              },
+              "code": {
+                "id": "GR0713M014",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M015",
+              "name": {
+                "local": "Anogeia",
+                "en": "Anogeia",
+                "slug": "anogeia-gr0713m015"
+              },
+              "code": {
+                "id": "GR0713M015",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M016",
+              "name": {
+                "local": "Chersonisos",
+                "en": "Chersonisos",
+                "slug": "chersonisos-gr0713m016"
+              },
+              "code": {
+                "id": "GR0713M016",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M017",
+              "name": {
+                "local": "Viannos",
+                "en": "Viannos",
+                "slug": "viannos-gr0713m017"
+              },
+              "code": {
+                "id": "GR0713M017",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M018",
+              "name": {
+                "local": "Kantanos-Selino",
+                "en": "Kantanos-Selino",
+                "slug": "kantanos-selino-gr0713m018"
+              },
+              "code": {
+                "id": "GR0713M018",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M019",
+              "name": {
+                "local": "Faistos",
+                "en": "Faistos",
+                "slug": "faistos-gr0713m019"
+              },
+              "code": {
+                "id": "GR0713M019",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M020",
+              "name": {
+                "local": "Agios Nikolaos",
+                "en": "Agios Nikolaos",
+                "slug": "agios-nikolaos-gr0713m020"
+              },
+              "code": {
+                "id": "GR0713M020",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M021",
+              "name": {
+                "local": "Platanias",
+                "en": "Platanias",
+                "slug": "platanias-gr0713m021"
+              },
+              "code": {
+                "id": "GR0713M021",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M022",
+              "name": {
+                "local": "Heraklion",
+                "en": "Heraklion",
+                "slug": "heraklion-gr0713m022"
+              },
+              "code": {
+                "id": "GR0713M022",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M023",
+              "name": {
+                "local": "Ierapetra",
+                "en": "Ierapetra",
+                "slug": "ierapetra-gr0713m023"
+              },
+              "code": {
+                "id": "GR0713M023",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M024",
+              "name": {
+                "local": "Sfakia",
+                "en": "Sfakia",
+                "slug": "sfakia-gr0713m024"
+              },
+              "code": {
+                "id": "GR0713M024",
+                "iso": null
+              }
+            }
+          ]
         }
       ]
     },
@@ -277,7 +4803,21 @@
           "code": {
             "id": "GR0900",
             "iso": null
-          }
+          },
+          "municipality": [
+            {
+              "id": "GR0900M001",
+              "name": {
+                "local": "Agion Oros",
+                "en": "Agion Oros",
+                "slug": "agion-oros-gr0900m001"
+              },
+              "code": {
+                "id": "GR0900M001",
+                "iso": null
+              }
+            }
+          ]
         }
       ]
     }

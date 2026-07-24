@@ -1,0 +1,1298 @@
+[
+  {
+    "id": "GR0713M020",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agios Nikolaos",
+      "en": "Agios Nikolaos",
+      "slug": "agios-nikolaos-gr0713m020"
+    },
+    "code": {
+      "id": "GR0713M020",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.221",
+      "lon": "25.633"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M014",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agios Vasileios",
+      "en": "Agios Vasileios",
+      "slug": "agios-vasileios-gr0713m014"
+    },
+    "code": {
+      "id": "GR0713M014",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.246",
+      "lon": "24.452"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Amari",
+      "en": "Amari",
+      "slug": "amari-gr0713m010"
+    },
+    "code": {
+      "id": "GR0713M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.211",
+      "lon": "24.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M015",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Anogeia",
+      "en": "Anogeia",
+      "slug": "anogeia-gr0713m015"
+    },
+    "code": {
+      "id": "GR0713M015",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.291",
+      "lon": "24.884"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "ApokentromÃ©ni DioÃ­kisi KrÃ­tis",
+      "en": "ApokentromÃ©ni DioÃ­kisi KrÃ­tis",
+      "slug": "apokentroma-ni-dioa-kisi-kra-tis-gr0713m001"
+    },
+    "code": {
+      "id": "GR0713M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.216",
+      "lon": "24.992"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Apokoronas",
+      "en": "Apokoronas",
+      "slug": "apokoronas-gr0713m007"
+    },
+    "code": {
+      "id": "GR0713M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.37",
+      "lon": "24.194"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Archanes-Asterousia",
+      "en": "Archanes-Asterousia",
+      "slug": "archanes-asterousia-gr0713m008"
+    },
+    "code": {
+      "id": "GR0713M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.087",
+      "lon": "25.173"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chania",
+      "en": "Chania",
+      "slug": "chania-gr0713m005"
+    },
+    "code": {
+      "id": "GR0713M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.512",
+      "lon": "24.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M016",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chersonisos",
+      "en": "Chersonisos",
+      "slug": "chersonisos-gr0713m016"
+    },
+    "code": {
+      "id": "GR0713M016",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.311",
+      "lon": "25.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M019",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Faistos",
+      "en": "Faistos",
+      "slug": "faistos-gr0713m019"
+    },
+    "code": {
+      "id": "GR0713M019",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.058",
+      "lon": "24.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gavdos",
+      "en": "Gavdos",
+      "slug": "gavdos-gr0713m002"
+    },
+    "code": {
+      "id": "GR0713M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "34.847",
+      "lon": "24.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M022",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Heraklion",
+      "en": "Heraklion",
+      "slug": "heraklion-gr0713m022"
+    },
+    "code": {
+      "id": "GR0713M022",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.34",
+      "lon": "25.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M023",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ierapetra",
+      "en": "Ierapetra",
+      "slug": "ierapetra-gr0713m023"
+    },
+    "code": {
+      "id": "GR0713M023",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.015",
+      "lon": "25.74"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M018",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kantanos-Selino",
+      "en": "Kantanos-Selino",
+      "slug": "kantanos-selino-gr0713m018"
+    },
+    "code": {
+      "id": "GR0713M018",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.299",
+      "lon": "23.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kissamos",
+      "en": "Kissamos",
+      "slug": "kissamos-gr0713m003"
+    },
+    "code": {
+      "id": "GR0713M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.49",
+      "lon": "23.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Malevizi",
+      "en": "Malevizi",
+      "slug": "malevizi-gr0713m004"
+    },
+    "code": {
+      "id": "GR0713M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.326",
+      "lon": "25.066"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Minoa Pediada",
+      "en": "Minoa Pediada",
+      "slug": "minoa-pediada-gr0713m009"
+    },
+    "code": {
+      "id": "GR0713M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.137",
+      "lon": "25.297"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M012",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mylopotamos",
+      "en": "Mylopotamos",
+      "slug": "mylopotamos-gr0713m012"
+    },
+    "code": {
+      "id": "GR0713M012",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.343",
+      "lon": "24.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M011",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oropedio Lasithiou",
+      "en": "Oropedio Lasithiou",
+      "slug": "oropedio-lasithiou-gr0713m011"
+    },
+    "code": {
+      "id": "GR0713M011",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.163",
+      "lon": "25.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M021",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Platanias",
+      "en": "Platanias",
+      "slug": "platanias-gr0713m021"
+    },
+    "code": {
+      "id": "GR0713M021",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.514",
+      "lon": "23.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Rethymno",
+      "en": "Rethymno",
+      "slug": "rethymno-gr0713m006"
+    },
+    "code": {
+      "id": "GR0713M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.315",
+      "lon": "24.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M024",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sfakia",
+      "en": "Sfakia",
+      "slug": "sfakia-gr0713m024"
+    },
+    "code": {
+      "id": "GR0713M024",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.262",
+      "lon": "24.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M013",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Siteia",
+      "en": "Siteia",
+      "slug": "siteia-gr0713m013"
+    },
+    "code": {
+      "id": "GR0713M013",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.14",
+      "lon": "26.126"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M017",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Viannos",
+      "en": "Viannos",
+      "slug": "viannos-gr0713m017"
+    },
+    "code": {
+      "id": "GR0713M017",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.045",
+      "lon": "25.426"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

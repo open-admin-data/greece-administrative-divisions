@@ -1,6 +1,6 @@
 # Makedonias Thrakis — Greece Administrative Divisions
 
-> 2 peripherys
+> 2 peripherys, 75 municipalitys
 > Code: GR01
 > Coordinates: 40.6, 23.036
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,10 +10,310 @@
 ### Ανατολικής Μακεδονίας και Θράκης (Anatolikis Makedonias kai Thrakis)
 
 Code: GR0101
+Municipalitys: 30
 
+#### Abdera
+
+Code: GR0101M005, Coordinates: 41.045, 24.993
+
+#### Alexandroupoli
+
+Code: GR0101M002, Coordinates: 40.925, 25.978
+
+#### Arriana
+
+Code: GR0101M003, Coordinates: 41.193, 25.728
+
+#### Didymoteicho
+
+Code: GR0101M001, Coordinates: 41.404, 26.39
+
+#### Didymoteicho
+
+Code: GR0101M029, Coordinates: 41.348, 26.496
+
+#### Doxato
+
+Code: GR0101M024, Coordinates: 41.069, 24.249
+
+#### Drama
+
+Code: GR0101M027, Coordinates: 41.307, 24.215
+
+#### Iasmos
+
+Code: GR0101M012, Coordinates: 41.148, 25.219
+
+#### Iasmos
+
+Code: GR0101M020, Coordinates: 41.133, 25.183
+
+#### Kato Nevrokopi
+
+Code: GR0101M010, Coordinates: 41.372, 23.928
+
+#### Kato Nevrokopi
+
+Code: GR0101M013, Coordinates: 41.35, 23.867
+
+#### Kavala
+
+Code: GR0101M030, Coordinates: 41.013, 24.405
+
+#### Komotini
+
+Code: GR0101M022, Coordinates: 41.105, 25.387
+
+#### Maroneia-Sapes
+
+Code: GR0101M004, Coordinates: 40.999, 25.592
+
+#### Myki
+
+Code: GR0101M006, Coordinates: 41.288, 24.961
+
+#### Nestos
+
+Code: GR0101M008, Coordinates: 41.032, 24.638
+
+#### Orestiada
+
+Code: GR0101M014, Coordinates: 41.503, 26.53
+
+#### Orestiada
+
+Code: GR0101M025, Coordinates: 41.591, 26.347
+
+#### Pangaio
+
+Code: GR0101M009, Coordinates: 40.852, 24.134
+
+#### Paranesti
+
+Code: GR0101M011, Coordinates: 41.341, 24.475
+
+#### Prosotsani
+
+Code: GR0101M015, Coordinates: 41.183, 23.967
+
+#### Prosotsani
+
+Code: GR0101M019, Coordinates: 41.185, 23.941
+
+#### Samothrace
+
+Code: GR0101M017, Coordinates: 40.475, 25.553
+
+#### Samothrace
+
+Code: GR0101M026, Coordinates: 40.454, 25.585
+
+#### Soufli
+
+Code: GR0101M023, Coordinates: 41.189, 26.156
+
+#### Thasos
+
+Code: GR0101M016, Coordinates: 40.778, 24.709
+
+#### Thasos
+
+Code: GR0101M028, Coordinates: 40.685, 24.653
+
+#### Topeiros
+
+Code: GR0101M007, Coordinates: 41.015, 24.81
+
+#### Topeiros
+
+Code: GR0101M018, Coordinates: 41.092, 24.773
+
+#### Xanthi
+
+Code: GR0101M021, Coordinates: 41.208, 24.766
 
 ### Κεντρικής Μακεδονίας (Kentrikis Makedonias)
 
 Code: GR0102, Coordinates: 40.6, 23.036
+Municipalitys: 45
 
+#### Alexandreia
+
+Code: GR0102M037, Coordinates: 40.594, 22.463
+
+#### Almopia
+
+Code: GR0102M018, Coordinates: 41.016, 22.08
+
+#### Amfipoli
+
+Code: GR0102M007, Coordinates: 40.906, 23.944
+
+#### Ampelokipoi-Menemeni
+
+Code: GR0102M016, Coordinates: 40.656, 22.892
+
+#### Aristotelis
+
+Code: GR0102M011, Coordinates: 40.483, 23.724
+
+#### Chalkidona
+
+Code: GR0102M005, Coordinates: 40.744, 22.656
+
+#### Delta
+
+Code: GR0102M015, Coordinates: 40.621, 22.746
+
+#### Dio-Olympos
+
+Code: GR0102M008, Coordinates: 40.108, 22.482
+
+#### Edessa
+
+Code: GR0102M024, Coordinates: 40.798, 21.929
+
+#### Emmanouil Pappas
+
+Code: GR0102M034, Coordinates: 41.053, 23.681
+
+#### Irakleia
+
+Code: GR0102M023, Coordinates: 41.167, 23.267
+
+#### Irakleia
+
+Code: GR0102M029, Coordinates: 41.123, 23.287
+
+#### Kalamaria
+
+Code: GR0102M002, Coordinates: 40.579, 22.957
+
+#### Kalamaria
+
+Code: GR0102M026, Coordinates: 40.583, 22.95
+
+#### Kassandra
+
+Code: GR0102M035, Coordinates: 40.014, 23.484
+
+#### Katerini
+
+Code: GR0102M032, Coordinates: 40.279, 22.373
+
+#### Kilkis
+
+Code: GR0102M042, Coordinates: 41.041, 22.901
+
+#### Kordelio-Evosmos
+
+Code: GR0102M044, Coordinates: 40.676, 22.903
+
+#### Lagkadas
+
+Code: GR0102M041, Coordinates: 40.776, 23.206
+
+#### Naousa
+
+Code: GR0102M017, Coordinates: 40.633, 22.053
+
+#### Naousa
+
+Code: GR0102M022, Coordinates: 40.629, 22.068
+
+#### Nea Propontida
+
+Code: GR0102M012, Coordinates: 40.316, 23.206
+
+#### Nea Zichni
+
+Code: GR0102M009, Coordinates: 41.021, 23.863
+
+#### Nea Zichni
+
+Code: GR0102M014, Coordinates: 41.033, 23.83
+
+#### Neapoli-Sykies
+
+Code: GR0102M027, Coordinates: 40.652, 22.975
+
+#### Oraiokastro
+
+Code: GR0102M021, Coordinates: 40.731, 22.917
+
+#### Oraiokastro
+
+Code: GR0102M030, Coordinates: 40.762, 22.907
+
+#### Paionia
+
+Code: GR0102M013, Coordinates: 41.001, 22.513
+
+#### Pavlos Melas
+
+Code: GR0102M001, Coordinates: 40.682, 22.953
+
+#### Pella
+
+Code: GR0102M033, Coordinates: 40.799, 22.377
+
+#### Polygyros
+
+Code: GR0102M003, Coordinates: 40.404, 23.43
+
+#### Pydna-Kolindros
+
+Code: GR0102M006, Coordinates: 40.445, 22.515
+
+#### Pylaia-Chortiatis
+
+Code: GR0102M004, Coordinates: 40.615, 23.056
+
+#### Serres
+
+Code: GR0102M039, Coordinates: 41.131, 23.544
+
+#### Sintiki
+
+Code: GR0102M010, Coordinates: 41.283, 23.268
+
+#### Sithonia
+
+Code: GR0102M040, Coordinates: 40.128, 23.828
+
+#### Skydra
+
+Code: GR0102M020, Coordinates: 40.767, 22.152
+
+#### Skydra
+
+Code: GR0102M036, Coordinates: 40.808, 22.169
+
+#### Thermaikos
+
+Code: GR0102M025, Coordinates: 40.435, 22.924
+
+#### Thermi
+
+Code: GR0102M019, Coordinates: 40.547, 23.02
+
+#### Thermi
+
+Code: GR0102M028, Coordinates: 40.489, 23.081
+
+#### Thessaloniki
+
+Code: GR0102M031, Coordinates: 40.623, 22.954
+
+#### Veroia
+
+Code: GR0102M038, Coordinates: 40.481, 22.189
+
+#### Visaltia
+
+Code: GR0102M043, Coordinates: 40.893, 23.567
+
+#### Volvi
+
+Code: GR0102M045, Coordinates: 40.694, 23.491
 

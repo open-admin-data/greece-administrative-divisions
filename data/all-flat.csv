@@ -1,10 +1,24 @@
 # Data from Open Admin Data (https://openadmindata.org/gr/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/greece-administrative-divisions
-id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.administration,children_count.periphery,zip_codes,geo.lat,geo.lon,source_url
-GR01,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Μακεδονίας Θράκης,Makedonias Thrakis,makedonias-thrakis-gr01,GR01,,,,,,2,,40.6,23.036,https://openadmindata.org/gr/administrations/makedonias-thrakis-gr01/
-GR02,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Ηπείρου Δυτικής Μακεδονίας,Ipeiroy Dytikis Makedonias,ipeiroy-dytikis-makedonias-gr02,GR02,,,,,,2,,39.935,21.13,https://openadmindata.org/gr/administrations/ipeiroy-dytikis-makedonias-gr02/
-GR03,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Θεσσαλίας Στερεάς Ελλάδας,Thessalias Stereas Elladas,thessalias-stereas-elladas-gr03,GR03,,,,,,2,,39.06,22.395,https://openadmindata.org/gr/administrations/thessalias-stereas-elladas-gr03/
-GR04,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Πελοποννήσου Δυτικής Ελλάδας και Ιονίου,Peloponnisoy Dytikis Elladas kai Ionioy Nison,peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04,GR04,,,,,,3,,38.04,21.49,https://openadmindata.org/gr/administrations/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/
-GR05,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Αττικής,Attikis,attikis-gr05,GR05,,,,,,1,,38.022,23.663,https://openadmindata.org/gr/administrations/attikis-gr05/
-GR06,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Αιγαίου,Aigaioy,aigaioy-gr06,GR06,,,,,,2,,37.675,27.11,https://openadmindata.org/gr/administrations/aigaioy-gr06/
-GR07,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Κρήτης,Kritis,kritis-gr07,GR07,,,,,,1,,35.267,24.905,https://openadmindata.org/gr/administrations/kritis-gr07/
-GR09,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Άγιον Όρος,Agion Oros,agion-oros-gr09,GR09,,,,,,1,,40.286,24.178,https://openadmindata.org/gr/administrations/agion-oros-gr09/
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.administration,children_count.periphery,children_count.municipality,zip_codes,geo.lat,geo.lon,source_url
+GR01,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Μακεδονίας Θράκης,Makedonias Thrakis,makedonias-thrakis-gr01,GR01,,,,,,2,75,,40.6,23.036,https://openadmindata.org/gr/administrations/makedonias-thrakis-gr01/
+GR0101,2,Περιφέρεια,Periphery,Ανατολικής Μακεδονίας και Θράκης,Anatolikis Makedonias kai Thrakis,anatolikis-makedonias-kai-thrakis-gr0101,GR0101,,GR01,Μακεδονίας Θράκης,Makedonias Thrakis,,,30,,,,
+GR0102,2,Περιφέρεια,Periphery,Κεντρικής Μακεδονίας,Kentrikis Makedonias,kentrikis-makedonias-gr0102,GR0102,,GR01,Μακεδονίας Θράκης,Makedonias Thrakis,,,45,,40.6,23.036,
+GR02,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Ηπείρου Δυτικής Μακεδονίας,Ipeiroy Dytikis Makedonias,ipeiroy-dytikis-makedonias-gr02,GR02,,,,,,2,33,,39.935,21.13,https://openadmindata.org/gr/administrations/ipeiroy-dytikis-makedonias-gr02/
+GR0203,2,Περιφέρεια,Periphery,Δυτικής Μακεδονίας,Dytikis Makedonias,dytikis-makedonias-gr0203,GR0203,,GR02,Ηπείρου Δυτικής Μακεδονίας,Ipeiroy Dytikis Makedonias,,,15,,40.346,21.495,
+GR0204,2,Περιφέρεια,Periphery,Ηπείρου,Ipeiroy,ipeiroy-gr0204,GR0204,,GR02,Ηπείρου Δυτικής Μακεδονίας,Ipeiroy Dytikis Makedonias,,,18,,39.524,20.764,
+GR03,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Θεσσαλίας Στερεάς Ελλάδας,Thessalias Stereas Elladas,thessalias-stereas-elladas-gr03,GR03,,,,,,2,67,,39.06,22.395,https://openadmindata.org/gr/administrations/thessalias-stereas-elladas-gr03/
+GR0305,2,Περιφέρεια,Periphery,Θεσσαλίας,Thessalias,thessalias-gr0305,GR0305,,GR03,Θεσσαλίας Στερεάς Ελλάδας,Thessalias Stereas Elladas,,,36,,39.455,22.268,
+GR0308,2,Περιφέρεια,Periphery,Στερεάς Ελλάδας,Stereas Elladas,stereas-elladas-gr0308,GR0308,,GR03,Θεσσαλίας Στερεάς Ελλάδας,Thessalias Stereas Elladas,,,31,,38.666,22.523,
+GR04,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Πελοποννήσου Δυτικής Ελλάδας και Ιονίου,Peloponnisoy Dytikis Elladas kai Ionioy Nison,peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04,GR04,,,,,,3,60,,38.04,21.49,https://openadmindata.org/gr/administrations/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/
+GR0406,2,Περιφέρεια,Periphery,Ιονίων Νήσων,Ionion Nison,ionion-nison-gr0406,GR0406,,GR04,Πελοποννήσου Δυτικής Ελλάδας και Ιονίου,Peloponnisoy Dytikis Elladas kai Ionioy Nison,,,8,,38.251,20.546,
+GR0407,2,Περιφέρεια,Periphery,Δυτικής Ελλάδας,Dytikis Elladas,dytikis-elladas-gr0407,GR0407,,GR04,Πελοποννήσου Δυτικής Ελλάδας και Ιονίου,Peloponnisoy Dytikis Elladas kai Ionioy Nison,,,23,,38.674,21.321,
+GR0410,2,Περιφέρεια,Periphery,Πελοποννήσου,Peloponnisoy,peloponnisoy-gr0410,GR0410,,GR04,Πελοποννήσου Δυτικής Ελλάδας και Ιονίου,Peloponnisoy Dytikis Elladas kai Ionioy Nison,,,29,,37.195,22.602,
+GR05,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Αττικής,Attikis,attikis-gr05,GR05,,,,,,1,59,,38.022,23.663,https://openadmindata.org/gr/administrations/attikis-gr05/
+GR0509,2,Περιφέρεια,Periphery,Αττικής,Attikis,attikis-gr0509,GR0509,,GR05,Αττικής,Attikis,,,59,,38.022,23.663,
+GR06,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Αιγαίου,Aigaioy,aigaioy-gr06,GR06,,,,,,2,57,,37.675,27.11,https://openadmindata.org/gr/administrations/aigaioy-gr06/
+GR0611,2,Περιφέρεια,Periphery,Βορείου Αιγαίου,Voreioy Aigaioy,voreioy-aigaioy-gr0611,GR0611,,GR06,Αιγαίου,Aigaioy,,,6,,39.173,26.246,
+GR0612,2,Περιφέρεια,Periphery,Νοτίου Αιγαίου,Notioy Aigaioy,notioy-aigaioy-gr0612,GR0612,,GR06,Αιγαίου,Aigaioy,,,51,,36.178,27.974,
+GR07,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Κρήτης,Kritis,kritis-gr07,GR07,,,,,,1,24,,35.267,24.905,https://openadmindata.org/gr/administrations/kritis-gr07/
+GR0713,2,Περιφέρεια,Periphery,Κρήτης,Kritis,kritis-gr0713,GR0713,,GR07,Κρήτης,Kritis,,,24,,35.267,24.905,
+GR09,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Άγιον Όρος,Agion Oros,agion-oros-gr09,GR09,,,,,,1,1,,40.286,24.178,https://openadmindata.org/gr/administrations/agion-oros-gr09/
+GR0900,2,Περιφέρεια,Periphery,Άγιον Όρος,Agion Oros,agion-oros-gr0900,GR0900,,GR09,Άγιον Όρος,Agion Oros,,,1,,40.286,24.178,

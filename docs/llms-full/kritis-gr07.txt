@@ -1,6 +1,6 @@
 # Kritis — Greece Administrative Divisions
 
-> 1 peripherys
+> 1 peripherys, 24 municipalitys
 > Code: GR07
 > Coordinates: 35.267, 24.905
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,5 +10,101 @@
 ### Κρήτης (Kritis)
 
 Code: GR0713, Coordinates: 35.267, 24.905
+Municipalitys: 24
 
+#### Agios Nikolaos
+
+Code: GR0713M020, Coordinates: 35.221, 25.633
+
+#### Agios Vasileios
+
+Code: GR0713M014, Coordinates: 35.246, 24.452
+
+#### Amari
+
+Code: GR0713M010, Coordinates: 35.211, 24.682
+
+#### Anogeia
+
+Code: GR0713M015, Coordinates: 35.291, 24.884
+
+#### ApokentromÃ©ni DioÃ­kisi KrÃ­tis
+
+Code: GR0713M001, Coordinates: 35.216, 24.992
+
+#### Apokoronas
+
+Code: GR0713M007, Coordinates: 35.37, 24.194
+
+#### Archanes-Asterousia
+
+Code: GR0713M008, Coordinates: 35.087, 25.173
+
+#### Chania
+
+Code: GR0713M005, Coordinates: 35.512, 24.017
+
+#### Chersonisos
+
+Code: GR0713M016, Coordinates: 35.311, 25.371
+
+#### Faistos
+
+Code: GR0713M019, Coordinates: 35.058, 24.835
+
+#### Gavdos
+
+Code: GR0713M002, Coordinates: 34.847, 24.084
+
+#### Heraklion
+
+Code: GR0713M022, Coordinates: 35.34, 25.134
+
+#### Ierapetra
+
+Code: GR0713M023, Coordinates: 35.015, 25.74
+
+#### Kantanos-Selino
+
+Code: GR0713M018, Coordinates: 35.299, 23.731
+
+#### Kissamos
+
+Code: GR0713M003, Coordinates: 35.49, 23.656
+
+#### Malevizi
+
+Code: GR0713M004, Coordinates: 35.326, 25.066
+
+#### Minoa Pediada
+
+Code: GR0713M009, Coordinates: 35.137, 25.297
+
+#### Mylopotamos
+
+Code: GR0713M012, Coordinates: 35.343, 24.776
+
+#### Oropedio Lasithiou
+
+Code: GR0713M011, Coordinates: 35.163, 25.476
+
+#### Platanias
+
+Code: GR0713M021, Coordinates: 35.514, 23.907
+
+#### Rethymno
+
+Code: GR0713M006, Coordinates: 35.315, 24.487
+
+#### Sfakia
+
+Code: GR0713M024, Coordinates: 35.262, 24.091
+
+#### Siteia
+
+Code: GR0713M013, Coordinates: 35.14, 26.126
+
+#### Viannos
+
+Code: GR0713M017, Coordinates: 35.045, 25.426
 

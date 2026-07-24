@@ -1,6 +1,6 @@
 # Aigaioy — Greece Administrative Divisions
 
-> 2 peripherys
+> 2 peripherys, 57 municipalitys
 > Code: GR06
 > Coordinates: 37.675, 27.11
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,10 +10,238 @@
 ### Νοτίου Αιγαίου (Notioy Aigaioy)
 
 Code: GR0612, Coordinates: 36.178, 27.974
+Municipalitys: 51
 
+#### Agathonisi
+
+Code: GR0612M004, Coordinates: 37.462, 26.968
+
+#### Amorgos
+
+Code: GR0612M029, Coordinates: 36.833, 25.9
+
+#### Amorgos
+
+Code: GR0612M043, Coordinates: 36.848, 25.898
+
+#### Anafi
+
+Code: GR0612M006, Coordinates: 36.35, 25.767
+
+#### Anafi
+
+Code: GR0612M011, Coordinates: 36.362, 25.785
+
+#### Andros
+
+Code: GR0612M041, Coordinates: 37.858, 24.848
+
+#### Antiparos
+
+Code: GR0612M009, Coordinates: 36.993, 25.042
+
+#### Astypalaia
+
+Code: GR0612M028, Coordinates: 36.55, 26.35
+
+#### Chalki
+
+Code: GR0612M013, Coordinates: 36.238, 27.602
+
+#### Folegandros
+
+Code: GR0612M047, Coordinates: 36.628, 24.902
+
+#### Ios
+
+Code: GR0612M007, Coordinates: 36.733, 25.283
+
+#### Ios
+
+Code: GR0612M040, Coordinates: 36.721, 25.33
+
+#### Kalymnos
+
+Code: GR0612M039, Coordinates: 36.987, 26.991
+
+#### Kasos
+
+Code: GR0612M002, Coordinates: 35.393, 26.918
+
+#### Kasos
+
+Code: GR0612M051, Coordinates: 35.417, 26.923
+
+#### Kastelorizo
+
+Code: GR0612M001, Coordinates: 36.144, 29.575
+
+#### Kastelorizo
+
+Code: GR0612M015, Coordinates: 36.151, 29.59
+
+#### Kea
+
+Code: GR0612M019, Coordinates: 37.633, 24.35
+
+#### Kea
+
+Code: GR0612M035, Coordinates: 37.625, 24.306
+
+#### Kimolos
+
+Code: GR0612M008, Coordinates: 36.795, 24.584
+
+#### Kimolos
+
+Code: GR0612M020, Coordinates: 36.8, 24.583
+
+#### Kos
+
+Code: GR0612M032, Coordinates: 36.893, 27.289
+
+#### Kos
+
+Code: GR0612M036, Coordinates: 36.818, 27.134
+
+#### Kythnos
+
+Code: GR0612M014, Coordinates: 37.417, 24.433
+
+#### Kythnos
+
+Code: GR0612M038, Coordinates: 37.392, 24.417
+
+#### Leipsoi
+
+Code: GR0612M003, Coordinates: 37.301, 26.752
+
+#### Leipsoi
+
+Code: GR0612M021, Coordinates: 37.283, 26.767
+
+#### Leros
+
+Code: GR0612M048, Coordinates: 37.148, 26.855
+
+#### Milos
+
+Code: GR0612M012, Coordinates: 36.75, 24.433
+
+#### Mykonos
+
+Code: GR0612M024, Coordinates: 37.443, 25.328
+
+#### Mykonos
+
+Code: GR0612M050, Coordinates: 37.445, 25.354
+
+#### Naxos and Lesser Cyclades
+
+Code: GR0612M031, Coordinates: 37.043, 25.5
+
+#### Nisyros
+
+Code: GR0612M016, Coordinates: 36.61, 27.162
+
+#### Nisyros
+
+Code: GR0612M018, Coordinates: 36.593, 27.153
+
+#### Paros
+
+Code: GR0612M010, Coordinates: 37.059, 25.192
+
+#### Paros
+
+Code: GR0612M027, Coordinates: 37.083, 25.15
+
+#### Patmos
+
+Code: GR0612M030, Coordinates: 37.319, 26.546
+
+#### Rhodes
+
+Code: GR0612M049, Coordinates: 36.185, 27.952
+
+#### Serifos
+
+Code: GR0612M005, Coordinates: 37.15, 24.5
+
+#### Serifos
+
+Code: GR0612M044, Coordinates: 37.163, 24.484
+
+#### Sifnos
+
+Code: GR0612M023, Coordinates: 36.975, 24.718
+
+#### Sifnos
+
+Code: GR0612M045, Coordinates: 36.971, 24.703
+
+#### Sikinos
+
+Code: GR0612M017, Coordinates: 36.7, 25.117
+
+#### Sikinos
+
+Code: GR0612M046, Coordinates: 36.678, 25.117
+
+#### Symi
+
+Code: GR0612M026, Coordinates: 36.612, 27.838
+
+#### Symi
+
+Code: GR0612M034, Coordinates: 36.595, 27.835
+
+#### Syros-Ermoupoli
+
+Code: GR0612M042, Coordinates: 37.427, 24.916
+
+#### Tilos
+
+Code: GR0612M025, Coordinates: 36.423, 27.374
+
+#### Tilos
+
+Code: GR0612M037, Coordinates: 36.43, 27.362
+
+#### Tinos
+
+Code: GR0612M022, Coordinates: 37.538, 25.163
+
+#### Tinos
+
+Code: GR0612M033, Coordinates: 37.604, 25.133
 
 ### Βορείου Αιγαίου (Voreioy Aigaioy)
 
 Code: GR0611, Coordinates: 39.173, 26.246
+Municipalitys: 6
 
+#### Agios Efstratios
+
+Code: GR0611M005, Coordinates: 39.518, 25.007
+
+#### Chios
+
+Code: GR0611M002, Coordinates: 38.402, 26.016
+
+#### Ikaria
+
+Code: GR0611M006, Coordinates: 37.596, 26.152
+
+#### Lemnos
+
+Code: GR0611M003, Coordinates: 39.914, 25.227
+
+#### Psara
+
+Code: GR0611M001, Coordinates: 38.57, 25.576
+
+#### Samos
+
+Code: GR0611M004, Coordinates: 37.733, 26.811
 

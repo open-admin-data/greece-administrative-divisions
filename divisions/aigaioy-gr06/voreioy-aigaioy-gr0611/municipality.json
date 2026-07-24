@@ -1,0 +1,326 @@
+[
+  {
+    "id": "GR0611M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agios Efstratios",
+      "en": "Agios Efstratios",
+      "slug": "agios-efstratios-gr0611m005"
+    },
+    "code": {
+      "id": "GR0611M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.518",
+      "lon": "25.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chios",
+      "en": "Chios",
+      "slug": "chios-gr0611m002"
+    },
+    "code": {
+      "id": "GR0611M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.402",
+      "lon": "26.016"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ikaria",
+      "en": "Ikaria",
+      "slug": "ikaria-gr0611m006"
+    },
+    "code": {
+      "id": "GR0611M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.596",
+      "lon": "26.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lemnos",
+      "en": "Lemnos",
+      "slug": "lemnos-gr0611m003"
+    },
+    "code": {
+      "id": "GR0611M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.914",
+      "lon": "25.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Psara",
+      "en": "Psara",
+      "slug": "psara-gr0611m001"
+    },
+    "code": {
+      "id": "GR0611M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.57",
+      "lon": "25.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Samos",
+      "en": "Samos",
+      "slug": "samos-gr0611m004"
+    },
+    "code": {
+      "id": "GR0611M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.733",
+      "lon": "26.811"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

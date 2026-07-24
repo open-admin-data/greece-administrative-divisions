@@ -1,6 +1,6 @@
 # Peloponnisoy Dytikis Elladas kai Ionioy Nison — Greece Administrative Divisions
 
-> 3 peripherys
+> 3 peripherys, 60 municipalitys
 > Code: GR04
 > Coordinates: 38.04, 21.49
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,15 +10,255 @@
 ### Δυτικής Ελλάδας (Dytikis Elladas)
 
 Code: GR0407, Coordinates: 38.674, 21.321
+Municipalitys: 23
 
+#### Agrinio
+
+Code: GR0407M003, Coordinates: 38.621, 21.408
+
+#### Agrinio
+
+Code: GR0407M018, Coordinates: 38.653, 21.455
+
+#### Aigialeia
+
+Code: GR0407M001, Coordinates: 38.153, 22.139
+
+#### Aktio-Vonitsa
+
+Code: GR0407M015, Coordinates: 38.823, 20.952
+
+#### Amfilochia
+
+Code: GR0407M010, Coordinates: 38.859, 21.166
+
+#### Amfilochia
+
+Code: GR0407M017, Coordinates: 38.957, 21.286
+
+#### Andravida-Kyllini
+
+Code: GR0407M013, Coordinates: 37.961, 21.326
+
+#### Andritsaina-Krestena
+
+Code: GR0407M002, Coordinates: 37.548, 21.776
+
+#### Erymanthos
+
+Code: GR0407M009, Coordinates: 38.025, 21.768
+
+#### Ilida (Dimos Ilidas)
+
+Code: GR0407M020, Coordinates: 37.835, 21.45
+
+#### Kalavryta
+
+Code: GR0407M007, Coordinates: 37.961, 22.05
+
+#### Missolonghi
+
+Code: GR0407M021, Coordinates: 38.419, 21.324
+
+#### Nafpaktia
+
+Code: GR0407M022, Coordinates: 38.532, 21.826
+
+#### Olympia
+
+Code: GR0407M014, Coordinates: 37.761, 21.722
+
+#### Patras
+
+Code: GR0407M012, Coordinates: 38.216, 21.796
+
+#### Pineios
+
+Code: GR0407M011, Coordinates: 37.866, 21.255
+
+#### Pyrgos
+
+Code: GR0407M019, Coordinates: 37.707, 21.488
+
+#### Thermo
+
+Code: GR0407M006, Coordinates: 38.583, 21.667
+
+#### Thermo
+
+Code: GR0407M016, Coordinates: 38.596, 21.694
+
+#### West Achaea
+
+Code: GR0407M008, Coordinates: 38.067, 21.519
+
+#### Xiromero
+
+Code: GR0407M023, Coordinates: 38.622, 21.112
+
+#### Zacharo
+
+Code: GR0407M004, Coordinates: 37.466, 21.725
+
+#### Zacharo
+
+Code: GR0407M005, Coordinates: 37.483, 21.65
 
 ### Ιονίων Νήσων (Ionion Nison)
 
 Code: GR0406, Coordinates: 38.251, 20.546
+Municipalitys: 8
 
+#### Corfu
+
+Code: GR0406M005, Coordinates: 39.641, 19.836
+
+#### Kefalonia
+
+Code: GR0406M006, Coordinates: 38.224, 20.578
+
+#### Lefkada
+
+Code: GR0406M003, Coordinates: 38.699, 20.672
+
+#### Meganisi
+
+Code: GR0406M001, Coordinates: 38.663, 20.785
+
+#### Meganisi
+
+Code: GR0406M002, Coordinates: 38.648, 20.767
+
+#### Paxoi
+
+Code: GR0406M004, Coordinates: 39.196, 20.174
+
+#### Paxoi
+
+Code: GR0406M008, Coordinates: 39.208, 20.169
+
+#### Zakynthos
+
+Code: GR0406M007, Coordinates: 37.783, 20.775
 
 ### Πελοποννήσου (Peloponnisoy)
 
 Code: GR0410, Coordinates: 37.195, 22.602
+Municipalitys: 29
 
+#### Argos-Mykines
+
+Code: GR0410M010, Coordinates: 37.663, 22.625
+
+#### Corinth
+
+Code: GR0410M023, Coordinates: 37.814, 22.944
+
+#### East Mani
+
+Code: GR0410M001, Coordinates: 36.675, 22.45
+
+#### Elafonisos
+
+Code: GR0410M003, Coordinates: 36.489, 22.963
+
+#### Elafonisos
+
+Code: GR0410M007, Coordinates: 36.488, 22.978
+
+#### Epidaurus
+
+Code: GR0410M020, Coordinates: 37.613, 23.071
+
+#### Ermionida
+
+Code: GR0410M004, Coordinates: 37.427, 23.219
+
+#### Evrotas
+
+Code: GR0410M028, Coordinates: 36.931, 22.707
+
+#### Gortynia
+
+Code: GR0410M018, Coordinates: 37.68, 22.007
+
+#### Kalamata
+
+Code: GR0410M026, Coordinates: 37.102, 22.136
+
+#### Loutraki-Agioi Theodoroi
+
+Code: GR0410M008, Coordinates: 37.993, 23.028
+
+#### Megalopoli
+
+Code: GR0410M016, Coordinates: 37.359, 22.116
+
+#### Megalopolis
+
+Code: GR0410M006, Coordinates: 37.401, 22.142
+
+#### Messene
+
+Code: GR0410M011, Coordinates: 37.055, 21.893
+
+#### Monemvasia
+
+Code: GR0410M022, Coordinates: 36.689, 23.05
+
+#### Nafplio
+
+Code: GR0410M025, Coordinates: 37.6, 22.928
+
+#### Nemea
+
+Code: GR0410M002, Coordinates: 37.829, 22.651
+
+#### Nemea
+
+Code: GR0410M027, Coordinates: 37.817, 22.667
+
+#### North Kynouria
+
+Code: GR0410M024, Coordinates: 37.356, 22.645
+
+#### Oichalia
+
+Code: GR0410M012, Coordinates: 37.256, 21.999
+
+#### Pylos-Nestoras
+
+Code: GR0410M013, Coordinates: 36.916, 21.779
+
+#### Sikyona
+
+Code: GR0410M005, Coordinates: 37.918, 22.466
+
+#### South Kynouria
+
+Code: GR0410M019, Coordinates: 37.142, 22.804
+
+#### Sparti
+
+Code: GR0410M015, Coordinates: 37.113, 22.453
+
+#### Trifylia
+
+Code: GR0410M014, Coordinates: 37.211, 21.71
+
+#### Tripoli
+
+Code: GR0410M021, Coordinates: 37.534, 22.345
+
+#### Velo-Vocha
+
+Code: GR0410M017, Coordinates: 37.915, 22.741
+
+#### West Mani
+
+Code: GR0410M029, Coordinates: 36.91, 22.283
+
+#### Xylokastro-Evrostina
+
+Code: GR0410M009, Coordinates: 38.038, 22.492
 

@@ -9,15 +9,16 @@
 | Item | Details |
 |------|---------|
 | Peripherys | 2 |
+| Municipalitys | 33 |
 | Code | GR02 |
 | Coordinates | 39.935, 21.13 |
 
 ## Peripherys
 
-| # | Periphery | Coordinates | Link |
-|---|----|-------------|------|
-| 1 | Δυτικής Μακεδονίας (Dytikis Makedonias) | 40.346, 21.495 | [Browse](dytikis-makedonias-gr0203/) |
-| 2 | Ηπείρου (Ipeiroy) | 39.524, 20.764 | [Browse](ipeiroy-gr0204/) |
+| # | Periphery | Municipalitys | Coordinates | Link |
+|---|----|----|-------------|------|
+| 1 | Δυτικής Μακεδονίας (Dytikis Makedonias) | 15 | 40.346, 21.495 | [Browse](dytikis-makedonias-gr0203/) |
+| 2 | Ηπείρου (Ipeiroy) | 18 | 39.524, 20.764 | [Browse](ipeiroy-gr0204/) |
 
 ## Data Files
 

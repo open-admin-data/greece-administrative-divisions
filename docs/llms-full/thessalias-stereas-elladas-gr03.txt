@@ -1,6 +1,6 @@
 # Thessalias Stereas Elladas — Greece Administrative Divisions
 
-> 2 peripherys
+> 2 peripherys, 67 municipalitys
 > Code: GR03
 > Coordinates: 39.06, 22.395
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,10 +10,278 @@
 ### Στερεάς Ελλάδας (Stereas Elladas)
 
 Code: GR0308, Coordinates: 38.666, 22.523
+Municipalitys: 31
 
+#### Agrafa
+
+Code: GR0308M011, Coordinates: 39.075, 21.58
+
+#### Aliartos
+
+Code: GR0308M001, Coordinates: 38.362, 23.091
+
+#### Aliartos
+
+Code: GR0308M008, Coordinates: 38.367, 23.1
+
+#### Amfikleia-Elateia
+
+Code: GR0308M012, Coordinates: 38.644, 22.675
+
+#### Chalcis
+
+Code: GR0308M010, Coordinates: 38.451, 23.563
+
+#### Delphi
+
+Code: GR0308M023, Coordinates: 38.481, 22.492
+
+#### Dirfys-Messapia
+
+Code: GR0308M002, Coordinates: 38.612, 23.716
+
+#### Distomo-Arachova-Antikyra
+
+Code: GR0308M006, Coordinates: 38.459, 22.64
+
+#### Domokos
+
+Code: GR0308M017, Coordinates: 39.127, 22.3
+
+#### Domokos
+
+Code: GR0308M025, Coordinates: 39.108, 22.324
+
+#### Dorida
+
+Code: GR0308M028, Coordinates: 38.52, 22.107
+
+#### Eretria
+
+Code: GR0308M014, Coordinates: 38.4, 23.8
+
+#### Eretria
+
+Code: GR0308M020, Coordinates: 38.454, 23.874
+
+#### Istiaia-Aidipsos
+
+Code: GR0308M003, Coordinates: 38.925, 23.156
+
+#### Karpenisi
+
+Code: GR0308M007, Coordinates: 38.878, 21.77
+
+#### Karystos
+
+Code: GR0308M016, Coordinates: 38.013, 24.416
+
+#### Karystos
+
+Code: GR0308M018, Coordinates: 38.102, 24.373
+
+#### Kymi-Aliveri
+
+Code: GR0308M004, Coordinates: 38.488, 24.074
+
+#### Lamia
+
+Code: GR0308M024, Coordinates: 38.866, 22.367
+
+#### Livadeia
+
+Code: GR0308M015, Coordinates: 38.412, 22.835
+
+#### Lokroi
+
+Code: GR0308M026, Coordinates: 38.619, 23.088
+
+#### Makrakomi
+
+Code: GR0308M027, Coordinates: 38.921, 22.039
+
+#### Mantoudi-Limni-Agia Anna
+
+Code: GR0308M005, Coordinates: 38.804, 23.421
+
+#### Molos-Agios Konstantinos
+
+Code: GR0308M029, Coordinates: 38.755, 22.73
+
+#### Orchomenos
+
+Code: GR0308M030, Coordinates: 38.492, 23.104
+
+#### Skyros
+
+Code: GR0308M021, Coordinates: 38.863, 24.55
+
+#### Skyros
+
+Code: GR0308M022, Coordinates: 38.904, 24.563
+
+#### Stylida
+
+Code: GR0308M009, Coordinates: 38.955, 22.727
+
+#### Stylida
+
+Code: GR0308M013, Coordinates: 38.917, 22.617
+
+#### Tanagra
+
+Code: GR0308M031, Coordinates: 38.264, 23.531
+
+#### Thebes
+
+Code: GR0308M019, Coordinates: 38.302, 23.205
 
 ### Θεσσαλίας (Thessalias)
 
 Code: GR0305, Coordinates: 39.455, 22.268
+Municipalitys: 36
 
+#### Agia
+
+Code: GR0305M015, Coordinates: 39.718, 22.764
+
+#### Agia
+
+Code: GR0305M018, Coordinates: 39.71, 22.751
+
+#### Almyros
+
+Code: GR0305M025, Coordinates: 39.182, 22.759
+
+#### Almyros
+
+Code: GR0305M026, Coordinates: 39.117, 22.742
+
+#### Alonissos
+
+Code: GR0305M014, Coordinates: 39.196, 23.906
+
+#### Alonnisos
+
+Code: GR0305M013, Coordinates: 39.15, 23.87
+
+#### Argithea
+
+Code: GR0305M033, Coordinates: 39.293, 21.486
+
+#### Elassona
+
+Code: GR0305M001, Coordinates: 39.946, 22.151
+
+#### Farkadona
+
+Code: GR0305M006, Coordinates: 39.6, 22.067
+
+#### Farkadona
+
+Code: GR0305M027, Coordinates: 39.604, 22.029
+
+#### Farsala
+
+Code: GR0305M021, Coordinates: 39.305, 22.438
+
+#### Farsala
+
+Code: GR0305M024, Coordinates: 39.295, 22.385
+
+#### Kalampaka
+
+Code: GR0305M008, Coordinates: 39.704, 21.627
+
+#### Kalampaka
+
+Code: GR0305M011, Coordinates: 39.734, 21.514
+
+#### Karditsa
+
+Code: GR0305M034, Coordinates: 39.272, 21.886
+
+#### Kileler
+
+Code: GR0305M007, Coordinates: 39.521, 22.513
+
+#### Lake Plastiras
+
+Code: GR0305M016, Coordinates: 39.304, 21.727
+
+#### Larissa
+
+Code: GR0305M030, Coordinates: 39.622, 22.336
+
+#### Mouzaki
+
+Code: GR0305M020, Coordinates: 39.408, 21.717
+
+#### Mouzaki
+
+Code: GR0305M022, Coordinates: 39.43, 21.664
+
+#### Palamas
+
+Code: GR0305M031, Coordinates: 39.475, 22.08
+
+#### Pyli
+
+Code: GR0305M002, Coordinates: 39.464, 21.62
+
+#### Rigas Feraios
+
+Code: GR0305M005, Coordinates: 39.436, 22.81
+
+#### Skiathos
+
+Code: GR0305M012, Coordinates: 39.164, 23.48
+
+#### Skiathos
+
+Code: GR0305M029, Coordinates: 39.168, 23.458
+
+#### Skopelos
+
+Code: GR0305M032, Coordinates: 39.129, 23.691
+
+#### Skopelos
+
+Code: GR0305M036, Coordinates: 39.125, 23.725
+
+#### Sofades
+
+Code: GR0305M009, Coordinates: 39.237, 22.086
+
+#### Sofades
+
+Code: GR0305M023, Coordinates: 39.333, 22.1
+
+#### South Pelion
+
+Code: GR0305M004, Coordinates: 39.234, 23.208
+
+#### Tempi
+
+Code: GR0305M019, Coordinates: 39.842, 22.548
+
+#### Trikala
+
+Code: GR0305M028, Coordinates: 39.612, 21.772
+
+#### Tyrnavos
+
+Code: GR0305M010, Coordinates: 39.738, 22.289
+
+#### Tyrnavos
+
+Code: GR0305M017, Coordinates: 39.768, 22.296
+
+#### Volos
+
+Code: GR0305M035, Coordinates: 39.357, 22.908
+
+#### Zagora-Mouresi
+
+Code: GR0305M003, Coordinates: 39.436, 23.098
 

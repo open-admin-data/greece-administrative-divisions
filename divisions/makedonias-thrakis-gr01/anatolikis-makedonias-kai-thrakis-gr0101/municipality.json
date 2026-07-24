@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "GR0101M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Abdera",
+      "en": "Abdera",
+      "slug": "abdera-gr0101m005"
+    },
+    "code": {
+      "id": "GR0101M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.045",
+      "lon": "24.993"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Alexandroupoli",
+      "en": "Alexandroupoli",
+      "slug": "alexandroupoli-gr0101m002"
+    },
+    "code": {
+      "id": "GR0101M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.925",
+      "lon": "25.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Arriana",
+      "en": "Arriana",
+      "slug": "arriana-gr0101m003"
+    },
+    "code": {
+      "id": "GR0101M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.193",
+      "lon": "25.728"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Didymoteicho",
+      "en": "Didymoteicho",
+      "slug": "didymoteicho-gr0101m001"
+    },
+    "code": {
+      "id": "GR0101M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.404",
+      "lon": "26.39"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M029",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Didymoteicho",
+      "en": "Didymoteicho",
+      "slug": "didymoteicho-gr0101m029"
+    },
+    "code": {
+      "id": "GR0101M029",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.348",
+      "lon": "26.496"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M024",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Doxato",
+      "en": "Doxato",
+      "slug": "doxato-gr0101m024"
+    },
+    "code": {
+      "id": "GR0101M024",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.069",
+      "lon": "24.249"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M027",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Drama",
+      "en": "Drama",
+      "slug": "drama-gr0101m027"
+    },
+    "code": {
+      "id": "GR0101M027",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.307",
+      "lon": "24.215"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M012",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Iasmos",
+      "en": "Iasmos",
+      "slug": "iasmos-gr0101m012"
+    },
+    "code": {
+      "id": "GR0101M012",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.148",
+      "lon": "25.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M020",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Iasmos",
+      "en": "Iasmos",
+      "slug": "iasmos-gr0101m020"
+    },
+    "code": {
+      "id": "GR0101M020",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.133",
+      "lon": "25.183"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kato Nevrokopi",
+      "en": "Kato Nevrokopi",
+      "slug": "kato-nevrokopi-gr0101m010"
+    },
+    "code": {
+      "id": "GR0101M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.372",
+      "lon": "23.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M013",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kato Nevrokopi",
+      "en": "Kato Nevrokopi",
+      "slug": "kato-nevrokopi-gr0101m013"
+    },
+    "code": {
+      "id": "GR0101M013",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.35",
+      "lon": "23.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M030",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kavala",
+      "en": "Kavala",
+      "slug": "kavala-gr0101m030"
+    },
+    "code": {
+      "id": "GR0101M030",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.013",
+      "lon": "24.405"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M022",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Komotini",
+      "en": "Komotini",
+      "slug": "komotini-gr0101m022"
+    },
+    "code": {
+      "id": "GR0101M022",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.105",
+      "lon": "25.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Maroneia-Sapes",
+      "en": "Maroneia-Sapes",
+      "slug": "maroneia-sapes-gr0101m004"
+    },
+    "code": {
+      "id": "GR0101M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.999",
+      "lon": "25.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Myki",
+      "en": "Myki",
+      "slug": "myki-gr0101m006"
+    },
+    "code": {
+      "id": "GR0101M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.288",
+      "lon": "24.961"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nestos",
+      "en": "Nestos",
+      "slug": "nestos-gr0101m008"
+    },
+    "code": {
+      "id": "GR0101M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.032",
+      "lon": "24.638"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M014",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Orestiada",
+      "en": "Orestiada",
+      "slug": "orestiada-gr0101m014"
+    },
+    "code": {
+      "id": "GR0101M014",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.503",
+      "lon": "26.53"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M025",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Orestiada",
+      "en": "Orestiada",
+      "slug": "orestiada-gr0101m025"
+    },
+    "code": {
+      "id": "GR0101M025",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.591",
+      "lon": "26.347"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pangaio",
+      "en": "Pangaio",
+      "slug": "pangaio-gr0101m009"
+    },
+    "code": {
+      "id": "GR0101M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.852",
+      "lon": "24.134"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M011",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paranesti",
+      "en": "Paranesti",
+      "slug": "paranesti-gr0101m011"
+    },
+    "code": {
+      "id": "GR0101M011",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.341",
+      "lon": "24.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M015",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Prosotsani",
+      "en": "Prosotsani",
+      "slug": "prosotsani-gr0101m015"
+    },
+    "code": {
+      "id": "GR0101M015",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.183",
+      "lon": "23.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M019",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Prosotsani",
+      "en": "Prosotsani",
+      "slug": "prosotsani-gr0101m019"
+    },
+    "code": {
+      "id": "GR0101M019",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.185",
+      "lon": "23.941"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M017",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Samothrace",
+      "en": "Samothrace",
+      "slug": "samothrace-gr0101m017"
+    },
+    "code": {
+      "id": "GR0101M017",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.475",
+      "lon": "25.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M026",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Samothrace",
+      "en": "Samothrace",
+      "slug": "samothrace-gr0101m026"
+    },
+    "code": {
+      "id": "GR0101M026",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.454",
+      "lon": "25.585"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M023",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Soufli",
+      "en": "Soufli",
+      "slug": "soufli-gr0101m023"
+    },
+    "code": {
+      "id": "GR0101M023",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.189",
+      "lon": "26.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M016",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thasos",
+      "en": "Thasos",
+      "slug": "thasos-gr0101m016"
+    },
+    "code": {
+      "id": "GR0101M016",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.778",
+      "lon": "24.709"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M028",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thasos",
+      "en": "Thasos",
+      "slug": "thasos-gr0101m028"
+    },
+    "code": {
+      "id": "GR0101M028",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.685",
+      "lon": "24.653"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Topeiros",
+      "en": "Topeiros",
+      "slug": "topeiros-gr0101m007"
+    },
+    "code": {
+      "id": "GR0101M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.015",
+      "lon": "24.81"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M018",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Topeiros",
+      "en": "Topeiros",
+      "slug": "topeiros-gr0101m018"
+    },
+    "code": {
+      "id": "GR0101M018",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.092",
+      "lon": "24.773"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0101M021",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Xanthi",
+      "en": "Xanthi",
+      "slug": "xanthi-gr0101m021"
+    },
+    "code": {
+      "id": "GR0101M021",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0101",
+      "level": 2,
+      "name": {
+        "local": "Ανατολικής Μακεδονίας και Θράκης",
+        "en": "Anatolikis Makedonias kai Thrakis",
+        "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0101",
+        "level": 2,
+        "name": {
+          "local": "Ανατολικής Μακεδονίας και Θράκης",
+          "en": "Anatolikis Makedonias kai Thrakis",
+          "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.208",
+      "lon": "24.766"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

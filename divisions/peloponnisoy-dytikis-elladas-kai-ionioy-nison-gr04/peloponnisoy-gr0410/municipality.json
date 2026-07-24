@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "GR0410M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Argos-Mykines",
+      "en": "Argos-Mykines",
+      "slug": "argos-mykines-gr0410m010"
+    },
+    "code": {
+      "id": "GR0410M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.663",
+      "lon": "22.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M023",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corinth",
+      "en": "Corinth",
+      "slug": "corinth-gr0410m023"
+    },
+    "code": {
+      "id": "GR0410M023",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.814",
+      "lon": "22.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "East Mani",
+      "en": "East Mani",
+      "slug": "east-mani-gr0410m001"
+    },
+    "code": {
+      "id": "GR0410M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.675",
+      "lon": "22.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Elafonisos",
+      "en": "Elafonisos",
+      "slug": "elafonisos-gr0410m003"
+    },
+    "code": {
+      "id": "GR0410M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.489",
+      "lon": "22.963"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Elafonisos",
+      "en": "Elafonisos",
+      "slug": "elafonisos-gr0410m007"
+    },
+    "code": {
+      "id": "GR0410M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.488",
+      "lon": "22.978"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M020",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Epidaurus",
+      "en": "Epidaurus",
+      "slug": "epidaurus-gr0410m020"
+    },
+    "code": {
+      "id": "GR0410M020",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.613",
+      "lon": "23.071"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ermionida",
+      "en": "Ermionida",
+      "slug": "ermionida-gr0410m004"
+    },
+    "code": {
+      "id": "GR0410M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.427",
+      "lon": "23.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M028",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Evrotas",
+      "en": "Evrotas",
+      "slug": "evrotas-gr0410m028"
+    },
+    "code": {
+      "id": "GR0410M028",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.931",
+      "lon": "22.707"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M018",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Gortynia",
+      "en": "Gortynia",
+      "slug": "gortynia-gr0410m018"
+    },
+    "code": {
+      "id": "GR0410M018",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.68",
+      "lon": "22.007"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M026",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kalamata",
+      "en": "Kalamata",
+      "slug": "kalamata-gr0410m026"
+    },
+    "code": {
+      "id": "GR0410M026",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.102",
+      "lon": "22.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Loutraki-Agioi Theodoroi",
+      "en": "Loutraki-Agioi Theodoroi",
+      "slug": "loutraki-agioi-theodoroi-gr0410m008"
+    },
+    "code": {
+      "id": "GR0410M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.993",
+      "lon": "23.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M016",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Megalopoli",
+      "en": "Megalopoli",
+      "slug": "megalopoli-gr0410m016"
+    },
+    "code": {
+      "id": "GR0410M016",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.359",
+      "lon": "22.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Megalopolis",
+      "en": "Megalopolis",
+      "slug": "megalopolis-gr0410m006"
+    },
+    "code": {
+      "id": "GR0410M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.401",
+      "lon": "22.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M011",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Messene",
+      "en": "Messene",
+      "slug": "messene-gr0410m011"
+    },
+    "code": {
+      "id": "GR0410M011",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.055",
+      "lon": "21.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M022",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Monemvasia",
+      "en": "Monemvasia",
+      "slug": "monemvasia-gr0410m022"
+    },
+    "code": {
+      "id": "GR0410M022",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.689",
+      "lon": "23.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M025",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nafplio",
+      "en": "Nafplio",
+      "slug": "nafplio-gr0410m025"
+    },
+    "code": {
+      "id": "GR0410M025",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.6",
+      "lon": "22.928"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nemea",
+      "en": "Nemea",
+      "slug": "nemea-gr0410m002"
+    },
+    "code": {
+      "id": "GR0410M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.829",
+      "lon": "22.651"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M027",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nemea",
+      "en": "Nemea",
+      "slug": "nemea-gr0410m027"
+    },
+    "code": {
+      "id": "GR0410M027",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.817",
+      "lon": "22.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M024",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "North Kynouria",
+      "en": "North Kynouria",
+      "slug": "north-kynouria-gr0410m024"
+    },
+    "code": {
+      "id": "GR0410M024",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.356",
+      "lon": "22.645"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M012",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oichalia",
+      "en": "Oichalia",
+      "slug": "oichalia-gr0410m012"
+    },
+    "code": {
+      "id": "GR0410M012",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.256",
+      "lon": "21.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M013",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pylos-Nestoras",
+      "en": "Pylos-Nestoras",
+      "slug": "pylos-nestoras-gr0410m013"
+    },
+    "code": {
+      "id": "GR0410M013",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.916",
+      "lon": "21.779"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sikyona",
+      "en": "Sikyona",
+      "slug": "sikyona-gr0410m005"
+    },
+    "code": {
+      "id": "GR0410M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.918",
+      "lon": "22.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M019",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "South Kynouria",
+      "en": "South Kynouria",
+      "slug": "south-kynouria-gr0410m019"
+    },
+    "code": {
+      "id": "GR0410M019",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.142",
+      "lon": "22.804"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M015",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sparti",
+      "en": "Sparti",
+      "slug": "sparti-gr0410m015"
+    },
+    "code": {
+      "id": "GR0410M015",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.113",
+      "lon": "22.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M014",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Trifylia",
+      "en": "Trifylia",
+      "slug": "trifylia-gr0410m014"
+    },
+    "code": {
+      "id": "GR0410M014",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.211",
+      "lon": "21.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M021",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tripoli",
+      "en": "Tripoli",
+      "slug": "tripoli-gr0410m021"
+    },
+    "code": {
+      "id": "GR0410M021",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.534",
+      "lon": "22.345"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M017",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Velo-Vocha",
+      "en": "Velo-Vocha",
+      "slug": "velo-vocha-gr0410m017"
+    },
+    "code": {
+      "id": "GR0410M017",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.915",
+      "lon": "22.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M029",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "West Mani",
+      "en": "West Mani",
+      "slug": "west-mani-gr0410m029"
+    },
+    "code": {
+      "id": "GR0410M029",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.91",
+      "lon": "22.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Xylokastro-Evrostina",
+      "en": "Xylokastro-Evrostina",
+      "slug": "xylokastro-evrostina-gr0410m009"
+    },
+    "code": {
+      "id": "GR0410M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.038",
+      "lon": "22.492"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

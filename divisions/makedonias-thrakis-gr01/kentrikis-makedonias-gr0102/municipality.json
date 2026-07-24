@@ -1,0 +1,2432 @@
+[
+  {
+    "id": "GR0102M037",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Alexandreia",
+      "en": "Alexandreia",
+      "slug": "alexandreia-gr0102m037"
+    },
+    "code": {
+      "id": "GR0102M037",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.594",
+      "lon": "22.463"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M018",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Almopia",
+      "en": "Almopia",
+      "slug": "almopia-gr0102m018"
+    },
+    "code": {
+      "id": "GR0102M018",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.016",
+      "lon": "22.08"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Amfipoli",
+      "en": "Amfipoli",
+      "slug": "amfipoli-gr0102m007"
+    },
+    "code": {
+      "id": "GR0102M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.906",
+      "lon": "23.944"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M016",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ampelokipoi-Menemeni",
+      "en": "Ampelokipoi-Menemeni",
+      "slug": "ampelokipoi-menemeni-gr0102m016"
+    },
+    "code": {
+      "id": "GR0102M016",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.656",
+      "lon": "22.892"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M011",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aristotelis",
+      "en": "Aristotelis",
+      "slug": "aristotelis-gr0102m011"
+    },
+    "code": {
+      "id": "GR0102M011",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.483",
+      "lon": "23.724"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chalkidona",
+      "en": "Chalkidona",
+      "slug": "chalkidona-gr0102m005"
+    },
+    "code": {
+      "id": "GR0102M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.744",
+      "lon": "22.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M015",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Delta",
+      "en": "Delta",
+      "slug": "delta-gr0102m015"
+    },
+    "code": {
+      "id": "GR0102M015",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.621",
+      "lon": "22.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dio-Olympos",
+      "en": "Dio-Olympos",
+      "slug": "dio-olympos-gr0102m008"
+    },
+    "code": {
+      "id": "GR0102M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.108",
+      "lon": "22.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M024",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Edessa",
+      "en": "Edessa",
+      "slug": "edessa-gr0102m024"
+    },
+    "code": {
+      "id": "GR0102M024",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.798",
+      "lon": "21.929"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M034",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Emmanouil Pappas",
+      "en": "Emmanouil Pappas",
+      "slug": "emmanouil-pappas-gr0102m034"
+    },
+    "code": {
+      "id": "GR0102M034",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.053",
+      "lon": "23.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M023",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Irakleia",
+      "en": "Irakleia",
+      "slug": "irakleia-gr0102m023"
+    },
+    "code": {
+      "id": "GR0102M023",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.167",
+      "lon": "23.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M029",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Irakleia",
+      "en": "Irakleia",
+      "slug": "irakleia-gr0102m029"
+    },
+    "code": {
+      "id": "GR0102M029",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.123",
+      "lon": "23.287"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kalamaria",
+      "en": "Kalamaria",
+      "slug": "kalamaria-gr0102m002"
+    },
+    "code": {
+      "id": "GR0102M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.579",
+      "lon": "22.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M026",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kalamaria",
+      "en": "Kalamaria",
+      "slug": "kalamaria-gr0102m026"
+    },
+    "code": {
+      "id": "GR0102M026",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.583",
+      "lon": "22.95"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M035",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kassandra",
+      "en": "Kassandra",
+      "slug": "kassandra-gr0102m035"
+    },
+    "code": {
+      "id": "GR0102M035",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.014",
+      "lon": "23.484"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M032",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Katerini",
+      "en": "Katerini",
+      "slug": "katerini-gr0102m032"
+    },
+    "code": {
+      "id": "GR0102M032",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.279",
+      "lon": "22.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M042",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kilkis",
+      "en": "Kilkis",
+      "slug": "kilkis-gr0102m042"
+    },
+    "code": {
+      "id": "GR0102M042",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.041",
+      "lon": "22.901"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M044",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kordelio-Evosmos",
+      "en": "Kordelio-Evosmos",
+      "slug": "kordelio-evosmos-gr0102m044"
+    },
+    "code": {
+      "id": "GR0102M044",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.676",
+      "lon": "22.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M041",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lagkadas",
+      "en": "Lagkadas",
+      "slug": "lagkadas-gr0102m041"
+    },
+    "code": {
+      "id": "GR0102M041",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.776",
+      "lon": "23.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M017",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Naousa",
+      "en": "Naousa",
+      "slug": "naousa-gr0102m017"
+    },
+    "code": {
+      "id": "GR0102M017",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.633",
+      "lon": "22.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M022",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Naousa",
+      "en": "Naousa",
+      "slug": "naousa-gr0102m022"
+    },
+    "code": {
+      "id": "GR0102M022",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.629",
+      "lon": "22.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M012",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nea Propontida",
+      "en": "Nea Propontida",
+      "slug": "nea-propontida-gr0102m012"
+    },
+    "code": {
+      "id": "GR0102M012",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.316",
+      "lon": "23.206"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nea Zichni",
+      "en": "Nea Zichni",
+      "slug": "nea-zichni-gr0102m009"
+    },
+    "code": {
+      "id": "GR0102M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.021",
+      "lon": "23.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M014",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nea Zichni",
+      "en": "Nea Zichni",
+      "slug": "nea-zichni-gr0102m014"
+    },
+    "code": {
+      "id": "GR0102M014",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.033",
+      "lon": "23.83"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M027",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Neapoli-Sykies",
+      "en": "Neapoli-Sykies",
+      "slug": "neapoli-sykies-gr0102m027"
+    },
+    "code": {
+      "id": "GR0102M027",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.652",
+      "lon": "22.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M021",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oraiokastro",
+      "en": "Oraiokastro",
+      "slug": "oraiokastro-gr0102m021"
+    },
+    "code": {
+      "id": "GR0102M021",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.731",
+      "lon": "22.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M030",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oraiokastro",
+      "en": "Oraiokastro",
+      "slug": "oraiokastro-gr0102m030"
+    },
+    "code": {
+      "id": "GR0102M030",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.762",
+      "lon": "22.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M013",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paionia",
+      "en": "Paionia",
+      "slug": "paionia-gr0102m013"
+    },
+    "code": {
+      "id": "GR0102M013",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.001",
+      "lon": "22.513"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pavlos Melas",
+      "en": "Pavlos Melas",
+      "slug": "pavlos-melas-gr0102m001"
+    },
+    "code": {
+      "id": "GR0102M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.682",
+      "lon": "22.953"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M033",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pella",
+      "en": "Pella",
+      "slug": "pella-gr0102m033"
+    },
+    "code": {
+      "id": "GR0102M033",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.799",
+      "lon": "22.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Polygyros",
+      "en": "Polygyros",
+      "slug": "polygyros-gr0102m003"
+    },
+    "code": {
+      "id": "GR0102M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.404",
+      "lon": "23.43"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pydna-Kolindros",
+      "en": "Pydna-Kolindros",
+      "slug": "pydna-kolindros-gr0102m006"
+    },
+    "code": {
+      "id": "GR0102M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.445",
+      "lon": "22.515"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pylaia-Chortiatis",
+      "en": "Pylaia-Chortiatis",
+      "slug": "pylaia-chortiatis-gr0102m004"
+    },
+    "code": {
+      "id": "GR0102M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.615",
+      "lon": "23.056"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M039",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Serres",
+      "en": "Serres",
+      "slug": "serres-gr0102m039"
+    },
+    "code": {
+      "id": "GR0102M039",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.131",
+      "lon": "23.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sintiki",
+      "en": "Sintiki",
+      "slug": "sintiki-gr0102m010"
+    },
+    "code": {
+      "id": "GR0102M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "41.283",
+      "lon": "23.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M040",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Sithonia",
+      "en": "Sithonia",
+      "slug": "sithonia-gr0102m040"
+    },
+    "code": {
+      "id": "GR0102M040",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.128",
+      "lon": "23.828"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M020",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Skydra",
+      "en": "Skydra",
+      "slug": "skydra-gr0102m020"
+    },
+    "code": {
+      "id": "GR0102M020",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.767",
+      "lon": "22.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M036",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Skydra",
+      "en": "Skydra",
+      "slug": "skydra-gr0102m036"
+    },
+    "code": {
+      "id": "GR0102M036",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.808",
+      "lon": "22.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M025",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thermaikos",
+      "en": "Thermaikos",
+      "slug": "thermaikos-gr0102m025"
+    },
+    "code": {
+      "id": "GR0102M025",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.435",
+      "lon": "22.924"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M019",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thermi",
+      "en": "Thermi",
+      "slug": "thermi-gr0102m019"
+    },
+    "code": {
+      "id": "GR0102M019",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.547",
+      "lon": "23.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M028",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thermi",
+      "en": "Thermi",
+      "slug": "thermi-gr0102m028"
+    },
+    "code": {
+      "id": "GR0102M028",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.489",
+      "lon": "23.081"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M031",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thessaloniki",
+      "en": "Thessaloniki",
+      "slug": "thessaloniki-gr0102m031"
+    },
+    "code": {
+      "id": "GR0102M031",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.623",
+      "lon": "22.954"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M038",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Veroia",
+      "en": "Veroia",
+      "slug": "veroia-gr0102m038"
+    },
+    "code": {
+      "id": "GR0102M038",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.481",
+      "lon": "22.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M043",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Visaltia",
+      "en": "Visaltia",
+      "slug": "visaltia-gr0102m043"
+    },
+    "code": {
+      "id": "GR0102M043",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.893",
+      "lon": "23.567"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102M045",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Volvi",
+      "en": "Volvi",
+      "slug": "volvi-gr0102m045"
+    },
+    "code": {
+      "id": "GR0102M045",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0102",
+      "level": 2,
+      "name": {
+        "local": "Κεντρικής Μακεδονίας",
+        "en": "Kentrikis Makedonias",
+        "slug": "kentrikis-makedonias-gr0102"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      },
+      {
+        "id": "GR0102",
+        "level": 2,
+        "name": {
+          "local": "Κεντρικής Μακεδονίας",
+          "en": "Kentrikis Makedonias",
+          "slug": "kentrikis-makedonias-gr0102"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.694",
+      "lon": "23.491"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

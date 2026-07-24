@@ -9,14 +9,15 @@
 | Item | Details |
 |------|---------|
 | Peripherys | 1 |
+| Municipalitys | 1 |
 | Code | GR09 |
 | Coordinates | 40.286, 24.178 |
 
 ## Peripherys
 
-| # | Periphery | Coordinates | Link |
-|---|----|-------------|------|
-| 1 | Άγιον Όρος (Agion Oros) | 40.286, 24.178 | [Browse](agion-oros-gr0900/) |
+| # | Periphery | Municipalitys | Coordinates | Link |
+|---|----|----|-------------|------|
+| 1 | Άγιον Όρος (Agion Oros) | 1 | 40.286, 24.178 | [Browse](agion-oros-gr0900/) |
 
 ## Data Files
 

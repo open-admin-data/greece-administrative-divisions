@@ -1,3 +1,3 @@
-id,name.local,name.en,name.slug,code.id,geo.lat,geo.lon
-GR0101,Ανατολικής Μακεδονίας και Θράκης,Anatolikis Makedonias kai Thrakis,anatolikis-makedonias-kai-thrakis-gr0101,GR0101,,
-GR0102,Κεντρικής Μακεδονίας,Kentrikis Makedonias,kentrikis-makedonias-gr0102,GR0102,40.6,23.036
+id,name.local,name.en,name.slug,code.id,children_count.municipality,geo.lat,geo.lon
+GR0101,Ανατολικής Μακεδονίας και Θράκης,Anatolikis Makedonias kai Thrakis,anatolikis-makedonias-kai-thrakis-gr0101,GR0101,30,,
+GR0102,Κεντρικής Μακεδονίας,Kentrikis Makedonias,kentrikis-makedonias-gr0102,GR0102,45,40.6,23.036

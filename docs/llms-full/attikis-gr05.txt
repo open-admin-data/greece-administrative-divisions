@@ -1,6 +1,6 @@
 # Attikis — Greece Administrative Divisions
 
-> 1 peripherys
+> 1 peripherys, 59 municipalitys
 > Code: GR05
 > Coordinates: 38.022, 23.663
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,5 +10,241 @@
 ### Αττικής (Attikis)
 
 Code: GR0509, Coordinates: 38.022, 23.663
+Municipalitys: 59
 
+#### Agia Paraskevi
+
+Code: GR0509M019, Coordinates: 38.008, 23.826
+
+#### Agia Varvara
+
+Code: GR0509M054, Coordinates: 37.992, 23.657
+
+#### Agioi Anargyroi-Kamatero
+
+Code: GR0509M059, Coordinates: 38.047, 23.713
+
+#### Agios Dimitrios
+
+Code: GR0509M016, Coordinates: 37.934, 23.73
+
+#### Agkistri
+
+Code: GR0509M017, Coordinates: 37.695, 23.34
+
+#### Aigaleo
+
+Code: GR0509M051, Coordinates: 37.99, 23.679
+
+#### Amarousion
+
+Code: GR0509M012, Coordinates: 38.047, 23.807
+
+#### ApokentromÃ©ni DioÃ­kisi AttikÃ­s
+
+Code: GR0509M048, Coordinates: 38.069, 23.707
+
+#### Aspropyrgos
+
+Code: GR0509M009, Coordinates: 38.093, 23.598
+
+#### Athens
+
+Code: GR0509M023, Coordinates: 37.989, 23.736
+
+#### Chaidari
+
+Code: GR0509M052, Coordinates: 38.009, 23.631
+
+#### Chalandri
+
+Code: GR0509M014, Coordinates: 38.016, 23.816
+
+#### Dafni-Ymittos
+
+Code: GR0509M024, Coordinates: 37.951, 23.74
+
+#### Dionysos
+
+Code: GR0509M057, Coordinates: 38.119, 23.888
+
+#### Elefsina
+
+Code: GR0509M021, Coordinates: 38.081, 23.533
+
+#### Elliniko-Argyroupoli
+
+Code: GR0509M055, Coordinates: 37.903, 23.751
+
+#### Filadelfeia-Chalkidona
+
+Code: GR0509M025, Coordinates: 38.039, 23.738
+
+#### Filothei-Psychiko
+
+Code: GR0509M058, Coordinates: 38.015, 23.776
+
+#### Fyli
+
+Code: GR0509M039, Coordinates: 38.125, 23.669
+
+#### Galatsi
+
+Code: GR0509M046, Coordinates: 38.019, 23.757
+
+#### Glyfada
+
+Code: GR0509M045, Coordinates: 37.883, 23.772
+
+#### Hydra
+
+Code: GR0509M022, Coordinates: 37.35, 23.465
+
+#### Hydra / Ydra (Dimos Ydras)
+
+Code: GR0509M001, Coordinates: 37.332, 23.433
+
+#### Ilio
+
+Code: GR0509M035, Coordinates: 38.038, 23.704
+
+#### Ilioupoli
+
+Code: GR0509M041, Coordinates: 37.931, 23.77
+
+#### Irakleio
+
+Code: GR0509M042, Coordinates: 38.052, 23.772
+
+#### Kaisariani
+
+Code: GR0509M033, Coordinates: 37.96, 23.792
+
+#### Kallithea
+
+Code: GR0509M003, Coordinates: 37.95, 23.7
+
+#### Kallithea
+
+Code: GR0509M043, Coordinates: 37.952, 23.7
+
+#### Keratsini-Drapetsona
+
+Code: GR0509M026, Coordinates: 37.964, 23.619
+
+#### Korydallos
+
+Code: GR0509M040, Coordinates: 37.985, 23.646
+
+#### Kropia
+
+Code: GR0509M020, Coordinates: 37.882, 23.856
+
+#### Kythira
+
+Code: GR0509M008, Coordinates: 36.257, 22.976
+
+#### Lavreotiki
+
+Code: GR0509M028, Coordinates: 37.743, 24.014
+
+#### Lykovrysi-Pefki
+
+Code: GR0509M037, Coordinates: 38.065, 23.788
+
+#### Mandra-Eidyllia
+
+Code: GR0509M038, Coordinates: 38.142, 23.362
+
+#### Marathon
+
+Code: GR0509M032, Coordinates: 38.172, 23.974
+
+#### Markopoulo Mesogaias
+
+Code: GR0509M015, Coordinates: 37.89, 23.976
+
+#### Marousi
+
+Code: GR0509M049, Coordinates: 38.047, 23.806
+
+#### Megara
+
+Code: GR0509M034, Coordinates: 38.027, 23.275
+
+#### Metamorfosi
+
+Code: GR0509M004, Coordinates: 38.066, 23.763
+
+#### Moschato-Tavros
+
+Code: GR0509M056, Coordinates: 37.961, 23.689
+
+#### Nea Ionia
+
+Code: GR0509M010, Coordinates: 38.037, 23.76
+
+#### Nea Smyrni
+
+Code: GR0509M005, Coordinates: 37.943, 23.714
+
+#### Nikaia-Agios Ioannis Rentis
+
+Code: GR0509M027, Coordinates: 37.973, 23.654
+
+#### Oropos
+
+Code: GR0509M007, Coordinates: 38.254, 23.785
+
+#### Palaio Faliro
+
+Code: GR0509M018, Coordinates: 37.93, 23.702
+
+#### Pallini
+
+Code: GR0509M002, Coordinates: 38.012, 23.879
+
+#### Papagou-Cholargos
+
+Code: GR0509M044, Coordinates: 37.991, 23.805
+
+#### Perama
+
+Code: GR0509M006, Coordinates: 37.976, 23.583
+
+#### Piraeus
+
+Code: GR0509M013, Coordinates: 37.947, 23.645
+
+#### Rafina-Pikermi
+
+Code: GR0509M029, Coordinates: 38.02, 23.957
+
+#### Saronikos
+
+Code: GR0509M047, Coordinates: 37.786, 23.94
+
+#### Spata-Artemida
+
+Code: GR0509M030, Coordinates: 37.968, 23.96
+
+#### Vari-Voula-Vouliagmeni
+
+Code: GR0509M031, Coordinates: 37.833, 23.792
+
+#### Vrilissia
+
+Code: GR0509M011, Coordinates: 38.039, 23.837
+
+#### Vyronas
+
+Code: GR0509M036, Coordinates: 37.949, 23.778
+
+#### Zografos
+
+Code: GR0509M050, Coordinates: 37.975, 23.792
+
+#### Zografou
+
+Code: GR0509M053, Coordinates: 37.965, 23.79
 

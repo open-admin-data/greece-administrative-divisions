@@ -1,0 +1,1676 @@
+[
+  {
+    "id": "GR0308M011",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agrafa",
+      "en": "Agrafa",
+      "slug": "agrafa-gr0308m011"
+    },
+    "code": {
+      "id": "GR0308M011",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.075",
+      "lon": "21.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aliartos",
+      "en": "Aliartos",
+      "slug": "aliartos-gr0308m001"
+    },
+    "code": {
+      "id": "GR0308M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.362",
+      "lon": "23.091"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aliartos",
+      "en": "Aliartos",
+      "slug": "aliartos-gr0308m008"
+    },
+    "code": {
+      "id": "GR0308M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.367",
+      "lon": "23.1"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M012",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Amfikleia-Elateia",
+      "en": "Amfikleia-Elateia",
+      "slug": "amfikleia-elateia-gr0308m012"
+    },
+    "code": {
+      "id": "GR0308M012",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.644",
+      "lon": "22.675"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chalcis",
+      "en": "Chalcis",
+      "slug": "chalcis-gr0308m010"
+    },
+    "code": {
+      "id": "GR0308M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.451",
+      "lon": "23.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M023",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Delphi",
+      "en": "Delphi",
+      "slug": "delphi-gr0308m023"
+    },
+    "code": {
+      "id": "GR0308M023",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.481",
+      "lon": "22.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dirfys-Messapia",
+      "en": "Dirfys-Messapia",
+      "slug": "dirfys-messapia-gr0308m002"
+    },
+    "code": {
+      "id": "GR0308M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.612",
+      "lon": "23.716"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Distomo-Arachova-Antikyra",
+      "en": "Distomo-Arachova-Antikyra",
+      "slug": "distomo-arachova-antikyra-gr0308m006"
+    },
+    "code": {
+      "id": "GR0308M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.459",
+      "lon": "22.64"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M017",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Domokos",
+      "en": "Domokos",
+      "slug": "domokos-gr0308m017"
+    },
+    "code": {
+      "id": "GR0308M017",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.127",
+      "lon": "22.3"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M025",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Domokos",
+      "en": "Domokos",
+      "slug": "domokos-gr0308m025"
+    },
+    "code": {
+      "id": "GR0308M025",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.108",
+      "lon": "22.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M028",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Dorida",
+      "en": "Dorida",
+      "slug": "dorida-gr0308m028"
+    },
+    "code": {
+      "id": "GR0308M028",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.52",
+      "lon": "22.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M014",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Eretria",
+      "en": "Eretria",
+      "slug": "eretria-gr0308m014"
+    },
+    "code": {
+      "id": "GR0308M014",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.4",
+      "lon": "23.8"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M020",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Eretria",
+      "en": "Eretria",
+      "slug": "eretria-gr0308m020"
+    },
+    "code": {
+      "id": "GR0308M020",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.454",
+      "lon": "23.874"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Istiaia-Aidipsos",
+      "en": "Istiaia-Aidipsos",
+      "slug": "istiaia-aidipsos-gr0308m003"
+    },
+    "code": {
+      "id": "GR0308M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.925",
+      "lon": "23.156"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Karpenisi",
+      "en": "Karpenisi",
+      "slug": "karpenisi-gr0308m007"
+    },
+    "code": {
+      "id": "GR0308M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.878",
+      "lon": "21.77"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M016",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Karystos",
+      "en": "Karystos",
+      "slug": "karystos-gr0308m016"
+    },
+    "code": {
+      "id": "GR0308M016",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.013",
+      "lon": "24.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M018",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Karystos",
+      "en": "Karystos",
+      "slug": "karystos-gr0308m018"
+    },
+    "code": {
+      "id": "GR0308M018",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.102",
+      "lon": "24.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kymi-Aliveri",
+      "en": "Kymi-Aliveri",
+      "slug": "kymi-aliveri-gr0308m004"
+    },
+    "code": {
+      "id": "GR0308M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.488",
+      "lon": "24.074"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M024",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lamia",
+      "en": "Lamia",
+      "slug": "lamia-gr0308m024"
+    },
+    "code": {
+      "id": "GR0308M024",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.866",
+      "lon": "22.367"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M015",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Livadeia",
+      "en": "Livadeia",
+      "slug": "livadeia-gr0308m015"
+    },
+    "code": {
+      "id": "GR0308M015",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.412",
+      "lon": "22.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M026",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lokroi",
+      "en": "Lokroi",
+      "slug": "lokroi-gr0308m026"
+    },
+    "code": {
+      "id": "GR0308M026",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.619",
+      "lon": "23.088"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M027",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Makrakomi",
+      "en": "Makrakomi",
+      "slug": "makrakomi-gr0308m027"
+    },
+    "code": {
+      "id": "GR0308M027",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.921",
+      "lon": "22.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Mantoudi-Limni-Agia Anna",
+      "en": "Mantoudi-Limni-Agia Anna",
+      "slug": "mantoudi-limni-agia-anna-gr0308m005"
+    },
+    "code": {
+      "id": "GR0308M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.804",
+      "lon": "23.421"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M029",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Molos-Agios Konstantinos",
+      "en": "Molos-Agios Konstantinos",
+      "slug": "molos-agios-konstantinos-gr0308m029"
+    },
+    "code": {
+      "id": "GR0308M029",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.755",
+      "lon": "22.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M030",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Orchomenos",
+      "en": "Orchomenos",
+      "slug": "orchomenos-gr0308m030"
+    },
+    "code": {
+      "id": "GR0308M030",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.492",
+      "lon": "23.104"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M021",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Skyros",
+      "en": "Skyros",
+      "slug": "skyros-gr0308m021"
+    },
+    "code": {
+      "id": "GR0308M021",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.863",
+      "lon": "24.55"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M022",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Skyros",
+      "en": "Skyros",
+      "slug": "skyros-gr0308m022"
+    },
+    "code": {
+      "id": "GR0308M022",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.904",
+      "lon": "24.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Stylida",
+      "en": "Stylida",
+      "slug": "stylida-gr0308m009"
+    },
+    "code": {
+      "id": "GR0308M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.955",
+      "lon": "22.727"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M013",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Stylida",
+      "en": "Stylida",
+      "slug": "stylida-gr0308m013"
+    },
+    "code": {
+      "id": "GR0308M013",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.917",
+      "lon": "22.617"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M031",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Tanagra",
+      "en": "Tanagra",
+      "slug": "tanagra-gr0308m031"
+    },
+    "code": {
+      "id": "GR0308M031",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.264",
+      "lon": "23.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308M019",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thebes",
+      "en": "Thebes",
+      "slug": "thebes-gr0308m019"
+    },
+    "code": {
+      "id": "GR0308M019",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0308",
+      "level": 2,
+      "name": {
+        "local": "Στερεάς Ελλάδας",
+        "en": "Stereas Elladas",
+        "slug": "stereas-elladas-gr0308"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      },
+      {
+        "id": "GR0308",
+        "level": 2,
+        "name": {
+          "local": "Στερεάς Ελλάδας",
+          "en": "Stereas Elladas",
+          "slug": "stereas-elladas-gr0308"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.302",
+      "lon": "23.205"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

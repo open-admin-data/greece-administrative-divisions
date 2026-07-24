@@ -9,15 +9,16 @@
 | Item | Details |
 |------|---------|
 | Peripherys | 2 |
+| Municipalitys | 57 |
 | Code | GR06 |
 | Coordinates | 37.675, 27.11 |
 
 ## Peripherys
 
-| # | Periphery | Coordinates | Link |
-|---|----|-------------|------|
-| 1 | Νοτίου Αιγαίου (Notioy Aigaioy) | 36.178, 27.974 | [Browse](notioy-aigaioy-gr0612/) |
-| 2 | Βορείου Αιγαίου (Voreioy Aigaioy) | 39.173, 26.246 | [Browse](voreioy-aigaioy-gr0611/) |
+| # | Periphery | Municipalitys | Coordinates | Link |
+|---|----|----|-------------|------|
+| 1 | Νοτίου Αιγαίου (Notioy Aigaioy) | 51 | 36.178, 27.974 | [Browse](notioy-aigaioy-gr0612/) |
+| 2 | Βορείου Αιγαίου (Voreioy Aigaioy) | 6 | 39.173, 26.246 | [Browse](voreioy-aigaioy-gr0611/) |
 
 ## Data Files
 

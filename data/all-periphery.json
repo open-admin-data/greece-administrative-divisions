@@ -35,7 +35,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 30
+    },
     "zip_codes": [],
     "geo": {
       "lat": null,
@@ -80,7 +82,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 45
+    },
     "zip_codes": [],
     "geo": {
       "lat": "40.6",
@@ -125,7 +129,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 15
+    },
     "zip_codes": [],
     "geo": {
       "lat": "40.346",
@@ -170,7 +176,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 18
+    },
     "zip_codes": [],
     "geo": {
       "lat": "39.524",
@@ -215,7 +223,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 36
+    },
     "zip_codes": [],
     "geo": {
       "lat": "39.455",
@@ -260,7 +270,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 31
+    },
     "zip_codes": [],
     "geo": {
       "lat": "38.666",
@@ -305,7 +317,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 8
+    },
     "zip_codes": [],
     "geo": {
       "lat": "38.251",
@@ -350,7 +364,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 23
+    },
     "zip_codes": [],
     "geo": {
       "lat": "38.674",
@@ -395,7 +411,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 29
+    },
     "zip_codes": [],
     "geo": {
       "lat": "37.195",
@@ -440,7 +458,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 59
+    },
     "zip_codes": [],
     "geo": {
       "lat": "38.022",
@@ -485,7 +505,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 6
+    },
     "zip_codes": [],
     "geo": {
       "lat": "39.173",
@@ -530,7 +552,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 51
+    },
     "zip_codes": [],
     "geo": {
       "lat": "36.178",
@@ -575,7 +599,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 24
+    },
     "zip_codes": [],
     "geo": {
       "lat": "35.267",
@@ -620,7 +646,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 1
+    },
     "zip_codes": [],
     "geo": {
       "lat": "40.286",

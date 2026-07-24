@@ -1,0 +1,31 @@
+id,name.local,name.en,name.slug,code.id,geo.lat,geo.lon
+GR0101M005,Abdera,Abdera,abdera-gr0101m005,GR0101M005,41.045,24.993
+GR0101M002,Alexandroupoli,Alexandroupoli,alexandroupoli-gr0101m002,GR0101M002,40.925,25.978
+GR0101M003,Arriana,Arriana,arriana-gr0101m003,GR0101M003,41.193,25.728
+GR0101M001,Didymoteicho,Didymoteicho,didymoteicho-gr0101m001,GR0101M001,41.404,26.39
+GR0101M029,Didymoteicho,Didymoteicho,didymoteicho-gr0101m029,GR0101M029,41.348,26.496
+GR0101M024,Doxato,Doxato,doxato-gr0101m024,GR0101M024,41.069,24.249
+GR0101M027,Drama,Drama,drama-gr0101m027,GR0101M027,41.307,24.215
+GR0101M012,Iasmos,Iasmos,iasmos-gr0101m012,GR0101M012,41.148,25.219
+GR0101M020,Iasmos,Iasmos,iasmos-gr0101m020,GR0101M020,41.133,25.183
+GR0101M010,Kato Nevrokopi,Kato Nevrokopi,kato-nevrokopi-gr0101m010,GR0101M010,41.372,23.928
+GR0101M013,Kato Nevrokopi,Kato Nevrokopi,kato-nevrokopi-gr0101m013,GR0101M013,41.35,23.867
+GR0101M030,Kavala,Kavala,kavala-gr0101m030,GR0101M030,41.013,24.405
+GR0101M022,Komotini,Komotini,komotini-gr0101m022,GR0101M022,41.105,25.387
+GR0101M004,Maroneia-Sapes,Maroneia-Sapes,maroneia-sapes-gr0101m004,GR0101M004,40.999,25.592
+GR0101M006,Myki,Myki,myki-gr0101m006,GR0101M006,41.288,24.961
+GR0101M008,Nestos,Nestos,nestos-gr0101m008,GR0101M008,41.032,24.638
+GR0101M014,Orestiada,Orestiada,orestiada-gr0101m014,GR0101M014,41.503,26.53
+GR0101M025,Orestiada,Orestiada,orestiada-gr0101m025,GR0101M025,41.591,26.347
+GR0101M009,Pangaio,Pangaio,pangaio-gr0101m009,GR0101M009,40.852,24.134
+GR0101M011,Paranesti,Paranesti,paranesti-gr0101m011,GR0101M011,41.341,24.475
+GR0101M015,Prosotsani,Prosotsani,prosotsani-gr0101m015,GR0101M015,41.183,23.967
+GR0101M019,Prosotsani,Prosotsani,prosotsani-gr0101m019,GR0101M019,41.185,23.941
+GR0101M017,Samothrace,Samothrace,samothrace-gr0101m017,GR0101M017,40.475,25.553
+GR0101M026,Samothrace,Samothrace,samothrace-gr0101m026,GR0101M026,40.454,25.585
+GR0101M023,Soufli,Soufli,soufli-gr0101m023,GR0101M023,41.189,26.156
+GR0101M016,Thasos,Thasos,thasos-gr0101m016,GR0101M016,40.778,24.709
+GR0101M028,Thasos,Thasos,thasos-gr0101m028,GR0101M028,40.685,24.653
+GR0101M007,Topeiros,Topeiros,topeiros-gr0101m007,GR0101M007,41.015,24.81
+GR0101M018,Topeiros,Topeiros,topeiros-gr0101m018,GR0101M018,41.092,24.773
+GR0101M021,Xanthi,Xanthi,xanthi-gr0101m021,GR0101M021,41.208,24.766

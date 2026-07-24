@@ -9,15 +9,16 @@
 | Item | Details |
 |------|---------|
 | Peripherys | 2 |
+| Municipalitys | 75 |
 | Code | GR01 |
 | Coordinates | 40.6, 23.036 |
 
 ## Peripherys
 
-| # | Periphery | Coordinates | Link |
-|---|----|-------------|------|
-| 1 | Ανατολικής Μακεδονίας και Θράκης (Anatolikis Makedonias kai Thrakis) |  | [Browse](anatolikis-makedonias-kai-thrakis-gr0101/) |
-| 2 | Κεντρικής Μακεδονίας (Kentrikis Makedonias) | 40.6, 23.036 | [Browse](kentrikis-makedonias-gr0102/) |
+| # | Periphery | Municipalitys | Coordinates | Link |
+|---|----|----|-------------|------|
+| 1 | Ανατολικής Μακεδονίας και Θράκης (Anatolikis Makedonias kai Thrakis) | 30 |  | [Browse](anatolikis-makedonias-kai-thrakis-gr0101/) |
+| 2 | Κεντρικής Μακεδονίας (Kentrikis Makedonias) | 45 | 40.6, 23.036 | [Browse](kentrikis-makedonias-gr0102/) |
 
 ## Data Files
 

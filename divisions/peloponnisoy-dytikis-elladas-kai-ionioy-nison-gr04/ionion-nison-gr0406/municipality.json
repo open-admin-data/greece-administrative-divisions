@@ -1,0 +1,434 @@
+[
+  {
+    "id": "GR0406M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Corfu",
+      "en": "Corfu",
+      "slug": "corfu-gr0406m005"
+    },
+    "code": {
+      "id": "GR0406M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.641",
+      "lon": "19.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kefalonia",
+      "en": "Kefalonia",
+      "slug": "kefalonia-gr0406m006"
+    },
+    "code": {
+      "id": "GR0406M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.224",
+      "lon": "20.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lefkada",
+      "en": "Lefkada",
+      "slug": "lefkada-gr0406m003"
+    },
+    "code": {
+      "id": "GR0406M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.699",
+      "lon": "20.672"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Meganisi",
+      "en": "Meganisi",
+      "slug": "meganisi-gr0406m001"
+    },
+    "code": {
+      "id": "GR0406M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.663",
+      "lon": "20.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Meganisi",
+      "en": "Meganisi",
+      "slug": "meganisi-gr0406m002"
+    },
+    "code": {
+      "id": "GR0406M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.648",
+      "lon": "20.767"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paxoi",
+      "en": "Paxoi",
+      "slug": "paxoi-gr0406m004"
+    },
+    "code": {
+      "id": "GR0406M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.196",
+      "lon": "20.174"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Paxoi",
+      "en": "Paxoi",
+      "slug": "paxoi-gr0406m008"
+    },
+    "code": {
+      "id": "GR0406M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.208",
+      "lon": "20.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zakynthos",
+      "en": "Zakynthos",
+      "slug": "zakynthos-gr0406m007"
+    },
+    "code": {
+      "id": "GR0406M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.783",
+      "lon": "20.775"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

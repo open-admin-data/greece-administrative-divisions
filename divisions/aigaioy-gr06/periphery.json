@@ -35,7 +35,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 51
+    },
     "zip_codes": [],
     "geo": {
       "lat": "36.178",
@@ -80,7 +82,9 @@
         }
       }
     ],
-    "children_count": {},
+    "children_count": {
+      "municipality": 6
+    },
     "zip_codes": [],
     "geo": {
       "lat": "39.173",

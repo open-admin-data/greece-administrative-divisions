@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "GR0407M003",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agrinio",
+      "en": "Agrinio",
+      "slug": "agrinio-gr0407m003"
+    },
+    "code": {
+      "id": "GR0407M003",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.621",
+      "lon": "21.408"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M018",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Agrinio",
+      "en": "Agrinio",
+      "slug": "agrinio-gr0407m018"
+    },
+    "code": {
+      "id": "GR0407M018",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.653",
+      "lon": "21.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M001",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aigialeia",
+      "en": "Aigialeia",
+      "slug": "aigialeia-gr0407m001"
+    },
+    "code": {
+      "id": "GR0407M001",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.153",
+      "lon": "22.139"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M015",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Aktio-Vonitsa",
+      "en": "Aktio-Vonitsa",
+      "slug": "aktio-vonitsa-gr0407m015"
+    },
+    "code": {
+      "id": "GR0407M015",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.823",
+      "lon": "20.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Amfilochia",
+      "en": "Amfilochia",
+      "slug": "amfilochia-gr0407m010"
+    },
+    "code": {
+      "id": "GR0407M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.859",
+      "lon": "21.166"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M017",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Amfilochia",
+      "en": "Amfilochia",
+      "slug": "amfilochia-gr0407m017"
+    },
+    "code": {
+      "id": "GR0407M017",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.957",
+      "lon": "21.286"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M013",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andravida-Kyllini",
+      "en": "Andravida-Kyllini",
+      "slug": "andravida-kyllini-gr0407m013"
+    },
+    "code": {
+      "id": "GR0407M013",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.961",
+      "lon": "21.326"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Andritsaina-Krestena",
+      "en": "Andritsaina-Krestena",
+      "slug": "andritsaina-krestena-gr0407m002"
+    },
+    "code": {
+      "id": "GR0407M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.548",
+      "lon": "21.776"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Erymanthos",
+      "en": "Erymanthos",
+      "slug": "erymanthos-gr0407m009"
+    },
+    "code": {
+      "id": "GR0407M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.025",
+      "lon": "21.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M020",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ilida (Dimos Ilidas)",
+      "en": "Ilida (Dimos Ilidas)",
+      "slug": "ilida-dimos-ilidas-gr0407m020"
+    },
+    "code": {
+      "id": "GR0407M020",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.835",
+      "lon": "21.45"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Kalavryta",
+      "en": "Kalavryta",
+      "slug": "kalavryta-gr0407m007"
+    },
+    "code": {
+      "id": "GR0407M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.961",
+      "lon": "22.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M021",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Missolonghi",
+      "en": "Missolonghi",
+      "slug": "missolonghi-gr0407m021"
+    },
+    "code": {
+      "id": "GR0407M021",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.419",
+      "lon": "21.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M022",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Nafpaktia",
+      "en": "Nafpaktia",
+      "slug": "nafpaktia-gr0407m022"
+    },
+    "code": {
+      "id": "GR0407M022",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.532",
+      "lon": "21.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M014",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Olympia",
+      "en": "Olympia",
+      "slug": "olympia-gr0407m014"
+    },
+    "code": {
+      "id": "GR0407M014",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.761",
+      "lon": "21.722"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M012",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Patras",
+      "en": "Patras",
+      "slug": "patras-gr0407m012"
+    },
+    "code": {
+      "id": "GR0407M012",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.216",
+      "lon": "21.796"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M011",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pineios",
+      "en": "Pineios",
+      "slug": "pineios-gr0407m011"
+    },
+    "code": {
+      "id": "GR0407M011",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.866",
+      "lon": "21.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M019",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Pyrgos",
+      "en": "Pyrgos",
+      "slug": "pyrgos-gr0407m019"
+    },
+    "code": {
+      "id": "GR0407M019",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.707",
+      "lon": "21.488"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M006",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thermo",
+      "en": "Thermo",
+      "slug": "thermo-gr0407m006"
+    },
+    "code": {
+      "id": "GR0407M006",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.583",
+      "lon": "21.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M016",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Thermo",
+      "en": "Thermo",
+      "slug": "thermo-gr0407m016"
+    },
+    "code": {
+      "id": "GR0407M016",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.596",
+      "lon": "21.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "West Achaea",
+      "en": "West Achaea",
+      "slug": "west-achaea-gr0407m008"
+    },
+    "code": {
+      "id": "GR0407M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.067",
+      "lon": "21.519"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M023",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Xiromero",
+      "en": "Xiromero",
+      "slug": "xiromero-gr0407m023"
+    },
+    "code": {
+      "id": "GR0407M023",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.622",
+      "lon": "21.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M004",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zacharo",
+      "en": "Zacharo",
+      "slug": "zacharo-gr0407m004"
+    },
+    "code": {
+      "id": "GR0407M004",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.466",
+      "lon": "21.725"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407M005",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Zacharo",
+      "en": "Zacharo",
+      "slug": "zacharo-gr0407m005"
+    },
+    "code": {
+      "id": "GR0407M005",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0407",
+      "level": 2,
+      "name": {
+        "local": "Δυτικής Ελλάδας",
+        "en": "Dytikis Elladas",
+        "slug": "dytikis-elladas-gr0407"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0407",
+        "level": 2,
+        "name": {
+          "local": "Δυτικής Ελλάδας",
+          "en": "Dytikis Elladas",
+          "slug": "dytikis-elladas-gr0407"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.483",
+      "lon": "21.65"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
