@@ -1,0 +1,47 @@
+[
+  {
+    "id": "GR0713",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Κρήτης",
+      "en": "Kritis",
+      "slug": "kritis-gr0713"
+    },
+    "code": {
+      "id": "GR0713",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR07",
+      "level": 1,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.267",
+      "lon": "24.905"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

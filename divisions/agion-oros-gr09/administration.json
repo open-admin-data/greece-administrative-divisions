@@ -1,0 +1,33 @@
+{
+  "id": "GR09",
+  "level": 1,
+  "level_name": {
+    "local": "Αποκεντρωμένη Διοίκηση",
+    "en": "Decentralized Administration"
+  },
+  "name": {
+    "local": "Άγιον Όρος",
+    "en": "Agion Oros",
+    "slug": "agion-oros-gr09"
+  },
+  "code": {
+    "id": "GR09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "periphery": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.286",
+    "lon": "24.178"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gr/administrations/agion-oros-gr09/",
+    "api": "https://openadmindata.org/api/gr/"
+  }
+}

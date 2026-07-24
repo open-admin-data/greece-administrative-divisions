@@ -1,0 +1,24 @@
+# Peloponnisoy Dytikis Elladas kai Ionioy Nison — Greece Administrative Divisions
+
+> 3 peripherys
+> Code: GR04
+> Coordinates: 38.04, 21.49
+> Last updated: 2026-07-24. License: CC-BY-4.0.
+
+## Peripherys
+
+### Δυτικής Ελλάδας (Dytikis Elladas)
+
+Code: GR0407, Coordinates: 38.674, 21.321
+
+
+### Ιονίων Νήσων (Ionion Nison)
+
+Code: GR0406, Coordinates: 38.251, 20.546
+
+
+### Πελοποννήσου (Peloponnisoy)
+
+Code: GR0410, Coordinates: 37.195, 22.602
+
+

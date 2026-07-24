@@ -1,0 +1,33 @@
+{
+  "id": "GR07",
+  "level": 1,
+  "level_name": {
+    "local": "Αποκεντρωμένη Διοίκηση",
+    "en": "Decentralized Administration"
+  },
+  "name": {
+    "local": "Κρήτης",
+    "en": "Kritis",
+    "slug": "kritis-gr07"
+  },
+  "code": {
+    "id": "GR07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "periphery": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "35.267",
+    "lon": "24.905"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gr/administrations/kritis-gr07/",
+    "api": "https://openadmindata.org/api/gr/"
+  }
+}

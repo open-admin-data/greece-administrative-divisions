@@ -1,0 +1,47 @@
+[
+  {
+    "id": "GR0900",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Άγιον Όρος",
+      "en": "Agion Oros",
+      "slug": "agion-oros-gr0900"
+    },
+    "code": {
+      "id": "GR0900",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR09",
+      "level": 1,
+      "name": {
+        "local": "Άγιον Όρος",
+        "en": "Agion Oros",
+        "slug": "agion-oros-gr09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR09",
+        "level": 1,
+        "name": {
+          "local": "Άγιον Όρος",
+          "en": "Agion Oros",
+          "slug": "agion-oros-gr09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.286",
+      "lon": "24.178"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

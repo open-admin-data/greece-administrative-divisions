@@ -1,0 +1,14 @@
+# Kritis — Greece Administrative Divisions
+
+> 1 peripherys
+> Code: GR07
+> Coordinates: 35.267, 24.905
+> Last updated: 2026-07-24. License: CC-BY-4.0.
+
+## Peripherys
+
+### Κρήτης (Kritis)
+
+Code: GR0713, Coordinates: 35.267, 24.905
+
+

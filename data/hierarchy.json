@@ -1,0 +1,285 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/gr/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/greece-administrative-divisions",
+  "data": [
+    {
+      "id": "GR01",
+      "name": {
+        "local": "Μακεδονίας Θράκης",
+        "en": "Makedonias Thrakis",
+        "slug": "makedonias-thrakis-gr01"
+      },
+      "code": {
+        "id": "GR01",
+        "iso": null
+      },
+      "periphery": [
+        {
+          "id": "GR0101",
+          "name": {
+            "local": "Ανατολικής Μακεδονίας και Θράκης",
+            "en": "Anatolikis Makedonias kai Thrakis",
+            "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+          },
+          "code": {
+            "id": "GR0101",
+            "iso": null
+          }
+        },
+        {
+          "id": "GR0102",
+          "name": {
+            "local": "Κεντρικής Μακεδονίας",
+            "en": "Kentrikis Makedonias",
+            "slug": "kentrikis-makedonias-gr0102"
+          },
+          "code": {
+            "id": "GR0102",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GR02",
+      "name": {
+        "local": "Ηπείρου Δυτικής Μακεδονίας",
+        "en": "Ipeiroy Dytikis Makedonias",
+        "slug": "ipeiroy-dytikis-makedonias-gr02"
+      },
+      "code": {
+        "id": "GR02",
+        "iso": null
+      },
+      "periphery": [
+        {
+          "id": "GR0203",
+          "name": {
+            "local": "Δυτικής Μακεδονίας",
+            "en": "Dytikis Makedonias",
+            "slug": "dytikis-makedonias-gr0203"
+          },
+          "code": {
+            "id": "GR0203",
+            "iso": null
+          }
+        },
+        {
+          "id": "GR0204",
+          "name": {
+            "local": "Ηπείρου",
+            "en": "Ipeiroy",
+            "slug": "ipeiroy-gr0204"
+          },
+          "code": {
+            "id": "GR0204",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GR03",
+      "name": {
+        "local": "Θεσσαλίας Στερεάς Ελλάδας",
+        "en": "Thessalias Stereas Elladas",
+        "slug": "thessalias-stereas-elladas-gr03"
+      },
+      "code": {
+        "id": "GR03",
+        "iso": null
+      },
+      "periphery": [
+        {
+          "id": "GR0305",
+          "name": {
+            "local": "Θεσσαλίας",
+            "en": "Thessalias",
+            "slug": "thessalias-gr0305"
+          },
+          "code": {
+            "id": "GR0305",
+            "iso": null
+          }
+        },
+        {
+          "id": "GR0308",
+          "name": {
+            "local": "Στερεάς Ελλάδας",
+            "en": "Stereas Elladas",
+            "slug": "stereas-elladas-gr0308"
+          },
+          "code": {
+            "id": "GR0308",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GR04",
+      "name": {
+        "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+        "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+        "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+      },
+      "code": {
+        "id": "GR04",
+        "iso": null
+      },
+      "periphery": [
+        {
+          "id": "GR0406",
+          "name": {
+            "local": "Ιονίων Νήσων",
+            "en": "Ionion Nison",
+            "slug": "ionion-nison-gr0406"
+          },
+          "code": {
+            "id": "GR0406",
+            "iso": null
+          }
+        },
+        {
+          "id": "GR0407",
+          "name": {
+            "local": "Δυτικής Ελλάδας",
+            "en": "Dytikis Elladas",
+            "slug": "dytikis-elladas-gr0407"
+          },
+          "code": {
+            "id": "GR0407",
+            "iso": null
+          }
+        },
+        {
+          "id": "GR0410",
+          "name": {
+            "local": "Πελοποννήσου",
+            "en": "Peloponnisoy",
+            "slug": "peloponnisoy-gr0410"
+          },
+          "code": {
+            "id": "GR0410",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GR05",
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr05"
+      },
+      "code": {
+        "id": "GR05",
+        "iso": null
+      },
+      "periphery": [
+        {
+          "id": "GR0509",
+          "name": {
+            "local": "Αττικής",
+            "en": "Attikis",
+            "slug": "attikis-gr0509"
+          },
+          "code": {
+            "id": "GR0509",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GR06",
+      "name": {
+        "local": "Αιγαίου",
+        "en": "Aigaioy",
+        "slug": "aigaioy-gr06"
+      },
+      "code": {
+        "id": "GR06",
+        "iso": null
+      },
+      "periphery": [
+        {
+          "id": "GR0611",
+          "name": {
+            "local": "Βορείου Αιγαίου",
+            "en": "Voreioy Aigaioy",
+            "slug": "voreioy-aigaioy-gr0611"
+          },
+          "code": {
+            "id": "GR0611",
+            "iso": null
+          }
+        },
+        {
+          "id": "GR0612",
+          "name": {
+            "local": "Νοτίου Αιγαίου",
+            "en": "Notioy Aigaioy",
+            "slug": "notioy-aigaioy-gr0612"
+          },
+          "code": {
+            "id": "GR0612",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GR07",
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr07"
+      },
+      "code": {
+        "id": "GR07",
+        "iso": null
+      },
+      "periphery": [
+        {
+          "id": "GR0713",
+          "name": {
+            "local": "Κρήτης",
+            "en": "Kritis",
+            "slug": "kritis-gr0713"
+          },
+          "code": {
+            "id": "GR0713",
+            "iso": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "GR09",
+      "name": {
+        "local": "Άγιον Όρος",
+        "en": "Agion Oros",
+        "slug": "agion-oros-gr09"
+      },
+      "code": {
+        "id": "GR09",
+        "iso": null
+      },
+      "periphery": [
+        {
+          "id": "GR0900",
+          "name": {
+            "local": "Άγιον Όρος",
+            "en": "Agion Oros",
+            "slug": "agion-oros-gr0900"
+          },
+          "code": {
+            "id": "GR0900",
+            "iso": null
+          }
+        }
+      ]
+    }
+  ]
+}

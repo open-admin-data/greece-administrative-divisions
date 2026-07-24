@@ -1,0 +1,632 @@
+[
+  {
+    "id": "GR0101",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Ανατολικής Μακεδονίας και Θράκης",
+      "en": "Anatolikis Makedonias kai Thrakis",
+      "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+    },
+    "code": {
+      "id": "GR0101",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR01",
+      "level": 1,
+      "name": {
+        "local": "Μακεδονίας Θράκης",
+        "en": "Makedonias Thrakis",
+        "slug": "makedonias-thrakis-gr01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": null,
+      "lon": null
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0102",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Κεντρικής Μακεδονίας",
+      "en": "Kentrikis Makedonias",
+      "slug": "kentrikis-makedonias-gr0102"
+    },
+    "code": {
+      "id": "GR0102",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR01",
+      "level": 1,
+      "name": {
+        "local": "Μακεδονίας Θράκης",
+        "en": "Makedonias Thrakis",
+        "slug": "makedonias-thrakis-gr01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR01",
+        "level": 1,
+        "name": {
+          "local": "Μακεδονίας Θράκης",
+          "en": "Makedonias Thrakis",
+          "slug": "makedonias-thrakis-gr01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.6",
+      "lon": "23.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0203",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Δυτικής Μακεδονίας",
+      "en": "Dytikis Makedonias",
+      "slug": "dytikis-makedonias-gr0203"
+    },
+    "code": {
+      "id": "GR0203",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR02",
+      "level": 1,
+      "name": {
+        "local": "Ηπείρου Δυτικής Μακεδονίας",
+        "en": "Ipeiroy Dytikis Makedonias",
+        "slug": "ipeiroy-dytikis-makedonias-gr02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.346",
+      "lon": "21.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0204",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Ηπείρου",
+      "en": "Ipeiroy",
+      "slug": "ipeiroy-gr0204"
+    },
+    "code": {
+      "id": "GR0204",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR02",
+      "level": 1,
+      "name": {
+        "local": "Ηπείρου Δυτικής Μακεδονίας",
+        "en": "Ipeiroy Dytikis Makedonias",
+        "slug": "ipeiroy-dytikis-makedonias-gr02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR02",
+        "level": 1,
+        "name": {
+          "local": "Ηπείρου Δυτικής Μακεδονίας",
+          "en": "Ipeiroy Dytikis Makedonias",
+          "slug": "ipeiroy-dytikis-makedonias-gr02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.524",
+      "lon": "20.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0305",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Θεσσαλίας",
+      "en": "Thessalias",
+      "slug": "thessalias-gr0305"
+    },
+    "code": {
+      "id": "GR0305",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR03",
+      "level": 1,
+      "name": {
+        "local": "Θεσσαλίας Στερεάς Ελλάδας",
+        "en": "Thessalias Stereas Elladas",
+        "slug": "thessalias-stereas-elladas-gr03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.455",
+      "lon": "22.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0308",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Στερεάς Ελλάδας",
+      "en": "Stereas Elladas",
+      "slug": "stereas-elladas-gr0308"
+    },
+    "code": {
+      "id": "GR0308",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR03",
+      "level": 1,
+      "name": {
+        "local": "Θεσσαλίας Στερεάς Ελλάδας",
+        "en": "Thessalias Stereas Elladas",
+        "slug": "thessalias-stereas-elladas-gr03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.666",
+      "lon": "22.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Ιονίων Νήσων",
+      "en": "Ionion Nison",
+      "slug": "ionion-nison-gr0406"
+    },
+    "code": {
+      "id": "GR0406",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR04",
+      "level": 1,
+      "name": {
+        "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+        "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+        "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.251",
+      "lon": "20.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0407",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Δυτικής Ελλάδας",
+      "en": "Dytikis Elladas",
+      "slug": "dytikis-elladas-gr0407"
+    },
+    "code": {
+      "id": "GR0407",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR04",
+      "level": 1,
+      "name": {
+        "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+        "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+        "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.674",
+      "lon": "21.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Πελοποννήσου",
+      "en": "Peloponnisoy",
+      "slug": "peloponnisoy-gr0410"
+    },
+    "code": {
+      "id": "GR0410",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR04",
+      "level": 1,
+      "name": {
+        "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+        "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+        "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.195",
+      "lon": "22.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0509",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Αττικής",
+      "en": "Attikis",
+      "slug": "attikis-gr0509"
+    },
+    "code": {
+      "id": "GR0509",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR05",
+      "level": 1,
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR05",
+        "level": 1,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.022",
+      "lon": "23.663"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Βορείου Αιγαίου",
+      "en": "Voreioy Aigaioy",
+      "slug": "voreioy-aigaioy-gr0611"
+    },
+    "code": {
+      "id": "GR0611",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR06",
+      "level": 1,
+      "name": {
+        "local": "Αιγαίου",
+        "en": "Aigaioy",
+        "slug": "aigaioy-gr06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.173",
+      "lon": "26.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0612",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Νοτίου Αιγαίου",
+      "en": "Notioy Aigaioy",
+      "slug": "notioy-aigaioy-gr0612"
+    },
+    "code": {
+      "id": "GR0612",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR06",
+      "level": 1,
+      "name": {
+        "local": "Αιγαίου",
+        "en": "Aigaioy",
+        "slug": "aigaioy-gr06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.178",
+      "lon": "27.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Κρήτης",
+      "en": "Kritis",
+      "slug": "kritis-gr0713"
+    },
+    "code": {
+      "id": "GR0713",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR07",
+      "level": 1,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.267",
+      "lon": "24.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0900",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Άγιον Όρος",
+      "en": "Agion Oros",
+      "slug": "agion-oros-gr0900"
+    },
+    "code": {
+      "id": "GR0900",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR09",
+      "level": 1,
+      "name": {
+        "local": "Άγιον Όρος",
+        "en": "Agion Oros",
+        "slug": "agion-oros-gr09"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR09",
+        "level": 1,
+        "name": {
+          "local": "Άγιον Όρος",
+          "en": "Agion Oros",
+          "slug": "agion-oros-gr09"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "40.286",
+      "lon": "24.178"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

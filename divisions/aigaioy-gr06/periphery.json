@@ -1,0 +1,92 @@
+[
+  {
+    "id": "GR0612",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Νοτίου Αιγαίου",
+      "en": "Notioy Aigaioy",
+      "slug": "notioy-aigaioy-gr0612"
+    },
+    "code": {
+      "id": "GR0612",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR06",
+      "level": 1,
+      "name": {
+        "local": "Αιγαίου",
+        "en": "Aigaioy",
+        "slug": "aigaioy-gr06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.178",
+      "lon": "27.974"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Βορείου Αιγαίου",
+      "en": "Voreioy Aigaioy",
+      "slug": "voreioy-aigaioy-gr0611"
+    },
+    "code": {
+      "id": "GR0611",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR06",
+      "level": 1,
+      "name": {
+        "local": "Αιγαίου",
+        "en": "Aigaioy",
+        "slug": "aigaioy-gr06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.173",
+      "lon": "26.246"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

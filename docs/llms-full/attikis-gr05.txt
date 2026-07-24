@@ -1,0 +1,14 @@
+# Attikis — Greece Administrative Divisions
+
+> 1 peripherys
+> Code: GR05
+> Coordinates: 38.022, 23.663
+> Last updated: 2026-07-24. License: CC-BY-4.0.
+
+## Peripherys
+
+### Αττικής (Attikis)
+
+Code: GR0509, Coordinates: 38.022, 23.663
+
+

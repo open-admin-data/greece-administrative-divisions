@@ -1,0 +1,19 @@
+# Ipeiroy Dytikis Makedonias — Greece Administrative Divisions
+
+> 2 peripherys
+> Code: GR02
+> Coordinates: 39.935, 21.13
+> Last updated: 2026-07-24. License: CC-BY-4.0.
+
+## Peripherys
+
+### Δυτικής Μακεδονίας (Dytikis Makedonias)
+
+Code: GR0203, Coordinates: 40.346, 21.495
+
+
+### Ηπείρου (Ipeiroy)
+
+Code: GR0204, Coordinates: 39.524, 20.764
+
+

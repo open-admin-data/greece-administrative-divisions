@@ -1,0 +1,66 @@
+# Greece Administrative Divisions
+
+> Open dataset of Greece's administrative hierarchy:
+> 8 decentralized administrations, 14 peripherys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total decentralized administrations: 8
+- Total peripherys: 14
+- Coordinates: included (all levels)
+- Last updated: 2026-07-24
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All decentralized administrations (JSON)](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/data/all-administration.json)
+- [All peripherys (JSON)](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/data/all-periphery.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/data/schema.json)
+
+## Browse by Decentralized Administration
+
+- [Makedonias Thrakis](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/makedonias-thrakis-gr01/) — 2 peripherys
+- [Ipeiroy Dytikis Makedonias](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/ipeiroy-dytikis-makedonias-gr02/) — 2 peripherys
+- [Thessalias Stereas Elladas](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/thessalias-stereas-elladas-gr03/) — 2 peripherys
+- [Peloponnisoy Dytikis Elladas kai Ionioy Nison](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/) — 3 peripherys
+- [Attikis](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/attikis-gr05/) — 1 peripherys
+- [Aigaioy](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/aigaioy-gr06/) — 2 peripherys
+- [Kritis](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/kritis-gr07/) — 1 peripherys
+- [Agion Oros](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/agion-oros-gr09/) — 1 peripherys
+
+## Per-Decentralized Administration Full Data
+
+- [Makedonias Thrakis](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/docs/llms-full/makedonias-thrakis-gr01.txt)
+- [Ipeiroy Dytikis Makedonias](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/docs/llms-full/ipeiroy-dytikis-makedonias-gr02.txt)
+- [Thessalias Stereas Elladas](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/docs/llms-full/thessalias-stereas-elladas-gr03.txt)
+- [Peloponnisoy Dytikis Elladas kai Ionioy Nison](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/docs/llms-full/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04.txt)
+- [Attikis](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/docs/llms-full/attikis-gr05.txt)
+- [Aigaioy](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/docs/llms-full/aigaioy-gr06.txt)
+- [Kritis](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/docs/llms-full/kritis-gr07.txt)
+- [Agion Oros](https://raw.githubusercontent.com/open-admin-data/greece-administrative-divisions/main/docs/llms-full/agion-oros-gr09.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (decentralized administration), 2 (periphery)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Greece Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/greece-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

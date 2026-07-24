@@ -1,0 +1,45 @@
+{
+  "id": "GR0509",
+  "level": 2,
+  "level_name": {
+    "local": "Περιφέρεια",
+    "en": "Periphery"
+  },
+  "name": {
+    "local": "Αττικής",
+    "en": "Attikis",
+    "slug": "attikis-gr0509"
+  },
+  "code": {
+    "id": "GR0509",
+    "iso": null
+  },
+  "parent": {
+    "id": "GR05",
+    "level": 1,
+    "name": {
+      "local": "Αττικής",
+      "en": "Attikis",
+      "slug": "attikis-gr05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GR05",
+      "level": 1,
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "38.022",
+    "lon": "23.663"
+  },
+  "metadata": {},
+  "source": {}
+}

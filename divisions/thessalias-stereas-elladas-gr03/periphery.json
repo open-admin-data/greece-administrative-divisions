@@ -1,0 +1,92 @@
+[
+  {
+    "id": "GR0308",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Στερεάς Ελλάδας",
+      "en": "Stereas Elladas",
+      "slug": "stereas-elladas-gr0308"
+    },
+    "code": {
+      "id": "GR0308",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR03",
+      "level": 1,
+      "name": {
+        "local": "Θεσσαλίας Στερεάς Ελλάδας",
+        "en": "Thessalias Stereas Elladas",
+        "slug": "thessalias-stereas-elladas-gr03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.666",
+      "lon": "22.523"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0305",
+    "level": 2,
+    "level_name": {
+      "local": "Περιφέρεια",
+      "en": "Periphery"
+    },
+    "name": {
+      "local": "Θεσσαλίας",
+      "en": "Thessalias",
+      "slug": "thessalias-gr0305"
+    },
+    "code": {
+      "id": "GR0305",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR03",
+      "level": 1,
+      "name": {
+        "local": "Θεσσαλίας Στερεάς Ελλάδας",
+        "en": "Thessalias Stereas Elladas",
+        "slug": "thessalias-stereas-elladas-gr03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR03",
+        "level": 1,
+        "name": {
+          "local": "Θεσσαλίας Στερεάς Ελλάδας",
+          "en": "Thessalias Stereas Elladas",
+          "slug": "thessalias-stereas-elladas-gr03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.455",
+      "lon": "22.268"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

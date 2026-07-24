@@ -1,0 +1,45 @@
+{
+  "id": "GR0410",
+  "level": 2,
+  "level_name": {
+    "local": "Περιφέρεια",
+    "en": "Periphery"
+  },
+  "name": {
+    "local": "Πελοποννήσου",
+    "en": "Peloponnisoy",
+    "slug": "peloponnisoy-gr0410"
+  },
+  "code": {
+    "id": "GR0410",
+    "iso": null
+  },
+  "parent": {
+    "id": "GR04",
+    "level": 1,
+    "name": {
+      "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+      "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+      "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GR04",
+      "level": 1,
+      "name": {
+        "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+        "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+        "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "37.195",
+    "lon": "22.602"
+  },
+  "metadata": {},
+  "source": {}
+}

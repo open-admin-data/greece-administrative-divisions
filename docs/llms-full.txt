@@ -1,0 +1,27 @@
+# Greece Administrative Divisions — Full Reference
+
+> Last updated: 2026-07-24. License: CC-BY-4.0.
+
+## Per-Decentralized Administration Data Files
+
+- [Makedonias Thrakis](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/makedonias-thrakis-gr01.txt) — 2 peripherys
+- [Ipeiroy Dytikis Makedonias](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/ipeiroy-dytikis-makedonias-gr02.txt) — 2 peripherys
+- [Thessalias Stereas Elladas](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/thessalias-stereas-elladas-gr03.txt) — 2 peripherys
+- [Peloponnisoy Dytikis Elladas kai Ionioy Nison](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04.txt) — 3 peripherys
+- [Attikis](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/attikis-gr05.txt) — 1 peripherys
+- [Aigaioy](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/aigaioy-gr06.txt) — 2 peripherys
+- [Kritis](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/kritis-gr07.txt) — 1 peripherys
+- [Agion Oros](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/agion-oros-gr09.txt) — 1 peripherys
+
+## Summary
+
+| Decentralized Administration | Peripherys | 
+|---|---|
+| Makedonias Thrakis | 2 | 
+| Ipeiroy Dytikis Makedonias | 2 | 
+| Thessalias Stereas Elladas | 2 | 
+| Peloponnisoy Dytikis Elladas kai Ionioy Nison | 3 | 
+| Attikis | 1 | 
+| Aigaioy | 2 | 
+| Kritis | 1 | 
+| Agion Oros | 1 | 

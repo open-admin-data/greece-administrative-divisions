@@ -1,0 +1,269 @@
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/gr/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/greece-administrative-divisions",
+  "data": [
+    {
+      "id": "GR01",
+      "level": 1,
+      "level_name": {
+        "local": "Αποκεντρωμένη Διοίκηση",
+        "en": "Decentralized Administration"
+      },
+      "name": {
+        "local": "Μακεδονίας Θράκης",
+        "en": "Makedonias Thrakis",
+        "slug": "makedonias-thrakis-gr01"
+      },
+      "code": {
+        "id": "GR01",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "periphery": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "40.6",
+        "lon": "23.036"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gr/administrations/makedonias-thrakis-gr01/",
+        "api": "https://openadmindata.org/api/gr/"
+      }
+    },
+    {
+      "id": "GR02",
+      "level": 1,
+      "level_name": {
+        "local": "Αποκεντρωμένη Διοίκηση",
+        "en": "Decentralized Administration"
+      },
+      "name": {
+        "local": "Ηπείρου Δυτικής Μακεδονίας",
+        "en": "Ipeiroy Dytikis Makedonias",
+        "slug": "ipeiroy-dytikis-makedonias-gr02"
+      },
+      "code": {
+        "id": "GR02",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "periphery": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "39.935",
+        "lon": "21.13"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gr/administrations/ipeiroy-dytikis-makedonias-gr02/",
+        "api": "https://openadmindata.org/api/gr/"
+      }
+    },
+    {
+      "id": "GR03",
+      "level": 1,
+      "level_name": {
+        "local": "Αποκεντρωμένη Διοίκηση",
+        "en": "Decentralized Administration"
+      },
+      "name": {
+        "local": "Θεσσαλίας Στερεάς Ελλάδας",
+        "en": "Thessalias Stereas Elladas",
+        "slug": "thessalias-stereas-elladas-gr03"
+      },
+      "code": {
+        "id": "GR03",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "periphery": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "39.06",
+        "lon": "22.395"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gr/administrations/thessalias-stereas-elladas-gr03/",
+        "api": "https://openadmindata.org/api/gr/"
+      }
+    },
+    {
+      "id": "GR04",
+      "level": 1,
+      "level_name": {
+        "local": "Αποκεντρωμένη Διοίκηση",
+        "en": "Decentralized Administration"
+      },
+      "name": {
+        "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+        "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+        "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+      },
+      "code": {
+        "id": "GR04",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "periphery": 3
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "38.04",
+        "lon": "21.49"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gr/administrations/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/",
+        "api": "https://openadmindata.org/api/gr/"
+      }
+    },
+    {
+      "id": "GR05",
+      "level": 1,
+      "level_name": {
+        "local": "Αποκεντρωμένη Διοίκηση",
+        "en": "Decentralized Administration"
+      },
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr05"
+      },
+      "code": {
+        "id": "GR05",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "periphery": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "38.022",
+        "lon": "23.663"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gr/administrations/attikis-gr05/",
+        "api": "https://openadmindata.org/api/gr/"
+      }
+    },
+    {
+      "id": "GR06",
+      "level": 1,
+      "level_name": {
+        "local": "Αποκεντρωμένη Διοίκηση",
+        "en": "Decentralized Administration"
+      },
+      "name": {
+        "local": "Αιγαίου",
+        "en": "Aigaioy",
+        "slug": "aigaioy-gr06"
+      },
+      "code": {
+        "id": "GR06",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "periphery": 2
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "37.675",
+        "lon": "27.11"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gr/administrations/aigaioy-gr06/",
+        "api": "https://openadmindata.org/api/gr/"
+      }
+    },
+    {
+      "id": "GR07",
+      "level": 1,
+      "level_name": {
+        "local": "Αποκεντρωμένη Διοίκηση",
+        "en": "Decentralized Administration"
+      },
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr07"
+      },
+      "code": {
+        "id": "GR07",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "periphery": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "35.267",
+        "lon": "24.905"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gr/administrations/kritis-gr07/",
+        "api": "https://openadmindata.org/api/gr/"
+      }
+    },
+    {
+      "id": "GR09",
+      "level": 1,
+      "level_name": {
+        "local": "Αποκεντρωμένη Διοίκηση",
+        "en": "Decentralized Administration"
+      },
+      "name": {
+        "local": "Άγιον Όρος",
+        "en": "Agion Oros",
+        "slug": "agion-oros-gr09"
+      },
+      "code": {
+        "id": "GR09",
+        "iso": null
+      },
+      "parent": null,
+      "ancestors": [],
+      "children_count": {
+        "periphery": 1
+      },
+      "zip_codes": [],
+      "geo": {
+        "lat": "40.286",
+        "lon": "24.178"
+      },
+      "metadata": {},
+      "source": {
+        "name": "Open Admin Data",
+        "url": "https://openadmindata.org/gr/administrations/agion-oros-gr09/",
+        "api": "https://openadmindata.org/api/gr/"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# Thessalias Stereas Elladas — Greece Administrative Divisions
+
+> 2 peripherys
+> Code: GR03
+> Coordinates: 39.06, 22.395
+> Last updated: 2026-07-24. License: CC-BY-4.0.
+
+## Peripherys
+
+### Στερεάς Ελλάδας (Stereas Elladas)
+
+Code: GR0308, Coordinates: 38.666, 22.523
+
+
+### Θεσσαλίας (Thessalias)
+
+Code: GR0305, Coordinates: 39.455, 22.268
+
+

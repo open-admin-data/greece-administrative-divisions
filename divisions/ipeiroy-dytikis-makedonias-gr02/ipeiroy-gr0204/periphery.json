@@ -1,0 +1,45 @@
+{
+  "id": "GR0204",
+  "level": 2,
+  "level_name": {
+    "local": "Περιφέρεια",
+    "en": "Periphery"
+  },
+  "name": {
+    "local": "Ηπείρου",
+    "en": "Ipeiroy",
+    "slug": "ipeiroy-gr0204"
+  },
+  "code": {
+    "id": "GR0204",
+    "iso": null
+  },
+  "parent": {
+    "id": "GR02",
+    "level": 1,
+    "name": {
+      "local": "Ηπείρου Δυτικής Μακεδονίας",
+      "en": "Ipeiroy Dytikis Makedonias",
+      "slug": "ipeiroy-dytikis-makedonias-gr02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GR02",
+      "level": 1,
+      "name": {
+        "local": "Ηπείρου Δυτικής Μακεδονίας",
+        "en": "Ipeiroy Dytikis Makedonias",
+        "slug": "ipeiroy-dytikis-makedonias-gr02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.524",
+    "lon": "20.764"
+  },
+  "metadata": {},
+  "source": {}
+}

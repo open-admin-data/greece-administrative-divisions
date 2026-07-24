@@ -1,0 +1,33 @@
+{
+  "id": "GR02",
+  "level": 1,
+  "level_name": {
+    "local": "Αποκεντρωμένη Διοίκηση",
+    "en": "Decentralized Administration"
+  },
+  "name": {
+    "local": "Ηπείρου Δυτικής Μακεδονίας",
+    "en": "Ipeiroy Dytikis Makedonias",
+    "slug": "ipeiroy-dytikis-makedonias-gr02"
+  },
+  "code": {
+    "id": "GR02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "periphery": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.935",
+    "lon": "21.13"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gr/administrations/ipeiroy-dytikis-makedonias-gr02/",
+    "api": "https://openadmindata.org/api/gr/"
+  }
+}

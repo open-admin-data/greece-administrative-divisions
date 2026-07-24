@@ -1,0 +1,33 @@
+{
+  "id": "GR05",
+  "level": 1,
+  "level_name": {
+    "local": "Αποκεντρωμένη Διοίκηση",
+    "en": "Decentralized Administration"
+  },
+  "name": {
+    "local": "Αττικής",
+    "en": "Attikis",
+    "slug": "attikis-gr05"
+  },
+  "code": {
+    "id": "GR05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "periphery": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "38.022",
+    "lon": "23.663"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gr/administrations/attikis-gr05/",
+    "api": "https://openadmindata.org/api/gr/"
+  }
+}

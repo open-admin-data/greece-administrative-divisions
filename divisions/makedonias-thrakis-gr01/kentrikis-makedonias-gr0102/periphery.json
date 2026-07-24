@@ -1,0 +1,45 @@
+{
+  "id": "GR0102",
+  "level": 2,
+  "level_name": {
+    "local": "Περιφέρεια",
+    "en": "Periphery"
+  },
+  "name": {
+    "local": "Κεντρικής Μακεδονίας",
+    "en": "Kentrikis Makedonias",
+    "slug": "kentrikis-makedonias-gr0102"
+  },
+  "code": {
+    "id": "GR0102",
+    "iso": null
+  },
+  "parent": {
+    "id": "GR01",
+    "level": 1,
+    "name": {
+      "local": "Μακεδονίας Θράκης",
+      "en": "Makedonias Thrakis",
+      "slug": "makedonias-thrakis-gr01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GR01",
+      "level": 1,
+      "name": {
+        "local": "Μακεδονίας Θράκης",
+        "en": "Makedonias Thrakis",
+        "slug": "makedonias-thrakis-gr01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "40.6",
+    "lon": "23.036"
+  },
+  "metadata": {},
+  "source": {}
+}

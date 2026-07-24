@@ -1,0 +1,45 @@
+{
+  "id": "GR0612",
+  "level": 2,
+  "level_name": {
+    "local": "Περιφέρεια",
+    "en": "Periphery"
+  },
+  "name": {
+    "local": "Νοτίου Αιγαίου",
+    "en": "Notioy Aigaioy",
+    "slug": "notioy-aigaioy-gr0612"
+  },
+  "code": {
+    "id": "GR0612",
+    "iso": null
+  },
+  "parent": {
+    "id": "GR06",
+    "level": 1,
+    "name": {
+      "local": "Αιγαίου",
+      "en": "Aigaioy",
+      "slug": "aigaioy-gr06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GR06",
+      "level": 1,
+      "name": {
+        "local": "Αιγαίου",
+        "en": "Aigaioy",
+        "slug": "aigaioy-gr06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "36.178",
+    "lon": "27.974"
+  },
+  "metadata": {},
+  "source": {}
+}

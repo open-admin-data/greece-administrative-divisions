@@ -1,0 +1,19 @@
+# Aigaioy — Greece Administrative Divisions
+
+> 2 peripherys
+> Code: GR06
+> Coordinates: 37.675, 27.11
+> Last updated: 2026-07-24. License: CC-BY-4.0.
+
+## Peripherys
+
+### Νοτίου Αιγαίου (Notioy Aigaioy)
+
+Code: GR0612, Coordinates: 36.178, 27.974
+
+
+### Βορείου Αιγαίου (Voreioy Aigaioy)
+
+Code: GR0611, Coordinates: 39.173, 26.246
+
+

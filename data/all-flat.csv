@@ -1,0 +1,10 @@
+# Data from Open Admin Data (https://openadmindata.org/gr/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/greece-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.administration,children_count.periphery,zip_codes,geo.lat,geo.lon,source_url
+GR01,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Μακεδονίας Θράκης,Makedonias Thrakis,makedonias-thrakis-gr01,GR01,,,,,,2,,40.6,23.036,https://openadmindata.org/gr/administrations/makedonias-thrakis-gr01/
+GR02,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Ηπείρου Δυτικής Μακεδονίας,Ipeiroy Dytikis Makedonias,ipeiroy-dytikis-makedonias-gr02,GR02,,,,,,2,,39.935,21.13,https://openadmindata.org/gr/administrations/ipeiroy-dytikis-makedonias-gr02/
+GR03,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Θεσσαλίας Στερεάς Ελλάδας,Thessalias Stereas Elladas,thessalias-stereas-elladas-gr03,GR03,,,,,,2,,39.06,22.395,https://openadmindata.org/gr/administrations/thessalias-stereas-elladas-gr03/
+GR04,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Πελοποννήσου Δυτικής Ελλάδας και Ιονίου,Peloponnisoy Dytikis Elladas kai Ionioy Nison,peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04,GR04,,,,,,3,,38.04,21.49,https://openadmindata.org/gr/administrations/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/
+GR05,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Αττικής,Attikis,attikis-gr05,GR05,,,,,,1,,38.022,23.663,https://openadmindata.org/gr/administrations/attikis-gr05/
+GR06,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Αιγαίου,Aigaioy,aigaioy-gr06,GR06,,,,,,2,,37.675,27.11,https://openadmindata.org/gr/administrations/aigaioy-gr06/
+GR07,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Κρήτης,Kritis,kritis-gr07,GR07,,,,,,1,,35.267,24.905,https://openadmindata.org/gr/administrations/kritis-gr07/
+GR09,1,Αποκεντρωμένη Διοίκηση,Decentralized Administration,Άγιον Όρος,Agion Oros,agion-oros-gr09,GR09,,,,,,1,,40.286,24.178,https://openadmindata.org/gr/administrations/agion-oros-gr09/

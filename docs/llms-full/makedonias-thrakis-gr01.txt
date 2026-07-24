@@ -1,0 +1,19 @@
+# Makedonias Thrakis — Greece Administrative Divisions
+
+> 2 peripherys
+> Code: GR01
+> Coordinates: 40.6, 23.036
+> Last updated: 2026-07-24. License: CC-BY-4.0.
+
+## Peripherys
+
+### Ανατολικής Μακεδονίας και Θράκης (Anatolikis Makedonias kai Thrakis)
+
+Code: GR0101
+
+
+### Κεντρικής Μακεδονίας (Kentrikis Makedonias)
+
+Code: GR0102, Coordinates: 40.6, 23.036
+
+

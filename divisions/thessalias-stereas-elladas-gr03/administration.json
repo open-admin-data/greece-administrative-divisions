@@ -1,0 +1,33 @@
+{
+  "id": "GR03",
+  "level": 1,
+  "level_name": {
+    "local": "Αποκεντρωμένη Διοίκηση",
+    "en": "Decentralized Administration"
+  },
+  "name": {
+    "local": "Θεσσαλίας Στερεάς Ελλάδας",
+    "en": "Thessalias Stereas Elladas",
+    "slug": "thessalias-stereas-elladas-gr03"
+  },
+  "code": {
+    "id": "GR03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "periphery": 2
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "39.06",
+    "lon": "22.395"
+  },
+  "metadata": {},
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/gr/administrations/thessalias-stereas-elladas-gr03/",
+    "api": "https://openadmindata.org/api/gr/"
+  }
+}

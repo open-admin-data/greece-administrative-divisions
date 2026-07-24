@@ -1,0 +1,45 @@
+{
+  "id": "GR0406",
+  "level": 2,
+  "level_name": {
+    "local": "Περιφέρεια",
+    "en": "Periphery"
+  },
+  "name": {
+    "local": "Ιονίων Νήσων",
+    "en": "Ionion Nison",
+    "slug": "ionion-nison-gr0406"
+  },
+  "code": {
+    "id": "GR0406",
+    "iso": null
+  },
+  "parent": {
+    "id": "GR04",
+    "level": 1,
+    "name": {
+      "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+      "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+      "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GR04",
+      "level": 1,
+      "name": {
+        "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+        "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+        "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "38.251",
+    "lon": "20.546"
+  },
+  "metadata": {},
+  "source": {}
+}

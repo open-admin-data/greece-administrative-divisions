@@ -1,0 +1,45 @@
+{
+  "id": "GR0101",
+  "level": 2,
+  "level_name": {
+    "local": "Περιφέρεια",
+    "en": "Periphery"
+  },
+  "name": {
+    "local": "Ανατολικής Μακεδονίας και Θράκης",
+    "en": "Anatolikis Makedonias kai Thrakis",
+    "slug": "anatolikis-makedonias-kai-thrakis-gr0101"
+  },
+  "code": {
+    "id": "GR0101",
+    "iso": null
+  },
+  "parent": {
+    "id": "GR01",
+    "level": 1,
+    "name": {
+      "local": "Μακεδονίας Θράκης",
+      "en": "Makedonias Thrakis",
+      "slug": "makedonias-thrakis-gr01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "GR01",
+      "level": 1,
+      "name": {
+        "local": "Μακεδονίας Θράκης",
+        "en": "Makedonias Thrakis",
+        "slug": "makedonias-thrakis-gr01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": null,
+    "lon": null
+  },
+  "metadata": {},
+  "source": {}
+}
