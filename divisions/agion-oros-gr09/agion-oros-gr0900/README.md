@@ -8,7 +8,7 @@
 
 | Item | Details |
 |------|---------|
-| Municipalitys | 1 |
+| Municipalitys | 2 |
 | Code | GR0900 |
 | Coordinates | 40.286, 24.178 |
 | Parent | Agion Oros |
@@ -18,6 +18,7 @@
 | # | Name | Coordinates | Code |
 |---|------|-------------|------|
 | 1 | Agion Oros | 40.238, 24.238 | GR0900M001 |
+| 2 | Alonnisos | 39.246, 23.998 | GR0900M002 |
 
 ## Data Files
 

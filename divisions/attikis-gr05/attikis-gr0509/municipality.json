@@ -378,6 +378,60 @@
     "source": {}
   },
   {
+    "id": "GR0509M062",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Antiparos",
+      "en": "Antiparos",
+      "slug": "antiparos-gr0509m062"
+    },
+    "code": {
+      "id": "GR0509M062",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0509",
+      "level": 2,
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR05",
+        "level": 1,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr05"
+        }
+      },
+      {
+        "id": "GR0509",
+        "level": 2,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.033",
+      "lon": "25.083"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0509M048",
     "level": 3,
     "level_name": {
@@ -2214,6 +2268,60 @@
     "source": {}
   },
   {
+    "id": "GR0509M064",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Milos",
+      "en": "Milos",
+      "slug": "milos-gr0509m064"
+    },
+    "code": {
+      "id": "GR0509M064",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0509",
+      "level": 2,
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR05",
+        "level": 1,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr05"
+        }
+      },
+      {
+        "id": "GR0509",
+        "level": 2,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.709",
+      "lon": "24.425"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0509M056",
     "level": 3,
     "level_name": {
@@ -2754,6 +2862,60 @@
     "source": {}
   },
   {
+    "id": "GR0509M061",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Poros",
+      "en": "Poros",
+      "slug": "poros-gr0509m061"
+    },
+    "code": {
+      "id": "GR0509M061",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0509",
+      "level": 2,
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR05",
+        "level": 1,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr05"
+        }
+      },
+      {
+        "id": "GR0509",
+        "level": 2,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.484",
+      "lon": "23.477"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0509M029",
     "level": 3,
     "level_name": {
@@ -2803,6 +2965,60 @@
     "geo": {
       "lat": "38.02",
       "lon": "23.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0509M060",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Salamis",
+      "en": "Salamis",
+      "slug": "salamis-gr0509m060"
+    },
+    "code": {
+      "id": "GR0509M060",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0509",
+      "level": 2,
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR05",
+        "level": 1,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr05"
+        }
+      },
+      {
+        "id": "GR0509",
+        "level": 2,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.938",
+      "lon": "23.48"
     },
     "metadata": {},
     "source": {}
@@ -2911,6 +3127,60 @@
     "geo": {
       "lat": "37.968",
       "lon": "23.96"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0509M063",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Troizinia",
+      "en": "Troizinia",
+      "slug": "troizinia-gr0509m063"
+    },
+    "code": {
+      "id": "GR0509M063",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0509",
+      "level": 2,
+      "name": {
+        "local": "Αττικής",
+        "en": "Attikis",
+        "slug": "attikis-gr0509"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR05",
+        "level": 1,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr05"
+        }
+      },
+      {
+        "id": "GR0509",
+        "level": 2,
+        "name": {
+          "local": "Αττικής",
+          "en": "Attikis",
+          "slug": "attikis-gr0509"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.533",
+      "lon": "23.331"
     },
     "metadata": {},
     "source": {}

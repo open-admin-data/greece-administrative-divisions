@@ -1,14 +1,14 @@
 # Greece Administrative Divisions
 
 > Open dataset of Greece's administrative hierarchy:
-> 8 decentralized administrations, 14 peripherys, 376 municipalitys.
+> 8 decentralized administrations, 14 peripherys, 398 municipalitys.
 > CC-BY-4.0 licensed.
 
 ## Quick Reference
 
 - Total decentralized administrations: 8
 - Total peripherys: 14
-- Total municipalitys: 376
+- Total municipalitys: 398
 - Coordinates: included (all levels)
 - Last updated: 2026-07-24
 - License: CC-BY-4.0
@@ -27,11 +27,11 @@
 - [Makedonias Thrakis](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/makedonias-thrakis-gr01/) — 2 peripherys, 75 municipalitys
 - [Ipeiroy Dytikis Makedonias](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/ipeiroy-dytikis-makedonias-gr02/) — 2 peripherys, 33 municipalitys
 - [Thessalias Stereas Elladas](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/thessalias-stereas-elladas-gr03/) — 2 peripherys, 67 municipalitys
-- [Peloponnisoy Dytikis Elladas kai Ionioy Nison](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/) — 3 peripherys, 60 municipalitys
-- [Attikis](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/attikis-gr05/) — 1 peripherys, 59 municipalitys
-- [Aigaioy](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/aigaioy-gr06/) — 2 peripherys, 57 municipalitys
-- [Kritis](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/kritis-gr07/) — 1 peripherys, 24 municipalitys
-- [Agion Oros](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/agion-oros-gr09/) — 1 peripherys, 1 municipalitys
+- [Peloponnisoy Dytikis Elladas kai Ionioy Nison](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/) — 3 peripherys, 64 municipalitys
+- [Attikis](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/attikis-gr05/) — 1 peripherys, 64 municipalitys
+- [Aigaioy](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/aigaioy-gr06/) — 2 peripherys, 67 municipalitys
+- [Kritis](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/kritis-gr07/) — 1 peripherys, 26 municipalitys
+- [Agion Oros](https://github.com/open-admin-data/greece-administrative-divisions/tree/main/divisions/agion-oros-gr09/) — 1 peripherys, 2 municipalitys
 
 ## Per-Decentralized Administration Full Data
 

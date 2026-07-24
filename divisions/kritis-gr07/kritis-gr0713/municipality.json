@@ -540,6 +540,60 @@
     "source": {}
   },
   {
+    "id": "GR0713M025",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Folegandros",
+      "en": "Folegandros",
+      "slug": "folegandros-gr0713m025"
+    },
+    "code": {
+      "id": "GR0713M025",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.633",
+      "lon": "24.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0713M002",
     "level": 3,
     "level_name": {
@@ -1129,6 +1183,60 @@
     "geo": {
       "lat": "35.315",
       "lon": "24.487"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0713M026",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Santorini",
+      "en": "Santorini",
+      "slug": "santorini-gr0713m026"
+    },
+    "code": {
+      "id": "GR0713M026",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0713",
+      "level": 2,
+      "name": {
+        "local": "Κρήτης",
+        "en": "Kritis",
+        "slug": "kritis-gr0713"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR07",
+        "level": 1,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr07"
+        }
+      },
+      {
+        "id": "GR0713",
+        "level": 2,
+        "name": {
+          "local": "Κρήτης",
+          "en": "Kritis",
+          "slug": "kritis-gr0713"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.4",
+      "lon": "25.421"
     },
     "metadata": {},
     "source": {}

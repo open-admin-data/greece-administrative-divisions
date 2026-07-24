@@ -121,7 +121,7 @@
     "ancestors": [],
     "children_count": {
       "periphery": 3,
-      "municipality": 60
+      "municipality": 64
     },
     "zip_codes": [],
     "geo": {
@@ -155,7 +155,7 @@
     "ancestors": [],
     "children_count": {
       "periphery": 1,
-      "municipality": 59
+      "municipality": 64
     },
     "zip_codes": [],
     "geo": {
@@ -189,7 +189,7 @@
     "ancestors": [],
     "children_count": {
       "periphery": 2,
-      "municipality": 57
+      "municipality": 67
     },
     "zip_codes": [],
     "geo": {
@@ -223,7 +223,7 @@
     "ancestors": [],
     "children_count": {
       "periphery": 1,
-      "municipality": 24
+      "municipality": 26
     },
     "zip_codes": [],
     "geo": {
@@ -257,7 +257,7 @@
     "ancestors": [],
     "children_count": {
       "periphery": 1,
-      "municipality": 1
+      "municipality": 2
     },
     "zip_codes": [],
     "geo": {

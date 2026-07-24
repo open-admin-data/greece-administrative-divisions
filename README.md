@@ -8,7 +8,7 @@
 |------|---------|
 | Decentralized Administration | 8 |
 | Periphery | 14 |
-| Municipality | 376 |
+| Municipality | 398 |
 | Coordinates | ✅ Included (all levels) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
@@ -23,11 +23,11 @@
 | 1 | Μακεδονίας Θράκης (Makedonias Thrakis) | 2 | 75 | [Browse](divisions/makedonias-thrakis-gr01/) |
 | 2 | Ηπείρου Δυτικής Μακεδονίας (Ipeiroy Dytikis Makedonias) | 2 | 33 | [Browse](divisions/ipeiroy-dytikis-makedonias-gr02/) |
 | 3 | Θεσσαλίας Στερεάς Ελλάδας (Thessalias Stereas Elladas) | 2 | 67 | [Browse](divisions/thessalias-stereas-elladas-gr03/) |
-| 4 | Πελοποννήσου Δυτικής Ελλάδας και Ιονίου (Peloponnisoy Dytikis Elladas kai Ionioy Nison) | 3 | 60 | [Browse](divisions/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/) |
-| 5 | Αττικής (Attikis) | 1 | 59 | [Browse](divisions/attikis-gr05/) |
-| 6 | Αιγαίου (Aigaioy) | 2 | 57 | [Browse](divisions/aigaioy-gr06/) |
-| 7 | Κρήτης (Kritis) | 1 | 24 | [Browse](divisions/kritis-gr07/) |
-| 8 | Άγιον Όρος (Agion Oros) | 1 | 1 | [Browse](divisions/agion-oros-gr09/) |
+| 4 | Πελοποννήσου Δυτικής Ελλάδας και Ιονίου (Peloponnisoy Dytikis Elladas kai Ionioy Nison) | 3 | 64 | [Browse](divisions/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04/) |
+| 5 | Αττικής (Attikis) | 1 | 64 | [Browse](divisions/attikis-gr05/) |
+| 6 | Αιγαίου (Aigaioy) | 2 | 67 | [Browse](divisions/aigaioy-gr06/) |
+| 7 | Κρήτης (Kritis) | 1 | 26 | [Browse](divisions/kritis-gr07/) |
+| 8 | Άγιον Όρος (Agion Oros) | 1 | 2 | [Browse](divisions/agion-oros-gr09/) |
 
 ## Data Files
 
@@ -35,7 +35,7 @@
 |------|--------|-------------|
 | [all-administration.json](data/all-administration.json) | JSON | All 8 decentralized administration records |
 | [all-periphery.json](data/all-periphery.json) | JSON | All 14 periphery records |
-| [all-municipality.json](data/all-municipality.json) | JSON | All 376 municipality records |
+| [all-municipality.json](data/all-municipality.json) | JSON | All 398 municipality records |
 | [all-flat.json](data/all-flat.json) | JSON | Levels 1-2 flat array |
 | [all-flat.ndjson](data/all-flat.ndjson) | NDJSON | Streaming format |
 | [all-flat.csv](data/all-flat.csv) | CSV | Spreadsheet format |

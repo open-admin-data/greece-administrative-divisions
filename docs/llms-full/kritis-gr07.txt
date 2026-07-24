@@ -1,6 +1,6 @@
 # Kritis — Greece Administrative Divisions
 
-> 1 peripherys, 24 municipalitys
+> 1 peripherys, 26 municipalitys
 > Code: GR07
 > Coordinates: 35.267, 24.905
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,7 +10,7 @@
 ### Κρήτης (Kritis)
 
 Code: GR0713, Coordinates: 35.267, 24.905
-Municipalitys: 24
+Municipalitys: 26
 
 #### Agios Nikolaos
 
@@ -51,6 +51,10 @@ Code: GR0713M016, Coordinates: 35.311, 25.371
 #### Faistos
 
 Code: GR0713M019, Coordinates: 35.058, 24.835
+
+#### Folegandros
+
+Code: GR0713M025, Coordinates: 36.633, 24.917
 
 #### Gavdos
 
@@ -95,6 +99,10 @@ Code: GR0713M021, Coordinates: 35.514, 23.907
 #### Rethymno
 
 Code: GR0713M006, Coordinates: 35.315, 24.487
+
+#### Santorini
+
+Code: GR0713M026, Coordinates: 36.4, 25.421
 
 #### Sfakia
 

@@ -1026,6 +1026,60 @@
     "source": {}
   },
   {
+    "id": "GR0410M031",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "North Kynouria",
+      "en": "North Kynouria",
+      "slug": "north-kynouria-gr0410m031"
+    },
+    "code": {
+      "id": "GR0410M031",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.414",
+      "lon": "22.762"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0410M012",
     "level": 3,
     "level_name": {
@@ -1291,6 +1345,60 @@
     "geo": {
       "lat": "37.113",
       "lon": "22.453"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0410M030",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Spetses",
+      "en": "Spetses",
+      "slug": "spetses-gr0410m030"
+    },
+    "code": {
+      "id": "GR0410M030",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0410",
+      "level": 2,
+      "name": {
+        "local": "Πελοποννήσου",
+        "en": "Peloponnisoy",
+        "slug": "peloponnisoy-gr0410"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0410",
+        "level": 2,
+        "name": {
+          "local": "Πελοποννήσου",
+          "en": "Peloponnisoy",
+          "slug": "peloponnisoy-gr0410"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.215",
+      "lon": "23.189"
     },
     "metadata": {},
     "source": {}

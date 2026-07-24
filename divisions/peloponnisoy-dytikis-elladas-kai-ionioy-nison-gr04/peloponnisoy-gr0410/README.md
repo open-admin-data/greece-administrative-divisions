@@ -8,7 +8,7 @@
 
 | Item | Details |
 |------|---------|
-| Municipalitys | 29 |
+| Municipalitys | 31 |
 | Code | GR0410 |
 | Coordinates | 37.195, 22.602 |
 | Parent | Peloponnisoy Dytikis Elladas kai Ionioy Nison |
@@ -36,16 +36,18 @@
 | 17 | Nemea | 37.829, 22.651 | GR0410M002 |
 | 18 | Nemea | 37.817, 22.667 | GR0410M027 |
 | 19 | North Kynouria | 37.356, 22.645 | GR0410M024 |
-| 20 | Oichalia | 37.256, 21.999 | GR0410M012 |
-| 21 | Pylos-Nestoras | 36.916, 21.779 | GR0410M013 |
-| 22 | Sikyona | 37.918, 22.466 | GR0410M005 |
-| 23 | South Kynouria | 37.142, 22.804 | GR0410M019 |
-| 24 | Sparti | 37.113, 22.453 | GR0410M015 |
-| 25 | Trifylia | 37.211, 21.71 | GR0410M014 |
-| 26 | Tripoli | 37.534, 22.345 | GR0410M021 |
-| 27 | Velo-Vocha | 37.915, 22.741 | GR0410M017 |
-| 28 | West Mani | 36.91, 22.283 | GR0410M029 |
-| 29 | Xylokastro-Evrostina | 38.038, 22.492 | GR0410M009 |
+| 20 | North Kynouria | 37.414, 22.762 | GR0410M031 |
+| 21 | Oichalia | 37.256, 21.999 | GR0410M012 |
+| 22 | Pylos-Nestoras | 36.916, 21.779 | GR0410M013 |
+| 23 | Sikyona | 37.918, 22.466 | GR0410M005 |
+| 24 | South Kynouria | 37.142, 22.804 | GR0410M019 |
+| 25 | Sparti | 37.113, 22.453 | GR0410M015 |
+| 26 | Spetses | 37.215, 23.189 | GR0410M030 |
+| 27 | Trifylia | 37.211, 21.71 | GR0410M014 |
+| 28 | Tripoli | 37.534, 22.345 | GR0410M021 |
+| 29 | Velo-Vocha | 37.915, 22.741 | GR0410M017 |
+| 30 | West Mani | 36.91, 22.283 | GR0410M029 |
+| 31 | Xylokastro-Evrostina | 38.038, 22.492 | GR0410M009 |
 
 ## Data Files
 

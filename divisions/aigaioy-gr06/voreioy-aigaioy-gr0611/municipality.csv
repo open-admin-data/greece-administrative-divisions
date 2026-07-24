@@ -1,7 +1,12 @@
 id,name.local,name.en,name.slug,code.id,geo.lat,geo.lon
 GR0611M005,Agios Efstratios,Agios Efstratios,agios-efstratios-gr0611m005,GR0611M005,39.518,25.007
 GR0611M002,Chios,Chios,chios-gr0611m002,GR0611M002,38.402,26.016
+GR0611M010,Fournoi Korseon,Fournoi Korseon,fournoi-korseon-gr0611m010,GR0611M010,37.59,26.492
+GR0611M011,Fournoi Korseon,Fournoi Korseon,fournoi-korseon-gr0611m011,GR0611M011,37.578,26.48
 GR0611M006,Ikaria,Ikaria,ikaria-gr0611m006,GR0611M006,37.596,26.152
 GR0611M003,Lemnos,Lemnos,lemnos-gr0611m003,GR0611M003,39.914,25.227
+GR0611M009,Lesbos,Lesbos,lesbos-gr0611m009,GR0611M009,39.17,26.243
+GR0611M007,Oinousses,Oinousses,oinousses-gr0611m007,GR0611M007,38.52,26.238
+GR0611M008,Oinousses,Oinousses,oinousses-gr0611m008,GR0611M008,38.515,26.222
 GR0611M001,Psara,Psara,psara-gr0611m001,GR0611M001,38.57,25.576
 GR0611M004,Samos,Samos,samos-gr0611m004,GR0611M004,37.733,26.811

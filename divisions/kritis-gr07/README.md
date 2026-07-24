@@ -9,7 +9,7 @@
 | Item | Details |
 |------|---------|
 | Peripherys | 1 |
-| Municipalitys | 24 |
+| Municipalitys | 26 |
 | Code | GR07 |
 | Coordinates | 35.267, 24.905 |
 
@@ -17,7 +17,7 @@
 
 | # | Periphery | Municipalitys | Coordinates | Link |
 |---|----|----|-------------|------|
-| 1 | Κρήτης (Kritis) | 24 | 35.267, 24.905 | [Browse](kritis-gr0713/) |
+| 1 | Κρήτης (Kritis) | 26 | 35.267, 24.905 | [Browse](kritis-gr0713/) |
 
 ## Data Files
 

@@ -52,5 +52,59 @@
     },
     "metadata": {},
     "source": {}
+  },
+  {
+    "id": "GR0900M002",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Alonnisos",
+      "en": "Alonnisos",
+      "slug": "alonnisos-gr0900m002"
+    },
+    "code": {
+      "id": "GR0900M002",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0900",
+      "level": 2,
+      "name": {
+        "local": "Άγιον Όρος",
+        "en": "Agion Oros",
+        "slug": "agion-oros-gr0900"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR09",
+        "level": 1,
+        "name": {
+          "local": "Άγιον Όρος",
+          "en": "Agion Oros",
+          "slug": "agion-oros-gr09"
+        }
+      },
+      {
+        "id": "GR0900",
+        "level": 2,
+        "name": {
+          "local": "Άγιον Όρος",
+          "en": "Agion Oros",
+          "slug": "agion-oros-gr0900"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.246",
+      "lon": "23.998"
+    },
+    "metadata": {},
+    "source": {}
   }
 ]

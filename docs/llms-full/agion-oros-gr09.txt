@@ -1,6 +1,6 @@
 # Agion Oros — Greece Administrative Divisions
 
-> 1 peripherys, 1 municipalitys
+> 1 peripherys, 2 municipalitys
 > Code: GR09
 > Coordinates: 40.286, 24.178
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,9 +10,13 @@
 ### Άγιον Όρος (Agion Oros)
 
 Code: GR0900, Coordinates: 40.286, 24.178
-Municipalitys: 1
+Municipalitys: 2
 
 #### Agion Oros
 
 Code: GR0900M001, Coordinates: 40.238, 24.238
+
+#### Alonnisos
+
+Code: GR0900M002, Coordinates: 39.246, 23.998
 

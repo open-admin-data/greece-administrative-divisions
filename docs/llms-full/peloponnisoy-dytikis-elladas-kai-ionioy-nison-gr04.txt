@@ -1,6 +1,6 @@
 # Peloponnisoy Dytikis Elladas kai Ionioy Nison — Greece Administrative Divisions
 
-> 3 peripherys, 60 municipalitys
+> 3 peripherys, 64 municipalitys
 > Code: GR04
 > Coordinates: 38.04, 21.49
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -107,11 +107,19 @@ Code: GR0407M005, Coordinates: 37.483, 21.65
 ### Ιονίων Νήσων (Ionion Nison)
 
 Code: GR0406, Coordinates: 38.251, 20.546
-Municipalitys: 8
+Municipalitys: 10
 
 #### Corfu
 
 Code: GR0406M005, Coordinates: 39.641, 19.836
+
+#### Ithaca
+
+Code: GR0406M009, Coordinates: 38.367, 20.717
+
+#### Ithaca
+
+Code: GR0406M010, Coordinates: 38.405, 20.733
 
 #### Kefalonia
 
@@ -144,7 +152,7 @@ Code: GR0406M007, Coordinates: 37.783, 20.775
 ### Πελοποννήσου (Peloponnisoy)
 
 Code: GR0410, Coordinates: 37.195, 22.602
-Municipalitys: 29
+Municipalitys: 31
 
 #### Argos-Mykines
 
@@ -222,6 +230,10 @@ Code: GR0410M027, Coordinates: 37.817, 22.667
 
 Code: GR0410M024, Coordinates: 37.356, 22.645
 
+#### North Kynouria
+
+Code: GR0410M031, Coordinates: 37.414, 22.762
+
 #### Oichalia
 
 Code: GR0410M012, Coordinates: 37.256, 21.999
@@ -241,6 +253,10 @@ Code: GR0410M019, Coordinates: 37.142, 22.804
 #### Sparti
 
 Code: GR0410M015, Coordinates: 37.113, 22.453
+
+#### Spetses
+
+Code: GR0410M030, Coordinates: 37.215, 23.189
 
 #### Trifylia
 

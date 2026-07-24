@@ -2346,6 +2346,30 @@
                 "id": "GR0406M008",
                 "iso": null
               }
+            },
+            {
+              "id": "GR0406M009",
+              "name": {
+                "local": "Ithaca",
+                "en": "Ithaca",
+                "slug": "ithaca-gr0406m009"
+              },
+              "code": {
+                "id": "GR0406M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0406M010",
+              "name": {
+                "local": "Ithaca",
+                "en": "Ithaca",
+                "slug": "ithaca-gr0406m010"
+              },
+              "code": {
+                "id": "GR0406M010",
+                "iso": null
+              }
             }
           ]
         },
@@ -2996,6 +3020,30 @@
               },
               "code": {
                 "id": "GR0410M029",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M030",
+              "name": {
+                "local": "Spetses",
+                "en": "Spetses",
+                "slug": "spetses-gr0410m030"
+              },
+              "code": {
+                "id": "GR0410M030",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0410M031",
+              "name": {
+                "local": "North Kynouria",
+                "en": "North Kynouria",
+                "slug": "north-kynouria-gr0410m031"
+              },
+              "code": {
+                "id": "GR0410M031",
                 "iso": null
               }
             }
@@ -3734,6 +3782,66 @@
                 "id": "GR0509M059",
                 "iso": null
               }
+            },
+            {
+              "id": "GR0509M060",
+              "name": {
+                "local": "Salamis",
+                "en": "Salamis",
+                "slug": "salamis-gr0509m060"
+              },
+              "code": {
+                "id": "GR0509M060",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M061",
+              "name": {
+                "local": "Poros",
+                "en": "Poros",
+                "slug": "poros-gr0509m061"
+              },
+              "code": {
+                "id": "GR0509M061",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M062",
+              "name": {
+                "local": "Antiparos",
+                "en": "Antiparos",
+                "slug": "antiparos-gr0509m062"
+              },
+              "code": {
+                "id": "GR0509M062",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M063",
+              "name": {
+                "local": "Troizinia",
+                "en": "Troizinia",
+                "slug": "troizinia-gr0509m063"
+              },
+              "code": {
+                "id": "GR0509M063",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0509M064",
+              "name": {
+                "local": "Milos",
+                "en": "Milos",
+                "slug": "milos-gr0509m064"
+              },
+              "code": {
+                "id": "GR0509M064",
+                "iso": null
+              }
             }
           ]
         }
@@ -3832,6 +3940,66 @@
               },
               "code": {
                 "id": "GR0611M006",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M007",
+              "name": {
+                "local": "Oinousses",
+                "en": "Oinousses",
+                "slug": "oinousses-gr0611m007"
+              },
+              "code": {
+                "id": "GR0611M007",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M008",
+              "name": {
+                "local": "Oinousses",
+                "en": "Oinousses",
+                "slug": "oinousses-gr0611m008"
+              },
+              "code": {
+                "id": "GR0611M008",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M009",
+              "name": {
+                "local": "Lesbos",
+                "en": "Lesbos",
+                "slug": "lesbos-gr0611m009"
+              },
+              "code": {
+                "id": "GR0611M009",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M010",
+              "name": {
+                "local": "Fournoi Korseon",
+                "en": "Fournoi Korseon",
+                "slug": "fournoi-korseon-gr0611m010"
+              },
+              "code": {
+                "id": "GR0611M010",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0611M011",
+              "name": {
+                "local": "Fournoi Korseon",
+                "en": "Fournoi Korseon",
+                "slug": "fournoi-korseon-gr0611m011"
+              },
+              "code": {
+                "id": "GR0611M011",
                 "iso": null
               }
             }
@@ -4460,6 +4628,66 @@
                 "id": "GR0612M051",
                 "iso": null
               }
+            },
+            {
+              "id": "GR0612M052",
+              "name": {
+                "local": "Astypalaia",
+                "en": "Astypalaia",
+                "slug": "astypalaia-gr0612m052"
+              },
+              "code": {
+                "id": "GR0612M052",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M053",
+              "name": {
+                "local": "Patmos",
+                "en": "Patmos",
+                "slug": "patmos-gr0612m053"
+              },
+              "code": {
+                "id": "GR0612M053",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M054",
+              "name": {
+                "local": "Leros",
+                "en": "Leros",
+                "slug": "leros-gr0612m054"
+              },
+              "code": {
+                "id": "GR0612M054",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M055",
+              "name": {
+                "local": "Karpathos",
+                "en": "Karpathos",
+                "slug": "karpathos-gr0612m055"
+              },
+              "code": {
+                "id": "GR0612M055",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0612M056",
+              "name": {
+                "local": "Chalki",
+                "en": "Chalki",
+                "slug": "chalki-gr0612m056"
+              },
+              "code": {
+                "id": "GR0612M056",
+                "iso": null
+              }
             }
           ]
         }
@@ -4776,6 +5004,30 @@
                 "id": "GR0713M024",
                 "iso": null
               }
+            },
+            {
+              "id": "GR0713M025",
+              "name": {
+                "local": "Folegandros",
+                "en": "Folegandros",
+                "slug": "folegandros-gr0713m025"
+              },
+              "code": {
+                "id": "GR0713M025",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0713M026",
+              "name": {
+                "local": "Santorini",
+                "en": "Santorini",
+                "slug": "santorini-gr0713m026"
+              },
+              "code": {
+                "id": "GR0713M026",
+                "iso": null
+              }
             }
           ]
         }
@@ -4814,6 +5066,18 @@
               },
               "code": {
                 "id": "GR0900M001",
+                "iso": null
+              }
+            },
+            {
+              "id": "GR0900M002",
+              "name": {
+                "local": "Alonnisos",
+                "en": "Alonnisos",
+                "slug": "alonnisos-gr0900m002"
+              },
+              "code": {
+                "id": "GR0900M002",
                 "iso": null
               }
             }

@@ -1,6 +1,6 @@
 # Aigaioy — Greece Administrative Divisions
 
-> 2 peripherys, 57 municipalitys
+> 2 peripherys, 67 municipalitys
 > Code: GR06
 > Coordinates: 37.675, 27.11
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,7 +10,7 @@
 ### Νοτίου Αιγαίου (Notioy Aigaioy)
 
 Code: GR0612, Coordinates: 36.178, 27.974
-Municipalitys: 51
+Municipalitys: 56
 
 #### Agathonisi
 
@@ -44,9 +44,17 @@ Code: GR0612M009, Coordinates: 36.993, 25.042
 
 Code: GR0612M028, Coordinates: 36.55, 26.35
 
+#### Astypalaia
+
+Code: GR0612M052, Coordinates: 36.546, 26.377
+
 #### Chalki
 
 Code: GR0612M013, Coordinates: 36.238, 27.602
+
+#### Chalki
+
+Code: GR0612M056, Coordinates: 36.222, 27.612
 
 #### Folegandros
 
@@ -63,6 +71,10 @@ Code: GR0612M040, Coordinates: 36.721, 25.33
 #### Kalymnos
 
 Code: GR0612M039, Coordinates: 36.987, 26.991
+
+#### Karpathos
+
+Code: GR0612M055, Coordinates: 35.614, 27.157
 
 #### Kasos
 
@@ -124,6 +136,10 @@ Code: GR0612M021, Coordinates: 37.283, 26.767
 
 Code: GR0612M048, Coordinates: 37.148, 26.855
 
+#### Leros
+
+Code: GR0612M054, Coordinates: 37.129, 26.76
+
 #### Milos
 
 Code: GR0612M012, Coordinates: 36.75, 24.433
@@ -159,6 +175,10 @@ Code: GR0612M027, Coordinates: 37.083, 25.15
 #### Patmos
 
 Code: GR0612M030, Coordinates: 37.319, 26.546
+
+#### Patmos
+
+Code: GR0612M053, Coordinates: 37.341, 26.594
 
 #### Rhodes
 
@@ -219,7 +239,7 @@ Code: GR0612M033, Coordinates: 37.604, 25.133
 ### Βορείου Αιγαίου (Voreioy Aigaioy)
 
 Code: GR0611, Coordinates: 39.173, 26.246
-Municipalitys: 6
+Municipalitys: 11
 
 #### Agios Efstratios
 
@@ -229,6 +249,14 @@ Code: GR0611M005, Coordinates: 39.518, 25.007
 
 Code: GR0611M002, Coordinates: 38.402, 26.016
 
+#### Fournoi Korseon
+
+Code: GR0611M010, Coordinates: 37.59, 26.492
+
+#### Fournoi Korseon
+
+Code: GR0611M011, Coordinates: 37.578, 26.48
+
 #### Ikaria
 
 Code: GR0611M006, Coordinates: 37.596, 26.152
@@ -236,6 +264,18 @@ Code: GR0611M006, Coordinates: 37.596, 26.152
 #### Lemnos
 
 Code: GR0611M003, Coordinates: 39.914, 25.227
+
+#### Lesbos
+
+Code: GR0611M009, Coordinates: 39.17, 26.243
+
+#### Oinousses
+
+Code: GR0611M007, Coordinates: 38.52, 26.238
+
+#### Oinousses
+
+Code: GR0611M008, Coordinates: 38.515, 26.222
 
 #### Psara
 

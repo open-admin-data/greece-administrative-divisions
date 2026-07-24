@@ -54,6 +54,114 @@
     "source": {}
   },
   {
+    "id": "GR0406M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ithaca",
+      "en": "Ithaca",
+      "slug": "ithaca-gr0406m009"
+    },
+    "code": {
+      "id": "GR0406M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.367",
+      "lon": "20.717"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0406M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Ithaca",
+      "en": "Ithaca",
+      "slug": "ithaca-gr0406m010"
+    },
+    "code": {
+      "id": "GR0406M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0406",
+      "level": 2,
+      "name": {
+        "local": "Ιονίων Νήσων",
+        "en": "Ionion Nison",
+        "slug": "ionion-nison-gr0406"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR04",
+        "level": 1,
+        "name": {
+          "local": "Πελοποννήσου Δυτικής Ελλάδας και Ιονίου",
+          "en": "Peloponnisoy Dytikis Elladas kai Ionioy Nison",
+          "slug": "peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04"
+        }
+      },
+      {
+        "id": "GR0406",
+        "level": 2,
+        "name": {
+          "local": "Ιονίων Νήσων",
+          "en": "Ionion Nison",
+          "slug": "ionion-nison-gr0406"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.405",
+      "lon": "20.733"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0406M006",
     "level": 3,
     "level_name": {

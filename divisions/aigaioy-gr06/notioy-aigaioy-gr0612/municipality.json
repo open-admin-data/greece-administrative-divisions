@@ -432,6 +432,60 @@
     "source": {}
   },
   {
+    "id": "GR0612M052",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Astypalaia",
+      "en": "Astypalaia",
+      "slug": "astypalaia-gr0612m052"
+    },
+    "code": {
+      "id": "GR0612M052",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0612",
+      "level": 2,
+      "name": {
+        "local": "Νοτίου Αιγαίου",
+        "en": "Notioy Aigaioy",
+        "slug": "notioy-aigaioy-gr0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0612",
+        "level": 2,
+        "name": {
+          "local": "Νοτίου Αιγαίου",
+          "en": "Notioy Aigaioy",
+          "slug": "notioy-aigaioy-gr0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.546",
+      "lon": "26.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0612M013",
     "level": 3,
     "level_name": {
@@ -481,6 +535,60 @@
     "geo": {
       "lat": "36.238",
       "lon": "27.602"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0612M056",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Chalki",
+      "en": "Chalki",
+      "slug": "chalki-gr0612m056"
+    },
+    "code": {
+      "id": "GR0612M056",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0612",
+      "level": 2,
+      "name": {
+        "local": "Νοτίου Αιγαίου",
+        "en": "Notioy Aigaioy",
+        "slug": "notioy-aigaioy-gr0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0612",
+        "level": 2,
+        "name": {
+          "local": "Νοτίου Αιγαίου",
+          "en": "Notioy Aigaioy",
+          "slug": "notioy-aigaioy-gr0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "36.222",
+      "lon": "27.612"
     },
     "metadata": {},
     "source": {}
@@ -697,6 +805,60 @@
     "geo": {
       "lat": "36.987",
       "lon": "26.991"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0612M055",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Karpathos",
+      "en": "Karpathos",
+      "slug": "karpathos-gr0612m055"
+    },
+    "code": {
+      "id": "GR0612M055",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0612",
+      "level": 2,
+      "name": {
+        "local": "Νοτίου Αιγαίου",
+        "en": "Notioy Aigaioy",
+        "slug": "notioy-aigaioy-gr0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0612",
+        "level": 2,
+        "name": {
+          "local": "Νοτίου Αιγαίου",
+          "en": "Notioy Aigaioy",
+          "slug": "notioy-aigaioy-gr0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "35.614",
+      "lon": "27.157"
     },
     "metadata": {},
     "source": {}
@@ -1512,6 +1674,60 @@
     "source": {}
   },
   {
+    "id": "GR0612M054",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Leros",
+      "en": "Leros",
+      "slug": "leros-gr0612m054"
+    },
+    "code": {
+      "id": "GR0612M054",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0612",
+      "level": 2,
+      "name": {
+        "local": "Νοτίου Αιγαίου",
+        "en": "Notioy Aigaioy",
+        "slug": "notioy-aigaioy-gr0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0612",
+        "level": 2,
+        "name": {
+          "local": "Νοτίου Αιγαίου",
+          "en": "Notioy Aigaioy",
+          "slug": "notioy-aigaioy-gr0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.129",
+      "lon": "26.76"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0612M012",
     "level": 3,
     "level_name": {
@@ -1993,6 +2209,60 @@
     "geo": {
       "lat": "37.319",
       "lon": "26.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0612M053",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Patmos",
+      "en": "Patmos",
+      "slug": "patmos-gr0612m053"
+    },
+    "code": {
+      "id": "GR0612M053",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0612",
+      "level": 2,
+      "name": {
+        "local": "Νοτίου Αιγαίου",
+        "en": "Notioy Aigaioy",
+        "slug": "notioy-aigaioy-gr0612"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0612",
+        "level": 2,
+        "name": {
+          "local": "Νοτίου Αιγαίου",
+          "en": "Notioy Aigaioy",
+          "slug": "notioy-aigaioy-gr0612"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.341",
+      "lon": "26.594"
     },
     "metadata": {},
     "source": {}

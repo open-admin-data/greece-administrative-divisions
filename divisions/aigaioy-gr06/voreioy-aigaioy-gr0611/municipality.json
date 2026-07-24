@@ -108,6 +108,114 @@
     "source": {}
   },
   {
+    "id": "GR0611M010",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fournoi Korseon",
+      "en": "Fournoi Korseon",
+      "slug": "fournoi-korseon-gr0611m010"
+    },
+    "code": {
+      "id": "GR0611M010",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.59",
+      "lon": "26.492"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M011",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Fournoi Korseon",
+      "en": "Fournoi Korseon",
+      "slug": "fournoi-korseon-gr0611m011"
+    },
+    "code": {
+      "id": "GR0611M011",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "37.578",
+      "lon": "26.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
     "id": "GR0611M006",
     "level": 3,
     "level_name": {
@@ -211,6 +319,168 @@
     "geo": {
       "lat": "39.914",
       "lon": "25.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M009",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Lesbos",
+      "en": "Lesbos",
+      "slug": "lesbos-gr0611m009"
+    },
+    "code": {
+      "id": "GR0611M009",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "39.17",
+      "lon": "26.243"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M007",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oinousses",
+      "en": "Oinousses",
+      "slug": "oinousses-gr0611m007"
+    },
+    "code": {
+      "id": "GR0611M007",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.52",
+      "lon": "26.238"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "GR0611M008",
+    "level": 3,
+    "level_name": {
+      "local": "Δήμος",
+      "en": "Municipality"
+    },
+    "name": {
+      "local": "Oinousses",
+      "en": "Oinousses",
+      "slug": "oinousses-gr0611m008"
+    },
+    "code": {
+      "id": "GR0611M008",
+      "iso": null
+    },
+    "parent": {
+      "id": "GR0611",
+      "level": 2,
+      "name": {
+        "local": "Βορείου Αιγαίου",
+        "en": "Voreioy Aigaioy",
+        "slug": "voreioy-aigaioy-gr0611"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "GR06",
+        "level": 1,
+        "name": {
+          "local": "Αιγαίου",
+          "en": "Aigaioy",
+          "slug": "aigaioy-gr06"
+        }
+      },
+      {
+        "id": "GR0611",
+        "level": 2,
+        "name": {
+          "local": "Βορείου Αιγαίου",
+          "en": "Voreioy Aigaioy",
+          "slug": "voreioy-aigaioy-gr0611"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "38.515",
+      "lon": "26.222"
     },
     "metadata": {},
     "source": {}

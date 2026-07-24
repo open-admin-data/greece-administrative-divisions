@@ -9,7 +9,7 @@
 | Item | Details |
 |------|---------|
 | Peripherys | 1 |
-| Municipalitys | 59 |
+| Municipalitys | 64 |
 | Code | GR05 |
 | Coordinates | 38.022, 23.663 |
 
@@ -17,7 +17,7 @@
 
 | # | Periphery | Municipalitys | Coordinates | Link |
 |---|----|----|-------------|------|
-| 1 | Αττικής (Attikis) | 59 | 38.022, 23.663 | [Browse](attikis-gr0509/) |
+| 1 | Αττικής (Attikis) | 64 | 38.022, 23.663 | [Browse](attikis-gr0509/) |
 
 ## Data Files
 

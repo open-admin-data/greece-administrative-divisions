@@ -1,6 +1,6 @@
 # Attikis — Greece Administrative Divisions
 
-> 1 peripherys, 59 municipalitys
+> 1 peripherys, 64 municipalitys
 > Code: GR05
 > Coordinates: 38.022, 23.663
 > Last updated: 2026-07-24. License: CC-BY-4.0.
@@ -10,7 +10,7 @@
 ### Αττικής (Attikis)
 
 Code: GR0509, Coordinates: 38.022, 23.663
-Municipalitys: 59
+Municipalitys: 64
 
 #### Agia Paraskevi
 
@@ -39,6 +39,10 @@ Code: GR0509M051, Coordinates: 37.99, 23.679
 #### Amarousion
 
 Code: GR0509M012, Coordinates: 38.047, 23.807
+
+#### Antiparos
+
+Code: GR0509M062, Coordinates: 37.033, 25.083
 
 #### ApokentromÃ©ni DioÃ­kisi AttikÃ­s
 
@@ -176,6 +180,10 @@ Code: GR0509M034, Coordinates: 38.027, 23.275
 
 Code: GR0509M004, Coordinates: 38.066, 23.763
 
+#### Milos
+
+Code: GR0509M064, Coordinates: 36.709, 24.425
+
 #### Moschato-Tavros
 
 Code: GR0509M056, Coordinates: 37.961, 23.689
@@ -216,9 +224,17 @@ Code: GR0509M006, Coordinates: 37.976, 23.583
 
 Code: GR0509M013, Coordinates: 37.947, 23.645
 
+#### Poros
+
+Code: GR0509M061, Coordinates: 37.484, 23.477
+
 #### Rafina-Pikermi
 
 Code: GR0509M029, Coordinates: 38.02, 23.957
+
+#### Salamis
+
+Code: GR0509M060, Coordinates: 37.938, 23.48
 
 #### Saronikos
 
@@ -227,6 +243,10 @@ Code: GR0509M047, Coordinates: 37.786, 23.94
 #### Spata-Artemida
 
 Code: GR0509M030, Coordinates: 37.968, 23.96
+
+#### Troizinia
+
+Code: GR0509M063, Coordinates: 37.533, 23.331
 
 #### Vari-Voula-Vouliagmeni
 

@@ -7,11 +7,11 @@
 - [Makedonias Thrakis](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/makedonias-thrakis-gr01.txt) — 2 peripherys, 75 municipalitys
 - [Ipeiroy Dytikis Makedonias](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/ipeiroy-dytikis-makedonias-gr02.txt) — 2 peripherys, 33 municipalitys
 - [Thessalias Stereas Elladas](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/thessalias-stereas-elladas-gr03.txt) — 2 peripherys, 67 municipalitys
-- [Peloponnisoy Dytikis Elladas kai Ionioy Nison](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04.txt) — 3 peripherys, 60 municipalitys
-- [Attikis](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/attikis-gr05.txt) — 1 peripherys, 59 municipalitys
-- [Aigaioy](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/aigaioy-gr06.txt) — 2 peripherys, 57 municipalitys
-- [Kritis](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/kritis-gr07.txt) — 1 peripherys, 24 municipalitys
-- [Agion Oros](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/agion-oros-gr09.txt) — 1 peripherys, 1 municipalitys
+- [Peloponnisoy Dytikis Elladas kai Ionioy Nison](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/peloponnisoy-dytikis-elladas-kai-ionioy-nison-gr04.txt) — 3 peripherys, 64 municipalitys
+- [Attikis](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/attikis-gr05.txt) — 1 peripherys, 64 municipalitys
+- [Aigaioy](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/aigaioy-gr06.txt) — 2 peripherys, 67 municipalitys
+- [Kritis](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/kritis-gr07.txt) — 1 peripherys, 26 municipalitys
+- [Agion Oros](https://github.com/open-admin-data/greece-administrative-divisions/blob/main/docs/llms-full/agion-oros-gr09.txt) — 1 peripherys, 2 municipalitys
 
 ## Summary
 
@@ -20,8 +20,8 @@
 | Makedonias Thrakis | 2 | 75 | 
 | Ipeiroy Dytikis Makedonias | 2 | 33 | 
 | Thessalias Stereas Elladas | 2 | 67 | 
-| Peloponnisoy Dytikis Elladas kai Ionioy Nison | 3 | 60 | 
-| Attikis | 1 | 59 | 
-| Aigaioy | 2 | 57 | 
-| Kritis | 1 | 24 | 
-| Agion Oros | 1 | 1 | 
+| Peloponnisoy Dytikis Elladas kai Ionioy Nison | 3 | 64 | 
+| Attikis | 1 | 64 | 
+| Aigaioy | 2 | 67 | 
+| Kritis | 1 | 26 | 
+| Agion Oros | 1 | 2 | 
