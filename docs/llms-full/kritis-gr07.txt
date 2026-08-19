@@ -3,7 +3,7 @@
 > 1 peripherys, 26 municipalitys
 > Code: GR07
 > Coordinates: 35.267, 24.905
-> Last updated: 2026-07-24. License: CC-BY-4.0.
+> Last updated: 2026-08-19. License: CC-BY-4.0.
 
 ## Peripherys
 

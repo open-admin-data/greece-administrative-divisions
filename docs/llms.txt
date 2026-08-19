@@ -10,7 +10,7 @@
 - Total peripherys: 14
 - Total municipalitys: 398
 - Coordinates: included (all levels)
-- Last updated: 2026-07-24
+- Last updated: 2026-08-19
 - License: CC-BY-4.0
 
 ## Aggregate Data Files
