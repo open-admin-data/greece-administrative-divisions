@@ -3,7 +3,7 @@
 > 1 peripherys, 2 municipalitys
 > Code: GR09
 > Coordinates: 40.286, 24.178
-> Last updated: 2026-08-19. License: CC-BY-4.0.
+> Last updated: 2026-08-20. License: CC-BY-4.0.
 
 ## Peripherys
 
