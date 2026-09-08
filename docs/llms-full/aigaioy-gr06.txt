@@ -3,7 +3,7 @@
 > 2 peripherys, 67 municipalitys
 > Code: GR06
 > Coordinates: 37.675, 27.11
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Peripherys
 

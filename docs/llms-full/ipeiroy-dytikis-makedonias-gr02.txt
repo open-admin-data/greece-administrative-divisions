@@ -3,7 +3,7 @@
 > 2 peripherys, 33 municipalitys
 > Code: GR02
 > Coordinates: 39.935, 21.13
-> Last updated: 2026-09-02. License: CC-BY-4.0.
+> Last updated: 2026-09-08. License: CC-BY-4.0.
 
 ## Peripherys
 
